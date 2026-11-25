@@ -55,6 +55,10 @@ main {
     scroll-margin-top: var(--navbar-height);
 }
 
+#materiais-aula {
+    scroll-margin-top: var(--navbar-height);
+}
+
 #contato {
     scroll-margin-top: var(--navbar-height);
 }
