@@ -376,6 +376,39 @@ ul { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 320px) { .materials { grid-template-columns: 1fr; } }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } }
 
+/* ---------- Envio de atividades ---------- */
+.submit-card {
+    margin-top: 32px;
+    display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 24px;
+    padding: 28px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    position: relative; overflow: hidden;
+}
+.submit-card::before {
+    content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--grad);
+}
+.submit-card__icon {
+    width: 58px; height: 58px; flex: none; border-radius: 16px;
+    display: grid; place-items: center; font-size: 1.6rem;
+    color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+}
+.submit-card__body h3 { font-size: 1.25rem; margin: 0 0 .35em; }
+.submit-card__body p { color: var(--muted); font-size: .94rem; margin: 0; max-width: 56ch; }
+.submit-card__action { display: grid; justify-items: center; gap: 8px; }
+.submit-card__hint { font-size: .78rem; color: var(--muted); }
+@media (max-width: 860px) {
+    .submit-card { grid-template-columns: auto 1fr; gap: 18px; }
+    .submit-card__action { grid-column: 1 / -1; justify-items: stretch; }
+    .submit-card__action .btn { width: 100%; }
+    .submit-card__hint { text-align: center; }
+}
+@media (max-width: 480px) {
+    .submit-card { grid-template-columns: 1fr; padding: 22px; }
+    .submit-card__action { grid-column: auto; }
+}
+
 /* ---------- Contato ---------- */
 .contact { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: start; }
 .contact__info h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); }

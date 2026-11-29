@@ -88,13 +88,19 @@ function initNav() {
             const sec = document.querySelector(a.getAttribute('href'));
             if (sec) map.set(sec, a);
         });
+        const visible = new Set();
         const io = new IntersectionObserver(entries => {
             entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    links.querySelectorAll('a').forEach(a => a.classList.remove('is-active'));
-                    map.get(entry.target).classList.add('is-active');
-                }
+                if (entry.isIntersecting) visible.add(entry.target);
+                else visible.delete(entry.target);
             });
+            // Vence a ultima secao visivel na ordem do documento
+            let current = null;
+            map.forEach((a, sec) => { if (visible.has(sec)) current = a; });
+            if (current) {
+                links.querySelectorAll('a').forEach(a => a.classList.remove('is-active'));
+                current.classList.add('is-active');
+            }
         }, { rootMargin: '-45% 0px -50% 0px' });
         map.forEach((_, sec) => io.observe(sec));
     }
