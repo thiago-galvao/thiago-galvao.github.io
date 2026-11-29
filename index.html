@@ -3,378 +3,412 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>LabGalvão - Portifólio</title>
+    <title>Thiago Galvão · LabGalvão</title>
+    <meta name="description" content="Thiago Galvão — desenvolvedor em formação pelo IFPR e professor de informática no Cebrac. Projetos web, IoT (Jardim de Chuva Inteligente) e materiais de aula.">
+    <meta property="og:title" content="Thiago Galvão · LabGalvão">
+    <meta property="og:description" content="Desenvolvedor, professor de informática e criador de projetos web e IoT.">
+    <meta property="og:image" content="./img/logo.png">
     <link rel="icon" type="image/x-icon" href="./img/logo.ico">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer"/>    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- Aplica o tema antes de pintar a página (evita "piscar") -->
+    <script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (t !== 'light' && t !== 'dark') {
+                t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+            }
+            document.documentElement.setAttribute('data-theme', t);
+            document.documentElement.classList.add('js');
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    <header class="header">
-        <div class="container-fluid text-center">
-            <a href="#">
-                <img src=".\img\logo.png" alt="Logo do Laboratório Galvão" class="logo">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- ============ NAVBAR ============ -->
+    <header class="nav" id="topo">
+        <div class="container nav__inner">
+            <a href="#topo" class="nav__brand" aria-label="Início">
+                <img src="./img/logo.png" alt="" width="36" height="36">
+                <span>Lab<strong>Galvão</strong></span>
             </a>
-            <h3 class="fw-light mb-5">
-            <span id="typing-text"></span>
-            <span class="cursor"></span>
-        </h3>
+
+            <nav class="nav__links" id="navLinks" aria-label="Navegação principal">
+                <a href="#sobremim">Sobre</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#materiais-aula">Aulas</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="nav__actions">
+                <button id="themeToggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">
+                    <i class="fa-solid fa-moon theme-icon"></i>
+                </button>
+                <button id="menuToggle" class="icon-btn nav__burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
         </div>
     </header>
-    <hr class="text-white"> 
-    <nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark">
-        <div class="container-fluid justify-content-center">
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse justify-content-center" id="navbarToggleExternalContent">
-                <div class="navbar-nav text-center">
-                    <a class="nav-link active" aria-current="true" href="#">Início</a>
-                    <a class="nav-link active" aria-current="true" href="#sobremim">Sobre mim</a>
-                    <a class="nav-link active" aria-current="true" href="#habilidades">Habilidades</a>
-                    <a class="nav-link active" aria-current="true" href="#projetos">Portifólio</a>
-                    <a class="nav-link active" aria-current="true" href="#materiais-aula">Materiais de Aula</a>
-                    <a class="nav-link active" aria-current="true" href="#contato">Contato</a>
+
+    <main id="conteudo">
+        <!-- ============ HERO ============ -->
+        <section class="hero">
+            <div class="hero__glow" aria-hidden="true"></div>
+            <div class="container hero__grid">
+                <div class="hero__text reveal">
+                    <span class="pill"><span class="dot"></span> Professor no Cebrac · Dev em formação no IFPR</span>
+                    <h1>Olá, eu sou <span class="grad">Thiago Galvão</span></h1>
+                    <p class="hero__typing" aria-live="polite">
+                        <span id="typing-text">Professor de Informática</span><span class="cursor" aria-hidden="true"></span>
+                    </p>
+                    <p class="hero__lead">
+                        Transformo linhas de código em soluções reais — de sistemas web a dispositivos IoT —
+                        e ajudo meus alunos a darem os primeiros passos na tecnologia.
+                    </p>
+                    <div class="hero__cta">
+                        <a href="#projetos" class="btn btn--primary"><i class="fa-solid fa-rocket"></i> Ver projetos</a>
+                        <a href="#materiais-aula" class="btn btn--ghost"><i class="fa-solid fa-graduation-cap"></i> Materiais de aula</a>
+                    </div>
+                    <div class="hero__social">
+                        <a href="https://www.linkedin.com/in/thiagoo-galvao" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/thiago-galvao" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/thiagoo.galvao/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/thiago.correia.1238292/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero__photo reveal">
+                    <div class="photo-ring">
+                        <img src="./img/foto.jpg" alt="Foto de Thiago Galvão" width="320" height="320">
+                    </div>
+                    <div class="float-card float-card--a">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                        <div><strong>Cebrac</strong><small>Professor de Informática</small></div>
+                    </div>
+                    <div class="float-card float-card--b">
+                        <i class="fa-solid fa-microchip"></i>
+                        <div><strong>IoT</strong><small>Jardim de Chuva</small></div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </nav>
-    <div class="d-flex justify-content-center pt-2">
-        <button id="themeToggle" class="btn btn-outline-light theme-toggle" type="button" title="Alternar tema">
-            <i class="bx bx-sun theme-icon"></i>
-        </button> 
-    </div>
-    <main class="main">
-        <section id="sobremim" class="py-5">
+        </section>
+
+        <!-- ============ SOBRE ============ -->
+        <section id="sobremim" class="section">
             <div class="container">
-                <div class="row">
-                    <div class="col-12 text-center mb-4">
-                        <h1 class="display-4 fw-bold">Thiago Galvão</h1>
-                    </div>
-                    <div class="row d-flex justify-content-center mb-5">
-                        <div class="col-8 col-md-4 col-lg-3">
-                            <img src=".\img\foto.jpg" class="img-fluid rounded-circle shadow-lg" alt="Foto de Perfil do Thiago">
-                        </div>
-                    </div>
-                    <div class="col-12 text-center">
-                        <p class="lead mx-auto">
-                            Olá! Sou Thiago, um entusiasta de tecnologia e desenvolvedor em formação pelo Instituto Federal do Paraná.
-                            Este é o meu portfólio: um espaço onde transformo linhas de código em soluções reais.
-                            Aqui, você poderá explorar os projetos que venho construindo e acompanhar minha evolução.
-                            Seja muito bem-vindo(a) e fique à vontade para navegar!
+                <div class="section__head reveal">
+                    <span class="eyebrow">Sobre mim</span>
+                    <h2>Entre a sala de aula e o código</h2>
+                </div>
+                <div class="about">
+                    <div class="about__text reveal">
+                        <p>
+                            Sou <strong>Thiago Galvão</strong>, entusiasta de tecnologia e desenvolvedor em formação pelo
+                            <strong>Instituto Federal do Paraná (IFPR)</strong>. Também sou <strong>professor do curso de
+                            Informática no Cebrac</strong>, onde ensino o básico sobre como mexer em um computador, Excel, PowerPoint, Word e ferramentas de produtividade.
                         </p>
-                        <a href="#contato" class="btn btn-custom btn-lg mt-4">Entre em Contato</a>
+                        <p>
+                            Este é o meu espaço: aqui você encontra os projetos que venho construindo — sistemas web,
+                            APIs e soluções de Internet das Coisas — e os materiais que uso nas minhas aulas.
+                            Seja muito bem-vindo(a)!
+                        </p>
+                        <a href="#contato" class="btn btn--primary"><i class="fa-solid fa-paper-plane"></i> Entre em contato</a>
+                    </div>
+                    <div class="about__cards">
+                        <article class="mini-card reveal">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <h3>Formação</h3>
+                            <p> - Desenvolvimento de sistemas no IFPR.</p>
+                            <p> - Logística no SENAC.</p>
+                        </article>
+                        <article class="mini-card reveal">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                            <h3>Docência</h3>
+                            <p>Professor de Informática no Cebrac.</p>
+                        </article>
+                        <article class="mini-card reveal">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Web</h3>
+                            <p>Front-end e back-end com Java, JS e bancos de dados.</p>
+                        </article>
+                        <article class="mini-card reveal">
+                            <i class="fa-solid fa-seedling"></i>
+                            <h3>IoT</h3>
+                            <p>Sensores, ESP32 e MQTT a serviço do meio ambiente.</p>
+                        </article>
                     </div>
                 </div>
             </div>
         </section>
-        
-        <section id="habilidades" class="py-5">
+
+        <!-- ============ HABILIDADES ============ -->
+        <section id="habilidades" class="section section--alt">
             <div class="container">
-                <div class="row mb-5">
-                    <div class="col-12 text-center">
-                        <h2 class="display-4 fw-bold">Minhas Habilidades</h2>
-                        <p class="lead">Ferramentas e tecnologias que utilizo.</p>
-                    </div>
+                <div class="section__head reveal">
+                    <span class="eyebrow">Habilidades</span>
+                    <h2>Ferramentas e tecnologias que utilizo</h2>
                 </div>
-                <div class="row justify-content-center">
-                    
-                    <div class="col-md-6 col-lg-4 mb-4">
-                        <div class="p-3 skill-block shadow-sm">
-                            <h5 class="fw-bold text-primary"><i class="fas fa-code me-2"></i> Linguagens & Markup</h5>
-                            <ul class="list-unstyled">
-                                <li class="mb-2"><i class="fab fa-html5 skill-icon-small me-2 html-color"></i> HTML5</li>
-                                <li class="mb-2"><i class="fab fa-css3-alt skill-icon-small me-2 css-color"></i> CSS3</li>
-                                <li class="mb-2"><i class="fab fa-js-square skill-icon-small me-2 js-color"></i> JavaScript</li>
-                                <li class="mb-2"><i class="fab fa-java skill-icon-small me-2 java-color"></i> Java</li>
-                                <li class="mb-2"><i class="fab fa-python skill-icon-small me-2 java-color"></i> Python</li>
-                                <li class="mb-2"><i class="fas fa-database skill-icon-small me-2 sql-color"></i> MySQL</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 mb-4">
-                        <div class="p-3 skill-block shadow-sm">
-                            <h5 class="fw-bold text-primary"><i class="fas fa-tools me-2"></i> Frameworks & Ferramentas</h5>
-                            <ul class="list-unstyled">
-                                <li class="mb-2"><i class="fab fa-bootstrap skill-icon-small me-2 bootstrap-color"></i> Bootstrap (Design Responsivo)</li>
-                                <li class="mb-2"><i class="fab fa-git-alt skill-icon-small me-2 git-color"></i> Git</li>
-                                <li class="mb-2"><i class="fab fa-github skill-icon-small me-2 github-color"></i> GitHub</li>
-                                <li class="mb-2"><i class="fas fa-server skill-icon-small me-2"></i> Javalin (Backend)</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 mb-4">
-                        <div class="p-3 skill-block shadow-sm">
-                            <h5 class="fw-bold text-primary"><i class="fas fa-lightbulb me-2"></i> Conceitos Chave</h5>
-                            <ul class="list-unstyled">
-                                <li class="mb-2"><i class="fas fa-layer-group skill-icon-small me-2"></i> Paradigma Orientado a Objetos (POO)</li>
-                                <li class="mb-2"><i class="fas fa-sitemap skill-icon-small me-2"></i> Estrutura de Dados</li>
-                                <li class="mb-2"><i class="fas fa-cube skill-icon-small me-2"></i> CRUD (Criação, Leitura, Atualização, Exclusão)</li>
-                                <li class="mb-2"><i class="fas fa-shield-alt skill-icon-small me-2"></i> Boas Práticas de Código</li>
-                                <li class="mb-2"><i class="fa-regular fa-file-code skill-icon-small me-2"></i> Design Pattern em Java</li>
-                            </ul>
-                        </div>
-                    </div>
-
+                <div class="skills">
+                    <article class="skill-card reveal">
+                        <h3><i class="fa-solid fa-code"></i> Linguagens</h3>
+                        <ul class="chips">
+                            <li><i class="fab fa-html5" style="color:#e34f26"></i> HTML5</li>
+                            <li><i class="fab fa-css3-alt" style="color:#2965f1"></i> CSS3</li>
+                            <li><i class="fab fa-js" style="color:#f0db4f"></i> JavaScript</li>
+                            <li><i class="fa-solid fa-code" style="color:#3178c6"></i> TypeScript</li>
+                            <li><i class="fab fa-java" style="color:#f89820"></i> Java</li>
+                            <li><i class="fab fa-python" style="color:#4b8bbe"></i> Python</li>
+                            <li><i class="fa-solid fa-database" style="color:#00758f"></i> SQL</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card reveal">
+                        <h3><i class="fa-solid fa-layer-group"></i> Frameworks & Ferramentas</h3>
+                        <ul class="chips">
+                            <li><i class="fab fa-react" style="color:#61dafb"></i> React</li>
+                            <li><i class="fa-solid fa-server"></i> AdonisJS</li>
+                            <li><i class="fa-solid fa-server"></i> Javalin</li>
+                            <li><i class="fab fa-bootstrap" style="color:#7952b3"></i> Bootstrap</li>
+                            <li><i class="fa-solid fa-wind" style="color:#38bdf8"></i> Tailwind</li>
+                            <li><i class="fab fa-git-alt" style="color:#f1502f"></i> Git</li>
+                            <li><i class="fab fa-github"></i> GitHub</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card reveal">
+                        <h3><i class="fa-solid fa-microchip"></i> IoT & Hardware</h3>
+                        <ul class="chips">
+                            <li><i class="fa-solid fa-microchip"></i> ESP32</li>
+                            <li><i class="fa-solid fa-tower-broadcast"></i> MQTT</li>
+                            <li><i class="fa-solid fa-temperature-half"></i> Sensores</li>
+                            <li><i class="fa-solid fa-bolt"></i> Automação</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card reveal">
+                        <h3><i class="fa-solid fa-lightbulb"></i> Conceitos</h3>
+                        <ul class="chips">
+                            <li>POO</li>
+                            <li>Estrutura de Dados</li>
+                            <li>CRUD</li>
+                            <li>APIs REST</li>
+                            <li>Design Patterns</li>
+                            <li>Boas práticas</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card reveal">
+                        <h3><i class="fa-solid fa-file-excel"></i> Ensino</h3>
+                        <ul class="chips">
+                            <li><i class="fa-solid fa-table" style="color:#21a366"></i> Excel</li>
+                            <li><i class="fa-solid fa-file-word" style="color:#21a366"></i> Word</li>
+                            <li><i class="fa-solid fa-file-powerpoint" style="color:#21a366"></i> PowerPoint</li>
+                            <li><i class="fa-solid fa-paint-brush" style="color:#21a366"></i> Canva</li>
+                            <li><i class="fa-solid fa-robot" style="color:#21a366"></i> Inteligência Artificial</li>
+                            <li><i class="fa-solid fa-laptop" style="color:#21a366"></i> Informática básica</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
         </section>
-        <section id="projetos" class="py-5 section-projects">
+
+        <!-- ============ PROJETOS ============ -->
+        <section id="projetos" class="section">
             <div class="container">
-                <div class="row mb-5">
-                    <div class="col-12 text-center">
-                        <h2 class="display-4 fw-bold">Meus Projetos</h2>
-                    </div>
+                <div class="section__head reveal">
+                    <span class="eyebrow">Portfólio</span>
+                    <h2>Projetos em destaque</h2>
                 </div>
-                <div class="row justify-content-center">
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100 project-card shadow-lg">
-                            <img src="./img/home_burguer.png" class="card-img-top" alt="Imagem do Projeto 1">
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Dom Pedro's Burguer</h5>
-                                <p class="card-text">Sistema WEB simples feito com Javalin para gerenciamento de pedidos de hamburguearia.</p>
-                                
-                                <div class="mt-2 mb-3">
-                                    <span class="badge bg-warning me-1">Java</span>
-                                    <span class="badge bg-danger me-1">MySQL</span>
-                                    <span class="badge bg-primary me-1">HTML</span>
-                                    <span class="badge bg-info me-1">CSS</span>
-                                    <span class="badge bg-warning me-1">JS</span>
-                                </div>
-                                
-                                <div class="mt-auto">
-                                    <a href="https://github.com/thiago-galvao/dompedroburguer/tree/main/application/dompedroburguer" target="_blank" class="btn btn-sm btn-custom me-2">Ver Código</a>
-                                </div>
-                            </div>
+
+                <!-- Destaque: Jardim de Chuva Inteligente -->
+                <article class="feature reveal" id="jardim-de-chuva">
+                    <div class="feature__info">
+                        <span class="pill pill--green"><i class="fa-solid fa-seedling"></i> IoT · Meio ambiente</span>
+                        <h3>Jardim de Chuva Inteligente</h3>
+                        <p>
+                            Sistema de monitoramento e automação para <strong>jardins de chuva</strong> — áreas
+                            verdes que captam e infiltram a água da chuva, reduzindo alagamentos. Placas
+                            <strong>ESP32</strong> com sensores enviam leituras via <strong>MQTT</strong> para uma
+                            <strong>API</strong> que armazena os dados, dispara automações (como ligar uma válvula solenóide se o solo estiver seco) e alimenta um <strong>painel web</strong> com gráficos em tempo real.
+                        </p>
+                        <p class="feature__credit">
+                            <i class="fa-solid fa-building-columns"></i> Desenvolvido na Incubadora do IFPR — Campus Paranaguá.
+                        </p>
+
+                        <ul class="feature__list">
+                            <li><i class="fa-solid fa-chart-line"></i> Dashboard com histórico e gráficos das leituras</li>
+                            <li><i class="fa-solid fa-robot"></i> Automações e acionamento remoto de atuadores</li>
+                            <li><i class="fa-solid fa-bell"></i> Alertas e notificações</li>
+                            <li><i class="fa-solid fa-users-gear"></i> Organizações, jardins e níveis de acesso (visitante, usuário e administrador)</li>
+                        </ul>
+
+                        <div class="tags">
+                            <span>ESP32</span><span>MQTT</span><span>AdonisJS</span><span>TypeScript</span>
+                            <span>MySQL</span><span>React</span><span>Tailwind</span><span>Recharts</span>
+                        </div>
+
+                        <div class="feature__links">
+                            <a href="https://github.com/Incubadora-IFPR-PGUA/jardimdechuva-api" target="_blank" rel="noopener" class="btn btn--primary btn--sm"><i class="fab fa-github"></i> API</a>
+                            <a href="https://github.com/Incubadora-IFPR-PGUA/jardimdechuva-web" target="_blank" rel="noopener" class="btn btn--ghost btn--sm"><i class="fab fa-github"></i> Painel web</a>
                         </div>
                     </div>
-                </div>
-                
-                <div class="row mt-5">
-                    <div class="col-12 text-center">
-                        <a href="https://github.com/thiago-galvao" target="_blank" class="btn btn-custom btn-lg">Veja todos os projetos no GitHub</a>
-                    </div>
-                </div>
-            </section>
-            <section id="materiais-aula" class="py-5">
-                <div class="row mt-5 mb-5">
-                    <div class="col-12 text-center">
-                        <h2 class="display-4 fw-bold">Materiais de Aula</h2>
-                    </div>
-                </div>
-                <div class="row justify-content-center">
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100 project-card shadow-lg">
-                            <img src="./img/imgem_excel_icone.png" class="card-img-top" alt="Download Planilha Excel">
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Planilha 1</h5>
-                                <p class="card-text">Planilha com dados fictícios de vendas para análise e manipulação para a aula de Excel.</p>
-                                <div class="mt-auto">
-                                    <a href="./arquivos/dados_vendas.xlsx" download="Minha_Planilha_Dados.xlsx" class="btn btn-sm btn-custom me-2">
-                                        <i class="bi bi-download"></i> Baixar Planilha
-                                    </a>
-                                </div>
-                            </div>
+
+                    <div class="feature__visual">
+                        <!-- Fluxo de dados -->
+                        <figure class="flow" aria-label="Fluxo de dados do projeto">
+                            <svg viewBox="0 0 400 330" role="img" aria-labelledby="flowTitle">
+                                <title id="flowTitle">Sensores no ESP32 enviam dados via MQTT para a API, que grava no MySQL e alimenta o painel web</title>
+                                <defs>
+                                    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                                        <path d="M0,0 L10,5 L0,10 z" class="flow__arrowhead"/>
+                                    </marker>
+                                </defs>
+                                <!-- linhas -->
+                                <path class="flow__line" d="M110 55 H160" marker-end="url(#arrow)"/>
+                                <path class="flow__line" d="M240 55 H290" marker-end="url(#arrow)"/>
+                                <path class="flow__line" d="M330 80 V140" marker-end="url(#arrow)"/>
+                                <path class="flow__line" d="M290 165 H240" marker-end="url(#arrow)"/>
+                                <path class="flow__line" d="M330 190 V250" marker-end="url(#arrow)"/>
+                                <path class="flow__line flow__line--dash" d="M300 190 C280 250 180 275 122 275" marker-end="url(#arrow)"/>
+
+                                <!-- nós -->
+                                <g class="flow__node"><rect x="10" y="30" width="100" height="50" rx="12"/><text x="60" y="52">Sensores</text><text x="60" y="68" class="flow__sub">luz · chuva · pH</text></g>
+                                <g class="flow__node"><rect x="160" y="30" width="80" height="50" rx="12"/><text x="200" y="52">ESP32</text><text x="200" y="68" class="flow__sub">Wi-Fi</text></g>
+                                <g class="flow__node flow__node--accent"><rect x="290" y="30" width="100" height="50" rx="12"/><text x="340" y="52">Broker</text><text x="340" y="68" class="flow__sub">MQTT · TLS</text></g>
+                                <g class="flow__node flow__node--accent"><rect x="290" y="140" width="100" height="50" rx="12"/><text x="340" y="162">API REST</text><text x="340" y="178" class="flow__sub">AdonisJS</text></g>
+                                <g class="flow__node"><rect x="160" y="140" width="80" height="50" rx="12"/><text x="200" y="162">MySQL</text><text x="200" y="178" class="flow__sub">Persistência</text></g>
+                                <g class="flow__node"><rect x="290" y="250" width="100" height="50" rx="12"/><text x="340" y="272">Painel web</text><text x="340" y="288" class="flow__sub">React</text></g>
+                                <g class="flow__node flow__node--green"><rect x="10" y="250" width="110" height="50" rx="12"/><text x="65" y="272">Atuadores</text><text x="65" y="288" class="flow__sub">Automação</text></g>
+                            </svg>
+                        </figure>
+
+                        <div class="sensors">
+                            <h4>Sensores</h4>
+                            <ul>
+                                <li><i class="fa-solid fa-sun"></i><span><strong>TEMT6000</strong> Luminosidade</span><em class="status status--ok">Em produção</em></li>
+                                <li><i class="fa-solid fa-cloud-rain"></i><span><strong>FD10</strong> Chuva / nível de água</span><em class="status">Em teste</em></li>
+                                <li><i class="fa-solid fa-temperature-half"></i><span><strong>DHT22</strong> Temperatura e umidade</span><em class="status">Em teste</em></li>
+                                <li><i class="fa-solid fa-flask"></i><span><strong>PH4502C</strong> pH da água</span><em class="status">Em teste</em></li>
+                            </ul>
                         </div>
                     </div>
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100 project-card shadow-lg">
-                            <img src="./img/imgem_excel_icone.png" class="card-img-top" alt="Download Planilha Excel">
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Planilha 2</h5>
-                                <p class="card-text">Planilha com dados fictícios de vendas por região para análise e manipulação para a aula de Excel.</p>
-                                <div class="mt-auto">
-                                    <a href="./arquivos/vendas_regiao.xlsx" download="Minha_Planilha_Dados.xlsx" class="btn btn-sm btn-custom me-2">
-                                        <i class="bi bi-download"></i> Baixar Planilha
-                                    </a>
-                                </div>
-                            </div>
+                </article>
+
+                <!-- Outros projetos -->
+                <div class="projects">
+                    <article class="project-card reveal">
+                        <div class="project-card__img">
+                            <img src="./img/home_burguer.png" alt="Tela inicial do sistema Dom Pedro's Burguer" loading="lazy">
                         </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100 project-card shadow-lg">
-                            <img src="./img/imgem_excel_icone.png" class="card-img-top" alt="Download Planilha Excel">
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Planilha 3</h5>
-                                <p class="card-text">Planilha básica para treinamento de inserção/exclusão de colunas e linhas.</p>
-                                <div class="mt-auto">
-                                    <a href="./arquivos/tabela_basica.xlsx" download="Minha_Planilha_Dados.xlsx" class="btn btn-sm btn-custom me-2">
-                                        <i class="bi bi-download"></i> Baixar Planilha
-                                    </a>
-                                </div>
+                        <div class="project-card__body">
+                            <h3>Dom Pedro's Burguer</h3>
+                            <p>Sistema web feito com Javalin para gerenciamento de pedidos de uma hamburgueria.</p>
+                            <div class="tags">
+                                <span>Java</span><span>Javalin</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JS</span>
                             </div>
+                            <a href="https://github.com/thiago-galvao/dompedroburguer/tree/main/application/dompedroburguer" target="_blank" rel="noopener" class="link-arrow">Ver código <i class="fa-solid fa-arrow-right"></i></a>
                         </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100 project-card shadow-lg">
-                            <img src="./img/imgem_excel_icone.png" class="card-img-top" alt="Download Planilha Excel">
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Excel 2 - Planilha 1</h5>
-                                <p class="card-text">Planilha com dados fictícios de vendas e produtos para realização das atividades em sala.</p>
-                                <div class="mt-auto">
-                                    <a href="./arquivos/relatorio_dinamico_vendas.xlsx" download="Minha_Planilha_Dados.xlsx" class="btn btn-sm btn-custom me-2">
-                                        <i class="bi bi-download"></i> Baixar Planilha
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100 project-card shadow-lg">
-                            <img src="./img/imgem_excel_icone.png" class="card-img-top" alt="Download Planilha Excel">
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Excel 2 - Planilha 2</h5>
-                                <p class="card-text">Planilha com dados fictícios de vendas e produtos para realização das atividades em sala.</p>
-                                <div class="mt-auto">
-                                    <a href="./arquivos/gestao_atendimentos_clinicos.xlsx" download="Minha_Planilha_Dados.xlsx" class="btn btn-sm btn-custom me-2">
-                                        <i class="bi bi-download"></i> Baixar Planilha
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100 project-card shadow-lg">
-                            <img src="./img/imgem_excel_icone.png" class="card-img-top" alt="Download Planilha Excel">
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Excel 2 - Planilha 3</h5>
-                                <p class="card-text">Planilha com dados fictícios de vendas e produtos para realização das atividades em sala.</p>
-                                <div class="mt-auto">
-                                    <a href="./arquivos/atividades_funcoes_texto_excel.xlsx" download="Minha_Planilha_Dados.xlsx" class="btn btn-sm btn-custom me-2">
-                                        <i class="bi bi-download"></i> Baixar Planilha
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100 project-card shadow-lg">
-                            <img src="./img/imgem_excel_icone.png" class="card-img-top" alt="Download Planilha Excel">
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Excel 2 - Prova</h5>
-                                <p class="card-text">Planilha com dados fictícios para realização da prova de Excel II em sala.</p>
-                                <div class="mt-auto">
-                                    <a href="./arquivos/prova_excel_2.xlsx" download="Minha_Planilha_Dados.xlsx" class="btn btn-sm btn-custom me-2">
-                                        <i class="bi bi-download"></i> Baixar Planilha
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100 project-card shadow-lg">
-                            <img src="./img/imgem_excel_icone.png" class="card-img-top" alt="Download Planilha Excel">
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">E1- A1 – Exerc. 1</h5>
-                                <p class="card-text">Planilha com exercícios para fixação do conteúdo da aula introdutória de Excel.</p>
-                                <div class="mt-auto">
-                                    <a href="./arquivos/e1-a1-ex1.xlsx" download="e1-a1-ex1.xlsx" class="btn btn-sm btn-custom me-2">
-                                        <i class="bi bi-download"></i> Baixar Planilha
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-6 mb-4">
-                        <div class="card h-100 project-card shadow-lg">
-                            <img src="./img/imgem_excel_icone.png" class="card-img-top" alt="Download Planilha Excel">
-                            <div class="card-body d-flex flex-column">
-                                <h5 class="card-title fw-bold">Exercícios Tabela Dinâmica</h5>
-                                <p class="card-text">Planilha com exercícios para fixação do conteúdo da aula de Tabela Dinâmica.</p>
-                                <div class="mt-auto">
-                                    <a href="./arquivos/Exercicios_Tabela_Dinamica.xlsx" download="exercicios-tabela-dinamica.xlsx" class="btn btn-sm btn-custom me-2">
-                                        <i class="bi bi-download"></i> Baixar Planilha
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    </article>
+
+                    <a href="https://github.com/thiago-galvao" target="_blank" rel="noopener" class="project-card project-card--more reveal">
+                        <i class="fab fa-github"></i>
+                        <h3>Mais no GitHub</h3>
+                        <p>Veja todos os meus repositórios e acompanhe o que estou construindo.</p>
+                        <span class="link-arrow">github.com/thiago-galvao <i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
                 </div>
             </div>
         </section>
-        <section id="contato" class="py-5">
+
+        <!-- ============ MATERIAIS DE AULA ============ -->
+        <section id="materiais-aula" class="section section--alt">
             <div class="container">
-                <div class="row mb-5">
-                    <div class="col-12 text-center">
-                        <h2 class="display-4 fw-bold">Entre em Contato</h2>
-                        <p class="lead">Gostaria de discutir um projeto ou apenas dizer Olá? Me envie uma mensagem!</p>
-                    </div>
+                <div class="section__head reveal">
+                    <span class="eyebrow">Cebrac · Informática</span>
+                    <h2>Materiais de aula</h2>
+                    <p>Baixe as planilhas usadas nas aulas e atividades. Use os filtros para encontrar o material do seu módulo.</p>
                 </div>
-                <div class="row justify-content-center">
-                    <div class="col-lg-6 col-md-8 mb-5">
-                        <form id="contactForm"  method="POST" action="https://api.web3forms.com/submit" class="mb-5">
-                            <input type="hidden" name="access_key" value="fd5b03db-60ea-45d7-a99d-0f2247d0d436">
-                            <div class="mb-3">
-                                <label for="nome" class="form-label">Seu Nome</label>
-                                <input type="text" class="form-control" id="nome" name="Nome" required>
-                            </div>
-                            <div class="mb-3">
-                                <label for="email" class="form-label">Seu Email</label>
-                                <input type="email" class="form-control" id="email" name="_replyto" required>
-                            </div>
-                            <div class="mb-3">
-                                <label for="mensagem" class="form-label">Mensagem</label>
-                                <textarea class="form-control" id="mensagem" rows="4" name="Mensagem" required></textarea>
-                            </div>
-                            <button type="submit" class="btn btn-primary btn-lg w-100">Enviar Mensagem</button>
-                        </form>
-                    </div>
+
+                <div class="materials__toolbar">
+                    <div class="filters" id="materialFilters" role="tablist" aria-label="Filtrar por módulo"></div>
+                    <label class="search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="search" id="materialSearch" placeholder="Buscar material..." aria-label="Buscar material">
+                    </label>
                 </div>
+
+                <div class="materials" id="materialsGrid" aria-live="polite"></div>
+                <p class="materials__empty" id="materialsEmpty" hidden>Nenhum material encontrado.</p>
+            </div>
+        </section>
+
+        <!-- ============ CONTATO ============ -->
+        <section id="contato" class="section">
+            <div class="container contact">
+                <div class="contact__info reveal">
+                    <span class="eyebrow">Contato</span>
+                    <h2>Vamos conversar?</h2>
+                    <p>Quer discutir um projeto, tirar uma dúvida sobre as aulas ou só dizer olá? Me mande uma mensagem.</p>
+                    <ul class="contact__list">
+                        <li><i class="fa-solid fa-envelope"></i> thiago-correia_@hotmail.com</li>
+                        <li><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/thiagoo-galvao" target="_blank" rel="noopener">linkedin.com/in/thiagoo-galvao</a></li>
+                        <li><i class="fab fa-github"></i> <a href="https://github.com/thiago-galvao" target="_blank" rel="noopener">github.com/thiago-galvao</a></li>
+                    </ul>
+                </div>
+
+                <form id="contactForm" class="contact__form reveal" method="POST" action="https://formspree.io/f/mqardlao">
+                    <div class="field">
+                        <label for="nome">Seu nome</label>
+                        <input type="text" id="nome" name="Nome" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Seu e-mail</label>
+                        <input type="email" id="email" name="_replyto" autocomplete="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="Mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--block"><i class="fa-solid fa-paper-plane"></i> Enviar mensagem</button>
+                    <p class="form-status" id="formStatus" role="status"></p>
+                </form>
             </div>
         </section>
     </main>
 
-
-
-    <footer>
-        <div class="footer-custom py-4 py-md-5">
-            <div class="container">
-                <div class="row text-center text-md-start">
-                    
-                    <div class="col-md-4 mb-4 mb-md-0">
-                        <h5 class="fw-bold text-uppercase mb-3">LabGalvão</h5>
-                        <p class="text-white-50">Transformando ideias em código.</p>
-                        <p class="mb-0">
-                            <i class="fas fa-envelope me-2"></i> thiago-correia_@hotmail.com
-                        </p>
-                    </div>
-                    
-                    <div class="col-md-4 mb-4 mb-md-0">
-                        <h5 class="fw-bold text-uppercase mb-3">Navegação</h5>
-                        <ul class="list-unstyled">
-                            <li><a href="#" class="text-white-50 text-decoration-none">Início</a></li>
-                            <li><a href="#sobremim" class="text-white-50 text-decoration-none">Sobre mim</a></li>
-                            <li><a href="#projetos" class="text-white-50 text-decoration-none">Portifólio</a></li>
-                            <li><a href="#contato" class="text-white-50 text-decoration-none">Contato</a></li>
-                        </ul>
-                    </div>
-
-                    <div class="col-md-4 text-center text-md-start">
-                        <h5 class="fw-bold text-uppercase mb-3">Conecte-se</h5>
-                        <div class="social-icons">
-                            <a href="https://www.linkedin.com/in/thiagoo-galvao" target="_blank" class="social-link me-3" title="LinkedIn"><i class="fab fa-linkedin fa-2x"></i></a>
-                            <a href="https://github.com/thiago-galvao" target="_blank" class="social-link me-3" title="GitHub"><i class="fab fa-github fa-2x"></i></a>
-                            <a href="https://www.facebook.com/thiago.correia.1238292/" target="_blank" class="social-link me-3" title="Facebook"><i class="fab fa-facebook fa-2x"></i></a>
-                            <a href="https://www.instagram.com/thiagoo.galvao/" target="_blank" class="social-link" title="Instagram"><i class="fab fa-instagram fa-2x"></i></a>
-                        </div>
-                        <p class="mt-3 text-white-50 small">Desenvolvimento front-end e back-end.</p>
-                    </div>
-                </div>
-                
-                <hr class="my-4 text-white-50">
-
-                <div class="row">
-                    <div class="col-12 text-center">
-                        <p class="text-white-50 small mb-0">&copy; <span id="currentYear"></span> Thiago Galvão | Todos os direitos reservados.</p>
-                    </div>
-                </div>
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div>
+                <a href="#topo" class="nav__brand">
+                    <img src="./img/logo.png" alt="" width="32" height="32">
+                    <span>Lab<strong>Galvão</strong></span>
+                </a>
+                <p>Transformando ideias em código.</p>
+            </div>
+            <nav class="footer__nav" aria-label="Rodapé">
+                <a href="#sobremim">Sobre</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#materiais-aula">Aulas</a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <div class="footer__social">
+                <a href="https://www.linkedin.com/in/thiagoo-galvao" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/thiago-galvao" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/thiagoo.galvao/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/thiago.correia.1238292/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
             </div>
         </div>
+        <p class="footer__copy">&copy; <span id="currentYear">2026</span> Thiago Galvão · Todos os direitos reservados.</p>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <button class="to-top" id="toTop" type="button" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up"></i></button>
+
     <script src="./js/script.js"></script>
 </body>
 </html>
