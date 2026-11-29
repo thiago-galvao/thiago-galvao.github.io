@@ -77,6 +77,7 @@ function initNav() {
         trigger.addEventListener('click', () => {
             const open = !item.classList.contains('is-open');
             closeDrops();
+            item.classList.remove('is-suppressed');
             setDrop(item, open);
         });
     });
@@ -92,6 +93,14 @@ function initNav() {
     };
     burger.addEventListener('click', () => setMenu(!links.classList.contains('is-open')));
     links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { setMenu(false); a.blur(); }));
+    // Clicou num item da lista: o ponteiro continua sobre ela, entao o :hover
+    // a manteria aberta. Suprime ate o mouse sair.
+    links.querySelectorAll('.dropdown a').forEach(a => a.addEventListener('click', () => {
+        const item = a.closest('.nav__item');
+        if (!item || !item.matches(':hover')) return;
+        item.classList.add('is-suppressed');
+        item.addEventListener('mouseleave', () => item.classList.remove('is-suppressed'), { once: true });
+    }));
     document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
     const onScroll = () => {

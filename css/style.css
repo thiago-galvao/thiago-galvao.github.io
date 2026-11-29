@@ -164,6 +164,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .nav__item:hover > .dropdown,
 .nav__item.is-open > .dropdown,
 .nav__item:has(:focus-visible) > .dropdown { opacity: 1; transform: none; pointer-events: auto; }
+.nav__item.is-suppressed:hover > .dropdown { opacity: 0; transform: translateY(-6px); pointer-events: none; }
 .nav__links .dropdown a { display: flex; align-items: center; gap: .65em; white-space: nowrap; }
 .nav__links .dropdown a:hover,
 .nav__links .dropdown a.is-active { color: var(--text); background: var(--surface-2); }
@@ -195,6 +196,9 @@ ul { margin: 0; padding: 0; list-style: none; }
         opacity: 1; transform: none; pointer-events: auto;
     }
     .nav__item.is-open > .dropdown { display: grid; }
+    /* No toque o :hover fica preso; a seta segue o estado real */
+    .nav__item:hover .nav__trigger i { transform: none; }
+    .nav__item.is-open .nav__trigger i { transform: rotate(180deg); }
 }
 
 /* ---------- Hero ---------- */
