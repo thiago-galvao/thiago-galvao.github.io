@@ -137,6 +137,38 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .nav__links a:hover, .nav__links a.is-active { color: var(--text); background: var(--surface); }
 
+/* Menu suspenso "Aulas" */
+.nav__item { position: relative; }
+.nav__trigger {
+    display: inline-flex; align-items: center; gap: .5em;
+    padding: .5em .9em; border-radius: 10px;
+    font: inherit; font-size: .95rem; font-weight: 500;
+    color: var(--muted); background: none; border: 0; cursor: pointer;
+    transition: color .2s ease, background .2s ease;
+}
+.nav__trigger:hover,
+.nav__trigger.is-active,
+.nav__item.is-open .nav__trigger { color: var(--text); background: var(--surface); }
+.nav__trigger i { font-size: .7rem; transition: transform .25s ease; }
+.nav__item:hover .nav__trigger i,
+.nav__item.is-open .nav__trigger i { transform: rotate(180deg); }
+
+.dropdown {
+    position: absolute; top: 100%; left: 0; min-width: 236px; z-index: 5;
+    display: grid; gap: 2px; padding: 8px;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 14px; box-shadow: var(--shadow);
+    opacity: 0; transform: translateY(-6px); pointer-events: none;
+    transition: opacity .18s ease, transform .18s ease;
+}
+.nav__item:hover > .dropdown,
+.nav__item.is-open > .dropdown,
+.nav__item:has(:focus-visible) > .dropdown { opacity: 1; transform: none; pointer-events: auto; }
+.nav__links .dropdown a { display: flex; align-items: center; gap: .65em; white-space: nowrap; }
+.nav__links .dropdown a:hover,
+.nav__links .dropdown a.is-active { color: var(--text); background: var(--surface-2); }
+.dropdown a i { width: 1.15em; text-align: center; color: var(--accent); font-size: .9rem; }
+
 .nav__actions { display: flex; gap: 8px; }
 .nav__burger { display: none; }
 
@@ -151,6 +183,18 @@ ul { margin: 0; padding: 0; list-style: none; }
     }
     .nav__links.is-open { opacity: 1; transform: none; pointer-events: auto; }
     .nav__links a { padding: .8em 1em; font-size: 1.05rem; }
+
+    /* Menu suspenso: abre no toque, empurrando a lista */
+    .nav__item { width: 100%; }
+    .nav__trigger { width: 100%; justify-content: space-between; padding: .8em 1em; font-size: 1.05rem; }
+    .dropdown {
+        position: static; min-width: 0; display: none;
+        margin: 2px 0 6px 14px; padding: 2px 0;
+        background: none; border: 0; border-left: 2px solid var(--border);
+        border-radius: 0; box-shadow: none;
+        opacity: 1; transform: none; pointer-events: auto;
+    }
+    .nav__item.is-open > .dropdown { display: grid; }
 }
 
 /* ---------- Hero ---------- */
@@ -348,7 +392,6 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .filter-btn:hover { color: var(--text); }
 .filter-btn[aria-selected="true"] { background: var(--grad); color: #fff; border-color: transparent; }
-.filter-btn .count { opacity: .75; font-weight: 500; margin-left: .3em; }
 .search {
     display: flex; align-items: center; gap: 10px; min-width: 240px; flex: 0 1 300px;
     padding: .55em 1em; border-radius: 999px; background: var(--surface); border: 1px solid var(--border);

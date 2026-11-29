@@ -63,13 +63,35 @@ function initNav() {
     const burger = document.getElementById('menuToggle');
     const toTop = document.getElementById('toTop');
 
+    // Menus suspensos ("Aulas"): hover no desktop, toque no mobile
+    const dropItems = Array.from(links.querySelectorAll('.nav__item'));
+    const setDrop = (item, open) => {
+        item.classList.toggle('is-open', open);
+        const trigger = item.querySelector('.nav__trigger');
+        if (trigger) trigger.setAttribute('aria-expanded', String(open));
+    };
+    const closeDrops = () => dropItems.forEach(item => setDrop(item, false));
+    dropItems.forEach(item => {
+        const trigger = item.querySelector('.nav__trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', () => {
+            const open = !item.classList.contains('is-open');
+            closeDrops();
+            setDrop(item, open);
+        });
+    });
+    document.addEventListener('click', e => {
+        if (!(e.target instanceof Element) || !e.target.closest('.nav__item')) closeDrops();
+    });
+
     const setMenu = (open) => {
         links.classList.toggle('is-open', open);
         burger.setAttribute('aria-expanded', String(open));
         burger.querySelector('i').className = open ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+        if (!open) closeDrops();
     };
     burger.addEventListener('click', () => setMenu(!links.classList.contains('is-open')));
-    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { setMenu(false); a.blur(); }));
     document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
     const onScroll = () => {
@@ -98,8 +120,12 @@ function initNav() {
             let current = null;
             map.forEach((a, sec) => { if (visible.has(sec)) current = a; });
             if (current) {
-                links.querySelectorAll('a').forEach(a => a.classList.remove('is-active'));
+                links.querySelectorAll('a, .nav__trigger').forEach(el => el.classList.remove('is-active'));
                 current.classList.add('is-active');
+                // Link dentro de um menu suspenso: acende o botao que o contem
+                const item = current.closest('.nav__item');
+                const trigger = item && item.querySelector('.nav__trigger');
+                if (trigger) trigger.classList.add('is-active');
             }
         }, { rootMargin: '-45% 0px -50% 0px' });
         map.forEach((_, sec) => io.observe(sec));
@@ -150,10 +176,9 @@ function initMaterials() {
 
     const normalizar = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
-    filters.innerHTML = modulos.map(mod => {
-        const n = mod === TODOS ? MATERIAIS.length : MATERIAIS.filter(m => m.modulo === mod).length;
-        return `<button type="button" class="filter-btn" role="tab" data-mod="${mod}" aria-selected="${mod === ativo}">${mod}<span class="count">${n}</span></button>`;
-    }).join('');
+    filters.innerHTML = modulos.map(mod =>
+        `<button type="button" class="filter-btn" role="tab" data-mod="${mod}" aria-selected="${mod === ativo}">${mod}</button>`
+    ).join('');
 
     const render = () => {
         const q = normalizar(search.value.trim());
