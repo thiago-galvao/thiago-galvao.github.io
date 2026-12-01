@@ -10,16 +10,17 @@
    "modulo" vira automaticamente um botão de filtro.
    --------------------------------------------------------- */
 const MATERIAIS = [
-    { modulo: 'Excel 1', titulo: 'Planilha 1 — Dados de vendas',      descricao: 'Planilha com dados fictícios de vendas para análise e manipulação na aula de Excel.', arquivo: 'dados_vendas.xlsx' },
-    { modulo: 'Excel 1', titulo: 'Planilha 2 — Vendas por região',    descricao: 'Dados fictícios de vendas por região para análise e manipulação na aula de Excel.',   arquivo: 'vendas_regiao.xlsx' },
-    { modulo: 'Excel 1', titulo: 'Planilha 3 — Tabela básica',        descricao: 'Treinamento de inserção e exclusão de linhas e colunas.',                               arquivo: 'tabela_basica.xlsx' },
-    { modulo: 'Excel 1', titulo: 'E1 · A1 — Exercício 1',             descricao: 'Exercícios para fixação do conteúdo da aula introdutória de Excel.',                    arquivo: 'e1-a1-ex1.xlsx' },
-    { modulo: 'Excel 1', titulo: 'E1 · A4 — Exercício 1',             descricao: 'Exercícios para fixação do conteúdo da aula 4 de Excel.',                               arquivo: 'e1-a4-ex1.xlsx' },
-    { modulo: 'Excel 2', titulo: 'Excel 2 — Planilha 1',              descricao: 'Dados fictícios de vendas e produtos para as atividades em sala.',                       arquivo: 'relatorio_dinamico_vendas.xlsx' },
-    { modulo: 'Excel 2', titulo: 'Excel 2 — Planilha 2',              descricao: 'Gestão de atendimentos clínicos para as atividades em sala.',                           arquivo: 'gestao_atendimentos_clinicos.xlsx' },
-    { modulo: 'Excel 2', titulo: 'Excel 2 — Planilha 3',              descricao: 'Atividades com funções de texto no Excel.',                                             arquivo: 'atividades_funcoes_texto_excel.xlsx' },
-    { modulo: 'Excel 2', titulo: 'Exercícios de Tabela Dinâmica',     descricao: 'Exercícios para fixação do conteúdo da aula de Tabela Dinâmica.',                       arquivo: 'Exercicios_Tabela_Dinamica.xlsx' },
-    { modulo: 'Excel 2', titulo: 'Excel 2 — Prova',                   descricao: 'Planilha com dados fictícios para a prova de Excel II em sala.',                        arquivo: 'prova_excel_2.xlsx' },
+    { modulo: 'Excel 1', titulo: 'Planilha 1 — Dados de vendas', descricao: 'Planilha com dados fictícios de vendas para análise e manipulação na aula de Excel.', arquivo: 'dados_vendas.xlsx' },
+    { modulo: 'Excel 1', titulo: 'Planilha 2 — Vendas por região', descricao: 'Dados fictícios de vendas por região para análise e manipulação na aula de Excel.', arquivo: 'vendas_regiao.xlsx' },
+    { modulo: 'Excel 1', titulo: 'Planilha 3 — Tabela básica', descricao: 'Treinamento de inserção e exclusão de linhas e colunas.', arquivo: 'tabela_basica.xlsx' },
+    { modulo: 'Excel 1', titulo: 'E1 · A1 — Exercício 1', descricao: 'Exercícios para fixação do conteúdo da aula introdutória de Excel.', arquivo: 'e1-a1-ex1.xlsx' },
+    { modulo: 'Excel 1', titulo: 'E1 · A4 — Exercício 1', descricao: 'Exercícios para fixação do conteúdo da aula 4 de Excel.', arquivo: 'e1-a4-ex1.xlsx' },
+    { modulo: 'Excel 2', titulo: 'Excel 2 — Planilha 1', descricao: 'Dados fictícios de vendas e produtos para as atividades em sala.', arquivo: 'relatorio_dinamico_vendas.xlsx' },
+    { modulo: 'Excel 2', titulo: 'Excel 2 — Planilha 2', descricao: 'Gestão de atendimentos clínicos para as atividades em sala.', arquivo: 'gestao_atendimentos_clinicos.xlsx' },
+    { modulo: 'Excel 2', titulo: 'Excel 2 — Planilha 3', descricao: 'Atividades com funções de texto no Excel.', arquivo: 'atividades_funcoes_texto_excel.xlsx' },
+    { modulo: 'Excel 2', titulo: 'Exercícios de Tabela Dinâmica', descricao: 'Exercícios para fixação do conteúdo da aula de Tabela Dinâmica.', arquivo: 'Exercicios_Tabela_Dinamica.xlsx' },
+    { modulo: 'Excel 2', titulo: 'Excel 2 — Prova', descricao: 'Planilha com dados fictícios para a prova de Excel II em sala.', arquivo: 'prova_excel_2.xlsx' },
+    { modulo: 'Excel 2', titulo: 'Base de Dados TXT', descricao: 'Arquivo com dados fictícios para fixação do conteúdo.', arquivo: 'base_de_dados.txt' },
 ];
 
 const TODOS = 'Todos';
