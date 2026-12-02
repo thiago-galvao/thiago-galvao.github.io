@@ -99,3 +99,1003 @@ V0097;02/02/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
 V0098;02/02/2026;Audio;Caixa de Som;2;220,00;115,00
 V0099;02/02/2026;Acessorios;Suporte Monitor;4;180,00;85,00
 V0100;03/02/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0001;01/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0002;01/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0003;01/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0004;02/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0005;02/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0006;02/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0007;03/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0008;03/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0009;03/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0010;04/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0011;04/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0012;04/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0013;05/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0014;05/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0015;05/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0016;06/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0017;06/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0018;06/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0019;07/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0020;07/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0021;07/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0022;08/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0023;08/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0024;08/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0025;09/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0026;09/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0027;09/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0028;10/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0029;10/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0030;10/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0031;11/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0032;11/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0033;11/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0034;12/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0035;12/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0036;12/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0037;13/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0038;13/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0039;13/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0040;14/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0041;14/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0042;14/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0043;15/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0044;15/01/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0045;15/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0046;16/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0047;16/01/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0048;16/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0049;17/01/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0050;17/01/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0051;17/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0052;18/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0053;18/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0054;18/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0055;19/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0056;19/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0057;19/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0058;20/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0059;20/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0060;20/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0061;21/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0062;21/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0063;21/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0064;22/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0065;22/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0066;22/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0067;23/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0068;23/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0069;23/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0070;24/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0071;24/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0072;24/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0073;25/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0074;25/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0075;25/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0076;26/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0077;26/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0078;26/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0079;27/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0080;27/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0081;27/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0082;28/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0083;28/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0084;28/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0085;29/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0086;29/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0087;29/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0088;30/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0089;30/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0090;30/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0091;31/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0092;31/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0093;31/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0094;01/02/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0095;01/02/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0096;01/02/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0097;02/02/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0098;02/02/2026;Audio;Caixa de Som;2;220,00;115,00
+V0099;02/02/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0100;03/02/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0001;01/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0002;01/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0003;01/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0004;02/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0005;02/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0006;02/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0007;03/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0008;03/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0009;03/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0010;04/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0011;04/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0012;04/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0013;05/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0014;05/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0015;05/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0016;06/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0017;06/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0018;06/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0019;07/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0020;07/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0021;07/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0022;08/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0023;08/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0024;08/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0025;09/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0026;09/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0027;09/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0028;10/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0029;10/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0030;10/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0031;11/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0032;11/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0033;11/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0034;12/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0035;12/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0036;12/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0037;13/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0038;13/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0039;13/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0040;14/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0041;14/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0042;14/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0043;15/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0044;15/01/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0045;15/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0046;16/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0047;16/01/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0048;16/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0049;17/01/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0050;17/01/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0051;17/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0052;18/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0053;18/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0054;18/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0055;19/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0056;19/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0057;19/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0058;20/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0059;20/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0060;20/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0061;21/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0062;21/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0063;21/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0064;22/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0065;22/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0066;22/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0067;23/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0068;23/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0069;23/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0070;24/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0071;24/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0072;24/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0073;25/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0074;25/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0075;25/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0076;26/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0077;26/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0078;26/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0079;27/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0080;27/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0081;27/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0082;28/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0083;28/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0084;28/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0085;29/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0086;29/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0087;29/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0088;30/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0089;30/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0090;30/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0091;31/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0092;31/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0093;31/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0094;01/02/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0095;01/02/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0096;01/02/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0097;02/02/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0098;02/02/2026;Audio;Caixa de Som;2;220,00;115,00
+V0099;02/02/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0100;03/02/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0001;01/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0002;01/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0003;01/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0004;02/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0005;02/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0006;02/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0007;03/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0008;03/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0009;03/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0010;04/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0011;04/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0012;04/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0013;05/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0014;05/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0015;05/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0016;06/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0017;06/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0018;06/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0019;07/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0020;07/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0021;07/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0022;08/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0023;08/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0024;08/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0025;09/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0026;09/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0027;09/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0028;10/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0029;10/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0030;10/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0031;11/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0032;11/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0033;11/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0034;12/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0035;12/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0036;12/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0037;13/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0038;13/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0039;13/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0040;14/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0041;14/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0042;14/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0043;15/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0044;15/01/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0045;15/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0046;16/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0047;16/01/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0048;16/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0049;17/01/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0050;17/01/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0051;17/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0052;18/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0053;18/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0054;18/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0055;19/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0056;19/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0057;19/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0058;20/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0059;20/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0060;20/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0061;21/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0062;21/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0063;21/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0064;22/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0065;22/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0066;22/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0067;23/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0068;23/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0069;23/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0070;24/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0071;24/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0072;24/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0073;25/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0074;25/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0075;25/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0076;26/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0077;26/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0078;26/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0079;27/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0080;27/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0081;27/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0082;28/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0083;28/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0084;28/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0085;29/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0086;29/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0087;29/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0088;30/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0089;30/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0090;30/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0091;31/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0092;31/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0093;31/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0094;01/02/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0095;01/02/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0096;01/02/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0097;02/02/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0098;02/02/2026;Audio;Caixa de Som;2;220,00;115,00
+V0099;02/02/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0100;03/02/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0001;01/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0002;01/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0003;01/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0004;02/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0005;02/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0006;02/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0007;03/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0008;03/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0009;03/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0010;04/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0011;04/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0012;04/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0013;05/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0014;05/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0015;05/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0016;06/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0017;06/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0018;06/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0019;07/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0020;07/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0021;07/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0022;08/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0023;08/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0024;08/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0025;09/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0026;09/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0027;09/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0028;10/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0029;10/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0030;10/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0031;11/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0032;11/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0033;11/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0034;12/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0035;12/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0036;12/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0037;13/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0038;13/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0039;13/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0040;14/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0041;14/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0042;14/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0043;15/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0044;15/01/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0045;15/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0046;16/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0047;16/01/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0048;16/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0049;17/01/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0050;17/01/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0051;17/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0052;18/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0053;18/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0054;18/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0055;19/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0056;19/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0057;19/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0058;20/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0059;20/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0060;20/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0061;21/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0062;21/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0063;21/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0064;22/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0065;22/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0066;22/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0067;23/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0068;23/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0069;23/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0070;24/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0071;24/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0072;24/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0073;25/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0074;25/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0075;25/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0076;26/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0077;26/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0078;26/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0079;27/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0080;27/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0081;27/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0082;28/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0083;28/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0084;28/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0085;29/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0086;29/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0087;29/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0088;30/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0089;30/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0090;30/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0091;31/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0092;31/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0093;31/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0094;01/02/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0095;01/02/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0096;01/02/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0097;02/02/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0098;02/02/2026;Audio;Caixa de Som;2;220,00;115,00
+V0099;02/02/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0100;03/02/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0001;01/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0002;01/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0003;01/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0004;02/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0005;02/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0006;02/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0007;03/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0008;03/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0009;03/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0010;04/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0011;04/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0012;04/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0013;05/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0014;05/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0015;05/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0016;06/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0017;06/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0018;06/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0019;07/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0020;07/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0021;07/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0022;08/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0023;08/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0024;08/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0025;09/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0026;09/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0027;09/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0028;10/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0029;10/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0030;10/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0031;11/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0032;11/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0033;11/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0034;12/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0035;12/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0036;12/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0037;13/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0038;13/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0039;13/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0040;14/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0041;14/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0042;14/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0043;15/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0044;15/01/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0045;15/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0046;16/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0047;16/01/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0048;16/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0049;17/01/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0050;17/01/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0051;17/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0052;18/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0053;18/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0054;18/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0055;19/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0056;19/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0057;19/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0058;20/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0059;20/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0060;20/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0061;21/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0062;21/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0063;21/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0064;22/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0065;22/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0066;22/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0067;23/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0068;23/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0069;23/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0070;24/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0071;24/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0072;24/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0073;25/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0074;25/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0075;25/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0076;26/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0077;26/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0078;26/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0079;27/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0080;27/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0081;27/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0082;28/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0083;28/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0084;28/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0085;29/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0086;29/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0087;29/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0088;30/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0089;30/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0090;30/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0091;31/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0092;31/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0093;31/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0094;01/02/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0095;01/02/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0096;01/02/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0097;02/02/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0098;02/02/2026;Audio;Caixa de Som;2;220,00;115,00
+V0099;02/02/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0100;03/02/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0001;01/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0002;01/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0003;01/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0004;02/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0005;02/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0006;02/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0007;03/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0008;03/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0009;03/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0010;04/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0011;04/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0012;04/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0013;05/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0014;05/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0015;05/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0016;06/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0017;06/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0018;06/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0019;07/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0020;07/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0021;07/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0022;08/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0023;08/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0024;08/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0025;09/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0026;09/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0027;09/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0028;10/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0029;10/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0030;10/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0031;11/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0032;11/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0033;11/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0034;12/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0035;12/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0036;12/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0037;13/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0038;13/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0039;13/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0040;14/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0041;14/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0042;14/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0043;15/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0044;15/01/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0045;15/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0046;16/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0047;16/01/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0048;16/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0049;17/01/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0050;17/01/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0051;17/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0052;18/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0053;18/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0054;18/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0055;19/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0056;19/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0057;19/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0058;20/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0059;20/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0060;20/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0061;21/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0062;21/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0063;21/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0064;22/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0065;22/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0066;22/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0067;23/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0068;23/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0069;23/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0070;24/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0071;24/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0072;24/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0073;25/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0074;25/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0075;25/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0076;26/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0077;26/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0078;26/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0079;27/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0080;27/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0081;27/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0082;28/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0083;28/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0084;28/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0085;29/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0086;29/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0087;29/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0088;30/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0089;30/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0090;30/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0091;31/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0092;31/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0093;31/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0094;01/02/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0095;01/02/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0096;01/02/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0097;02/02/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0098;02/02/2026;Audio;Caixa de Som;2;220,00;115,00
+V0099;02/02/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0100;03/02/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0001;01/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0002;01/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0003;01/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0004;02/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0005;02/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0006;02/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0007;03/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0008;03/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0009;03/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0010;04/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0011;04/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0012;04/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0013;05/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0014;05/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0015;05/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0016;06/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0017;06/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0018;06/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0019;07/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0020;07/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0021;07/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0022;08/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0023;08/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0024;08/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0025;09/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0026;09/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0027;09/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0028;10/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0029;10/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0030;10/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0031;11/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0032;11/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0033;11/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0034;12/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0035;12/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0036;12/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0037;13/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0038;13/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0039;13/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0040;14/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0041;14/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0042;14/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0043;15/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0044;15/01/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0045;15/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0046;16/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0047;16/01/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0048;16/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0049;17/01/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0050;17/01/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0051;17/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0052;18/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0053;18/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0054;18/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0055;19/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0056;19/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0057;19/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0058;20/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0059;20/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0060;20/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0061;21/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0062;21/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0063;21/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0064;22/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0065;22/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0066;22/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0067;23/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0068;23/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0069;23/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0070;24/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0071;24/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0072;24/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0073;25/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0074;25/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0075;25/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0076;26/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0077;26/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0078;26/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0079;27/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0080;27/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0081;27/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0082;28/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0083;28/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0084;28/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0085;29/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0086;29/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0087;29/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0088;30/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0089;30/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0090;30/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0091;31/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0092;31/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0093;31/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0094;01/02/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0095;01/02/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0096;01/02/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0097;02/02/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0098;02/02/2026;Audio;Caixa de Som;2;220,00;115,00
+V0099;02/02/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0100;03/02/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0001;01/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0002;01/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0003;01/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0004;02/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0005;02/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0006;02/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0007;03/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0008;03/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0009;03/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0010;04/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0011;04/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0012;04/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0013;05/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0014;05/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0015;05/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0016;06/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0017;06/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0018;06/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0019;07/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0020;07/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0021;07/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0022;08/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0023;08/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0024;08/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0025;09/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0026;09/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0027;09/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0028;10/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0029;10/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0030;10/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0031;11/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0032;11/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0033;11/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0034;12/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0035;12/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0036;12/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0037;13/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0038;13/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0039;13/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0040;14/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0041;14/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0042;14/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0043;15/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0044;15/01/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0045;15/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0046;16/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0047;16/01/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0048;16/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0049;17/01/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0050;17/01/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0051;17/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0052;18/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0053;18/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0054;18/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0055;19/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0056;19/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0057;19/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0058;20/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0059;20/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0060;20/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0061;21/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0062;21/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0063;21/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0064;22/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0065;22/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0066;22/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0067;23/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0068;23/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0069;23/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0070;24/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0071;24/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0072;24/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0073;25/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0074;25/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0075;25/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0076;26/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0077;26/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0078;26/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0079;27/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0080;27/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0081;27/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0082;28/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0083;28/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0084;28/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0085;29/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0086;29/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0087;29/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0088;30/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0089;30/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0090;30/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0091;31/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0092;31/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0093;31/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0094;01/02/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0095;01/02/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0096;01/02/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0097;02/02/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0098;02/02/2026;Audio;Caixa de Som;2;220,00;115,00
+V0099;02/02/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0100;03/02/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0001;01/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0002;01/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0003;01/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0004;02/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0005;02/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0006;02/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0007;03/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0008;03/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0009;03/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0010;04/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0011;04/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0012;04/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0013;05/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0014;05/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0015;05/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0016;06/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0017;06/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0018;06/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0019;07/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0020;07/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0021;07/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0022;08/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0023;08/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0024;08/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0025;09/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0026;09/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0027;09/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0028;10/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0029;10/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0030;10/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0031;11/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0032;11/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0033;11/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0034;12/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0035;12/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0036;12/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0037;13/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0038;13/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0039;13/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0040;14/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0041;14/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0042;14/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0043;15/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0044;15/01/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0045;15/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0046;16/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0047;16/01/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0048;16/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0049;17/01/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0050;17/01/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0051;17/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0052;18/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0053;18/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0054;18/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0055;19/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0056;19/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0057;19/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0058;20/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0059;20/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0060;20/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0061;21/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0062;21/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0063;21/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0064;22/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0065;22/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0066;22/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0067;23/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0068;23/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0069;23/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0070;24/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0071;24/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0072;24/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0073;25/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0074;25/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0075;25/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0076;26/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0077;26/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0078;26/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0079;27/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0080;27/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0081;27/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0082;28/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0083;28/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0084;28/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0085;29/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0086;29/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0087;29/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0088;30/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0089;30/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0090;30/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0091;31/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0092;31/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0093;31/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0094;01/02/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0095;01/02/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0096;01/02/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0097;02/02/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0098;02/02/2026;Audio;Caixa de Som;2;220,00;115,00
+V0099;02/02/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0100;03/02/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0001;01/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0002;01/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0003;01/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0004;02/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0005;02/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0006;02/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0007;03/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0008;03/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0009;03/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0010;04/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0011;04/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0012;04/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0013;05/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0014;05/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0015;05/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0016;06/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0017;06/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0018;06/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0019;07/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0020;07/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0021;07/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0022;08/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0023;08/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0024;08/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0025;09/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0026;09/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0027;09/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0028;10/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0029;10/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0030;10/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0031;11/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0032;11/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0033;11/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0034;12/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0035;12/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0036;12/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0037;13/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0038;13/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0039;13/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0040;14/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0041;14/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0042;14/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0043;15/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0044;15/01/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0045;15/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0046;16/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0047;16/01/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0048;16/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0049;17/01/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0050;17/01/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
+V0051;17/01/2026;Perifericos;Mouse Sem Fio;3;95,00;42,00
+V0052;18/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0053;18/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0054;18/01/2026;Perifericos;Teclado Mecanico;4;240,00;130,00
+V0055;19/01/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0056;19/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0057;19/01/2026;Perifericos;Mousepad Gamer;5;65,00;22,00
+V0058;20/01/2026;Audio;Caixa de Som;3;220,00;115,00
+V0059;20/01/2026;Acessorios;Suporte Monitor;2;180,00;85,00
+V0060;20/01/2026;Armazenamento;SSD NVMe 1TB;4;420,00;280,00
+V0061;21/01/2026;Perifericos;Mouse Sem Fio;2;95,00;42,00
+V0062;21/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0063;21/01/2026;Audio;Headset Gamer;1;310,00;175,00
+V0064;22/01/2026;Perifericos;Teclado Mecanico;3;240,00;130,00
+V0065;22/01/2026;Acessorios;Webcam Full HD;4;190,00;95,00
+V0066;22/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0067;23/01/2026;Perifericos;Mousepad Gamer;6;65,00;22,00
+V0068;23/01/2026;Audio;Caixa de Som;2;220,00;115,00
+V0069;23/01/2026;Acessorios;Suporte Monitor;3;180,00;85,00
+V0070;24/01/2026;Armazenamento;SSD NVMe 1TB;5;420,00;280,00
+V0071;24/01/2026;Perifericos;Mouse Sem Fio;4;95,00;42,00
+V0072;24/01/2026;Monitores;Monitor 24pol;1;850,00;580,00
+V0073;25/01/2026;Audio;Headset Gamer;3;310,00;175,00
+V0074;25/01/2026;Perifericos;Teclado Mecanico;2;240,00;130,00
+V0075;25/01/2026;Acessorios;Webcam Full HD;1;190,00;95,00
+V0076;26/01/2026;Monitores;Monitor 27pol;2;1450,00;990,00
+V0077;26/01/2026;Perifericos;Mousepad Gamer;4;65,00;22,00
+V0078;26/01/2026;Audio;Caixa de Som;1;220,00;115,00
+V0079;27/01/2026;Acessorios;Suporte Monitor;5;180,00;85,00
+V0080;27/01/2026;Armazenamento;SSD NVMe 1TB;2;420,00;280,00
+V0081;27/01/2026;Perifericos;Mouse Sem Fio;1;95,00;42,00
+V0082;28/01/2026;Monitores;Monitor 24pol;3;850,00;580,00
+V0083;28/01/2026;Audio;Headset Gamer;2;310,00;175,00
+V0084;28/01/2026;Perifericos;Teclado Mecanico;5;240,00;130,00
+V0085;29/01/2026;Acessorios;Webcam Full HD;3;190,00;95,00
+V0086;29/01/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0087;29/01/2026;Perifericos;Mousepad Gamer;2;65,00;22,00
+V0088;30/01/2026;Audio;Caixa de Som;4;220,00;115,00
+V0089;30/01/2026;Acessorios;Suporte Monitor;1;180,00;85,00
+V0090;30/01/2026;Armazenamento;SSD NVMe 1TB;3;420,00;280,00
+V0091;31/01/2026;Perifericos;Mouse Sem Fio;5;95,00;42,00
+V0092;31/01/2026;Monitores;Monitor 24pol;2;850,00;580,00
+V0093;31/01/2026;Audio;Headset Gamer;4;310,00;175,00
+V0094;01/02/2026;Perifericos;Teclado Mecanico;1;240,00;130,00
+V0095;01/02/2026;Acessorios;Webcam Full HD;2;190,00;95,00
+V0096;01/02/2026;Monitores;Monitor 27pol;1;1450,00;990,00
+V0097;02/02/2026;Perifericos;Mousepad Gamer;3;65,00;22,00
+V0098;02/02/2026;Audio;Caixa de Som;2;220,00;115,00
+V0099;02/02/2026;Acessorios;Suporte Monitor;4;180,00;85,00
+V0100;03/02/2026;Armazenamento;SSD NVMe 1TB;6;420,00;280,00
