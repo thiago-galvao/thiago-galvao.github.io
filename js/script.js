@@ -22,6 +22,8 @@ const MATERIAIS = [
     { modulo: 'Excel 2', titulo: 'Excel 2 — Prova', descricao: 'Planilha com dados fictícios para a prova de Excel II em sala.', arquivo: 'prova_excel_2.xlsx' },
     { modulo: 'Excel 2', titulo: 'Base de Dados TXT', descricao: 'Arquivo com dados fictícios para fixação do conteúdo.', arquivo: 'base_de_dados.txt' },
     { modulo: 'Excel 2', titulo: 'E2 - A2 – Exercício 1', descricao: 'Exercícios para fixação do conteúdo da segunda aula do módulo de Funções no Excel.', arquivo: 'e2-a2-ex1.xlsx' },
+    { modulo: 'Logística', titulo: 'Excel Logística', descricao: 'Planilha para atividades de logística.', arquivo: 'Excel_Logistica_Graficos.xlsx' },
+    { modulo: 'Logística', titulo: 'Excel Logística - Atividade', descricao: 'Planilha para atividades de logística.', arquivo: 'Atividade_Pratica_Relatorio_TMS.xlsx' },
 ];
 
 const TODOS = 'Todos';
