@@ -27,6 +27,7 @@ const MATERIAIS = [
     { modulo: 'Excel 3', titulo: 'Atividade Prática - Filtros', descricao: 'Atividade prática para desenvolvimento das atividades sobre filtros no Excel.', arquivo: 'Exercicios_Excel_Filtros_Classificacao_Protecao.xlsx' },
     { modulo: 'Excel 2', titulo: 'E2 - A4 – Exercício 1', descricao: 'Planilha para acompanhamento prático do conteúdo da quarta aula do módulo de Funções no Excel.', arquivo: 'e2-a4-ex1.xlsx' },
     { modulo: 'Excel 2', titulo: 'E2 - A4 – Exercício 2', descricao: 'Planilha para realização prática do conteúdo da quarta aula do módulo de Funções no Excel.', arquivo: 'e2-a4-ex2.xlsx' },
+    { modulo: 'Excel 2', titulo: 'E2 - A5 – Exercício 1', descricao: 'Planilha para acompanhamento prático do conteúdo da quinta aula do módulo de Funções no Excel.', arquivo: 'e2-a5-ex1.xlsx' },
 ];
 
 const TODOS = 'Todos';
