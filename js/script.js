@@ -25,7 +25,8 @@ const MATERIAIS = [
     { modulo: 'Logística', titulo: 'Planilha Explicativa de Gráficos', descricao: 'Planilha de exercícios para demonstração prática dos conteúdos da aula de logística.', arquivo: 'Excel_Logistica_Graficos.xlsx' },
     { modulo: 'Logística', titulo: 'Atividade Prática - Relatório TMS', descricao: 'Atividade prática para desenvolvimento dos gráficos e Dashboard de logística.', arquivo: 'Atividade_Pratica_Relatorio_TMS.xlsx' },
     { modulo: 'Excel 3', titulo: 'Atividade Prática - Filtros', descricao: 'Atividade prática para desenvolvimento das atividades sobre filtros no Excel.', arquivo: 'Exercicios_Excel_Filtros_Classificacao_Protecao.xlsx' },
-    { modulo: 'Excel 2', titulo: 'E2 - A4 – Exercício 1s', descricao: 'Planilha para acompanhamento prático do conteúdo da quarta aula do módulo de Funções no Excel.', arquivo: 'e2-a4-ex1.xlsx' },
+    { modulo: 'Excel 2', titulo: 'E2 - A4 – Exercício 1', descricao: 'Planilha para acompanhamento prático do conteúdo da quarta aula do módulo de Funções no Excel.', arquivo: 'e2-a4-ex1.xlsx' },
+    { modulo: 'Excel 2', titulo: 'E2 - A4 – Exercício 2', descricao: 'Planilha para realização prática do conteúdo da quarta aula do módulo de Funções no Excel.', arquivo: 'e2-a4-ex2.xlsx' },
 ];
 
 const TODOS = 'Todos';
