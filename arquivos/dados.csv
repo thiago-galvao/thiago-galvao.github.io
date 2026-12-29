@@ -1,0 +1,1201 @@
+﻿ID_Pedido;Data;Cliente;Cidade;Categoria;Quantidade;Valor_Unitario;Valor_Total;Status
+1;24/11/2026;Carlos Souza;Curitiba;Logística;8;354,83;2838,64;Concluído
+2;13/12/2026;Camila Rocha;São Paulo;Acessórios;14;72,39;1013,46;Concluído
+3;22/04/2026;João Pereira;Joinville;Acessórios;1;853,56;853,56;Em Transporte
+4;23/04/2026;Rafael Almeida;Campinas;Logística;1;1145,04;1145,04;Pendente
+5;05/08/2026;Lucas Oliveira;Porto Alegre;Informática;7;1437,77;10064,39;Cancelado
+6;22/02/2026;Carlos Souza;Rio de Janeiro;Eletrônicos;12;1275,89;15310,68;Cancelado
+7;23/01/2026;Rafael Almeida;Joinville;Eletrônicos;13;141,76;1842,88;Cancelado
+8;18/11/2026;Bruno Carvalho;Belo Horizonte;Acessórios;7;1065,03;7455,21;Concluído
+9;05/12/2026;João Pereira;Porto Alegre;Eletrônicos;8;1303,91;10431,28;Em Transporte
+10;23/05/2026;Rafael Almeida;Belo Horizonte;Informática;12;549,67;6596,04;Cancelado
+11;16/12/2026;Carlos Souza;Campinas;Informática;18;1101,25;19822,50;Pendente
+12;25/08/2026;Juliana Santos;Porto Alegre;Acessórios;8;1035,58;8284,64;Concluído
+13;28/04/2026;Ana Silva;Belo Horizonte;Escritório;9;123,15;1108,35;Cancelado
+14;19/04/2026;Rafael Almeida;Rio de Janeiro;Escritório;5;416,30;2081,50;Pendente
+15;15/10/2026;Camila Rocha;Porto Alegre;Acessórios;14;1350,15;18902,10;Em Transporte
+16;05/07/2026;João Pereira;Paranaguá;Acessórios;16;159,63;2554,08;Concluído
+17;26/02/2026;Mariana Costa;Paranaguá;Escritório;20;119,23;2384,60;Em Transporte
+18;02/11/2026;Rafael Almeida;Joinville;Logística;18;1295,49;23318,82;Concluído
+19;15/12/2026;Carlos Souza;Joinville;Logística;11;190,08;2090,88;Em Transporte
+20;22/03/2026;Rafael Almeida;Curitiba;Logística;17;1149,70;19544,90;Concluído
+21;17/11/2026;Fernanda Lima;Joinville;Acessórios;7;251,00;1757,00;Pendente
+22;04/10/2026;Camila Rocha;Curitiba;Acessórios;11;746,39;8210,29;Concluído
+23;05/07/2026;Fernanda Lima;Florianópolis;Eletrônicos;8;1320,92;10567,36;Concluído
+24;13/02/2026;Rafael Almeida;São Paulo;Acessórios;5;214,93;1074,65;Em Transporte
+25;09/10/2026;Mariana Costa;Porto Alegre;Acessórios;20;649,80;12996,00;Pendente
+26;04/10/2026;João Pereira;Porto Alegre;Escritório;12;671,87;8062,44;Em Transporte
+27;03/03/2026;João Pereira;Florianópolis;Eletrônicos;11;56,53;621,83;Pendente
+28;29/10/2026;João Pereira;Curitiba;Eletrônicos;2;363,28;726,56;Concluído
+29;19/06/2026;Carlos Souza;Joinville;Informática;9;1012,51;9112,59;Pendente
+30;04/10/2026;Mariana Costa;Campinas;Acessórios;16;384,02;6144,32;Em Transporte
+31;28/07/2026;João Pereira;São Paulo;Eletrônicos;14;548,23;7675,22;Em Transporte
+32;28/08/2026;Ana Silva;São Paulo;Eletrônicos;13;1099,91;14298,83;Concluído
+33;08/05/2026;João Pereira;Florianópolis;Acessórios;15;232,32;3484,80;Pendente
+34;23/05/2026;Rafael Almeida;Florianópolis;Eletrônicos;15;1217,66;18264,90;Concluído
+35;26/01/2026;Camila Rocha;Curitiba;Eletrônicos;8;270,88;2167,04;Em Transporte
+36;04/09/2026;João Pereira;Rio de Janeiro;Eletrônicos;6;584,64;3507,84;Em Transporte
+37;16/05/2026;Rafael Almeida;Porto Alegre;Escritório;18;1002,02;18036,36;Em Transporte
+38;21/03/2026;João Pereira;Porto Alegre;Informática;2;880,02;1760,04;Concluído
+39;10/06/2026;Ana Silva;Curitiba;Acessórios;16;767,41;12278,56;Pendente
+40;30/01/2026;Camila Rocha;São Paulo;Informática;3;903,41;2710,23;Pendente
+41;26/07/2026;Carlos Souza;Campinas;Informática;19;902,65;17150,35;Concluído
+42;03/08/2026;Bruno Carvalho;Campinas;Acessórios;11;1404,57;15450,27;Pendente
+43;09/12/2026;Lucas Oliveira;Florianópolis;Logística;13;218,60;2841,80;Cancelado
+44;23/08/2026;Lucas Oliveira;São Paulo;Eletrônicos;15;941,96;14129,40;Concluído
+45;07/02/2026;Camila Rocha;Florianópolis;Acessórios;9;220,93;1988,37;Cancelado
+46;05/02/2026;João Pereira;Belo Horizonte;Logística;6;672,00;4032,00;Cancelado
+47;10/11/2026;Camila Rocha;Curitiba;Acessórios;10;1400,21;14002,10;Concluído
+48;10/03/2026;Fernanda Lima;São Paulo;Eletrônicos;18;254,85;4587,30;Cancelado
+49;06/11/2026;João Pereira;Belo Horizonte;Informática;9;771,18;6940,62;Cancelado
+50;27/01/2026;Carlos Souza;Rio de Janeiro;Logística;2;30,73;61,46;Pendente
+51;23/11/2026;Fernanda Lima;Paranaguá;Escritório;18;1066,64;19199,52;Concluído
+52;27/02/2026;Carlos Souza;Paranaguá;Acessórios;2;1256,86;2513,72;Pendente
+53;09/08/2026;Mariana Costa;Curitiba;Logística;12;1351,86;16222,32;Concluído
+54;03/07/2026;João Pereira;Florianópolis;Eletrônicos;12;1176,48;14117,76;Em Transporte
+55;14/11/2026;Mariana Costa;Florianópolis;Informática;6;1325,94;7955,64;Concluído
+56;02/04/2026;Lucas Oliveira;Rio de Janeiro;Informática;9;260,38;2343,42;Concluído
+57;15/07/2026;Ana Silva;Londrina;Informática;7;1230,29;8612,03;Em Transporte
+58;29/06/2026;Fernanda Lima;Florianópolis;Informática;1;999,31;999,31;Em Transporte
+59;18/06/2026;Fernanda Lima;São Paulo;Logística;12;971,94;11663,28;Em Transporte
+60;14/12/2026;Camila Rocha;Belo Horizonte;Eletrônicos;4;1319,48;5277,92;Cancelado
+61;02/04/2026;Bruno Carvalho;Porto Alegre;Eletrônicos;4;905,68;3622,72;Cancelado
+62;10/06/2026;Juliana Santos;Campinas;Acessórios;4;593,82;2375,28;Pendente
+63;11/05/2026;Ana Silva;Rio de Janeiro;Eletrônicos;17;1391,09;23648,53;Pendente
+64;06/07/2026;Juliana Santos;São Paulo;Logística;20;488,65;9773,00;Concluído
+65;03/06/2026;Camila Rocha;Porto Alegre;Escritório;11;619,20;6811,20;Cancelado
+66;11/10/2026;Mariana Costa;Florianópolis;Escritório;13;1024,81;13322,53;Pendente
+67;12/11/2026;Bruno Carvalho;Porto Alegre;Escritório;18;1255,58;22600,44;Cancelado
+68;27/05/2026;João Pereira;Rio de Janeiro;Acessórios;20;991,45;19829,00;Em Transporte
+69;15/08/2026;Rafael Almeida;Florianópolis;Acessórios;16;1196,58;19145,28;Pendente
+70;04/12/2026;Carlos Souza;Porto Alegre;Acessórios;20;520,04;10400,80;Pendente
+71;11/12/2026;Fernanda Lima;Florianópolis;Informática;5;61,54;307,70;Pendente
+72;01/09/2026;Bruno Carvalho;São Paulo;Escritório;14;1332,91;18660,74;Pendente
+73;16/07/2026;Rafael Almeida;Rio de Janeiro;Informática;5;993,45;4967,25;Concluído
+74;24/02/2026;Juliana Santos;Florianópolis;Informática;17;710,90;12085,30;Pendente
+75;04/03/2026;Rafael Almeida;Paranaguá;Escritório;17;1483,04;25211,68;Cancelado
+76;15/08/2026;Bruno Carvalho;Joinville;Escritório;18;683,40;12301,20;Pendente
+77;01/09/2026;Rafael Almeida;Porto Alegre;Informática;9;1155,38;10398,42;Em Transporte
+78;17/11/2026;João Pereira;Porto Alegre;Escritório;3;1078,26;3234,78;Pendente
+79;20/05/2026;Lucas Oliveira;Belo Horizonte;Acessórios;3;229,66;688,98;Pendente
+80;16/07/2026;Mariana Costa;Florianópolis;Eletrônicos;14;626,87;8776,18;Em Transporte
+81;01/08/2026;Ana Silva;Florianópolis;Escritório;13;1360,50;17686,50;Concluído
+82;22/10/2026;Juliana Santos;Londrina;Eletrônicos;12;466,07;5592,84;Em Transporte
+83;03/08/2026;Camila Rocha;Joinville;Acessórios;8;745,83;5966,64;Cancelado
+84;12/08/2026;Rafael Almeida;Curitiba;Escritório;11;1012,36;11135,96;Em Transporte
+85;26/03/2026;Rafael Almeida;Paranaguá;Acessórios;18;65,29;1175,22;Em Transporte
+86;31/10/2026;Bruno Carvalho;Curitiba;Eletrônicos;14;225,71;3159,94;Em Transporte
+87;04/04/2026;Ana Silva;Porto Alegre;Escritório;11;337,78;3715,58;Cancelado
+88;22/06/2026;Juliana Santos;Porto Alegre;Escritório;9;1257,33;11315,97;Em Transporte
+89;10/01/2026;Camila Rocha;Curitiba;Logística;8;984,72;7877,76;Concluído
+90;16/01/2026;João Pereira;Florianópolis;Eletrônicos;20;250,32;5006,40;Pendente
+91;31/08/2026;Carlos Souza;Campinas;Informática;15;1057,49;15862,35;Cancelado
+92;27/03/2026;Bruno Carvalho;Campinas;Eletrônicos;6;1448,85;8693,10;Concluído
+93;24/10/2026;Ana Silva;Porto Alegre;Acessórios;13;610,72;7939,36;Pendente
+94;08/02/2026;Bruno Carvalho;Florianópolis;Eletrônicos;10;1280,02;12800,20;Concluído
+95;17/10/2026;Ana Silva;Belo Horizonte;Acessórios;14;1001,51;14021,14;Concluído
+96;17/09/2026;Lucas Oliveira;Curitiba;Escritório;16;181,21;2899,36;Cancelado
+97;22/11/2026;Rafael Almeida;Paranaguá;Escritório;6;1108,14;6648,84;Cancelado
+98;12/11/2026;Camila Rocha;Londrina;Escritório;14;1243,79;17413,06;Cancelado
+99;15/06/2026;João Pereira;São Paulo;Logística;15;385,30;5779,50;Em Transporte
+100;19/10/2026;Bruno Carvalho;Rio de Janeiro;Logística;1;754,80;754,80;Cancelado
+101;04/04/2026;Rafael Almeida;Florianópolis;Logística;9;527,64;4748,76;Cancelado
+102;12/10/2026;Ana Silva;Joinville;Informática;3;381,60;1144,80;Em Transporte
+103;08/09/2026;Camila Rocha;Florianópolis;Escritório;16;686,74;10987,84;Concluído
+104;17/02/2026;Fernanda Lima;Florianópolis;Escritório;8;477,28;3818,24;Cancelado
+105;31/08/2026;Camila Rocha;Joinville;Logística;14;1495,93;20943,02;Cancelado
+106;30/06/2026;Rafael Almeida;Porto Alegre;Logística;9;365,64;3290,76;Pendente
+107;11/06/2026;Carlos Souza;Joinville;Informática;7;344,75;2413,25;Em Transporte
+108;22/05/2026;Bruno Carvalho;Joinville;Acessórios;10;1472,15;14721,50;Pendente
+109;01/06/2026;João Pereira;Belo Horizonte;Informática;10;46,37;463,70;Pendente
+110;21/05/2026;Ana Silva;Curitiba;Acessórios;10;1054,47;10544,70;Pendente
+111;23/11/2026;Rafael Almeida;São Paulo;Eletrônicos;19;445,01;8455,19;Em Transporte
+112;14/08/2026;Lucas Oliveira;Paranaguá;Eletrônicos;9;1413,95;12725,55;Em Transporte
+113;28/02/2026;Carlos Souza;Rio de Janeiro;Escritório;3;876,84;2630,52;Concluído
+114;19/03/2026;Mariana Costa;Campinas;Logística;3;1491,93;4475,79;Concluído
+115;13/10/2026;Juliana Santos;Campinas;Acessórios;20;358,48;7169,60;Em Transporte
+116;19/08/2026;Rafael Almeida;Porto Alegre;Acessórios;14;476,06;6664,84;Concluído
+117;09/11/2026;Carlos Souza;Florianópolis;Informática;9;999,90;8999,10;Pendente
+118;03/05/2026;Mariana Costa;Joinville;Eletrônicos;6;29,45;176,70;Em Transporte
+119;01/11/2026;Rafael Almeida;Porto Alegre;Eletrônicos;8;450,57;3604,56;Cancelado
+120;21/08/2026;Carlos Souza;Florianópolis;Logística;19;1001,01;19019,19;Pendente
+121;06/08/2026;Carlos Souza;Joinville;Informática;5;1365,77;6828,85;Pendente
+122;06/02/2026;Ana Silva;Paranaguá;Logística;20;1130,51;22610,20;Cancelado
+123;13/08/2026;Carlos Souza;Londrina;Logística;13;1416,32;18412,16;Em Transporte
+124;13/08/2026;Carlos Souza;Campinas;Eletrônicos;14;1109,23;15529,22;Cancelado
+125;14/01/2026;Carlos Souza;Florianópolis;Acessórios;19;1428,29;27137,51;Cancelado
+126;23/10/2026;Ana Silva;Paranaguá;Escritório;17;986,74;16774,58;Cancelado
+127;03/04/2026;Bruno Carvalho;Rio de Janeiro;Escritório;3;718,95;2156,85;Em Transporte
+128;20/06/2026;Lucas Oliveira;São Paulo;Informática;11;632,84;6961,24;Em Transporte
+129;28/05/2026;Juliana Santos;Joinville;Eletrônicos;15;155,42;2331,30;Cancelado
+130;15/06/2026;Carlos Souza;Rio de Janeiro;Acessórios;1;995,81;995,81;Em Transporte
+131;31/07/2026;Ana Silva;Florianópolis;Acessórios;12;944,13;11329,56;Em Transporte
+132;17/11/2026;Rafael Almeida;Curitiba;Informática;9;835,82;7522,38;Cancelado
+133;13/08/2026;Rafael Almeida;São Paulo;Eletrônicos;20;1204,81;24096,20;Pendente
+134;09/06/2026;Camila Rocha;Curitiba;Acessórios;14;163,02;2282,28;Concluído
+135;25/08/2026;Carlos Souza;Paranaguá;Escritório;10;776,29;7762,90;Cancelado
+136;01/08/2026;Rafael Almeida;Londrina;Informática;15;838,84;12582,60;Em Transporte
+137;08/04/2026;Bruno Carvalho;Joinville;Informática;3;433,08;1299,24;Em Transporte
+138;24/06/2026;Camila Rocha;Porto Alegre;Eletrônicos;10;1096,72;10967,20;Em Transporte
+139;18/03/2026;Rafael Almeida;Joinville;Escritório;12;515,98;6191,76;Em Transporte
+140;22/08/2026;Lucas Oliveira;Florianópolis;Informática;19;590,54;11220,26;Em Transporte
+141;23/01/2026;Lucas Oliveira;Londrina;Escritório;13;1483,81;19289,53;Pendente
+142;11/09/2026;Ana Silva;Paranaguá;Acessórios;19;515,32;9791,08;Concluído
+143;14/08/2026;Carlos Souza;Joinville;Escritório;1;1091,39;1091,39;Em Transporte
+144;02/12/2026;Mariana Costa;São Paulo;Escritório;9;525,01;4725,09;Em Transporte
+145;29/11/2026;Carlos Souza;Belo Horizonte;Acessórios;13;1433,24;18632,12;Em Transporte
+146;05/10/2026;Ana Silva;Campinas;Eletrônicos;8;956,71;7653,68;Cancelado
+147;27/04/2026;Carlos Souza;Rio de Janeiro;Eletrônicos;4;680,10;2720,40;Cancelado
+148;15/01/2026;Ana Silva;Belo Horizonte;Eletrônicos;10;554,38;5543,80;Em Transporte
+149;16/03/2026;João Pereira;Joinville;Escritório;19;1031,43;19597,17;Pendente
+150;29/03/2026;Mariana Costa;São Paulo;Acessórios;13;939,82;12217,66;Pendente
+151;12/09/2026;Bruno Carvalho;Paranaguá;Informática;15;966,66;14499,90;Em Transporte
+152;11/05/2026;Ana Silva;Londrina;Logística;18;258,58;4654,44;Em Transporte
+153;26/06/2026;Bruno Carvalho;Porto Alegre;Escritório;9;699,52;6295,68;Cancelado
+154;12/04/2026;Juliana Santos;Londrina;Eletrônicos;8;588,16;4705,28;Cancelado
+155;22/10/2026;Fernanda Lima;Porto Alegre;Eletrônicos;13;430,47;5596,11;Concluído
+156;07/11/2026;Rafael Almeida;Porto Alegre;Informática;20;1208,67;24173,40;Pendente
+157;22/11/2026;João Pereira;Campinas;Logística;5;952,42;4762,10;Concluído
+158;08/06/2026;Rafael Almeida;Curitiba;Acessórios;12;1106,02;13272,24;Concluído
+159;01/06/2026;Lucas Oliveira;Rio de Janeiro;Informática;7;220,49;1543,43;Cancelado
+160;29/09/2026;Camila Rocha;Porto Alegre;Informática;9;1374,09;12366,81;Em Transporte
+161;01/06/2026;Lucas Oliveira;São Paulo;Escritório;3;233,17;699,51;Pendente
+162;13/12/2026;Juliana Santos;Joinville;Logística;3;1192,07;3576,21;Concluído
+163;16/05/2026;Camila Rocha;São Paulo;Escritório;12;1018,19;12218,28;Cancelado
+164;27/10/2026;Juliana Santos;Belo Horizonte;Eletrônicos;8;721,12;5768,96;Cancelado
+165;09/11/2026;João Pereira;São Paulo;Escritório;10;983,39;9833,90;Concluído
+166;13/03/2026;Ana Silva;Curitiba;Logística;16;196,82;3149,12;Pendente
+167;03/10/2026;Mariana Costa;Rio de Janeiro;Escritório;12;1014,74;12176,88;Em Transporte
+168;28/10/2026;Mariana Costa;Rio de Janeiro;Eletrônicos;16;933,83;14941,28;Cancelado
+169;17/01/2026;Lucas Oliveira;Florianópolis;Escritório;15;1427,95;21419,25;Cancelado
+170;20/02/2026;Lucas Oliveira;Joinville;Logística;2;612,92;1225,84;Pendente
+171;04/03/2026;Rafael Almeida;São Paulo;Informática;20;1458,25;29165,00;Concluído
+172;20/06/2026;João Pereira;Paranaguá;Acessórios;7;126,73;887,11;Pendente
+173;28/10/2026;João Pereira;Florianópolis;Logística;5;1189,06;5945,30;Concluído
+174;22/05/2026;Mariana Costa;Paranaguá;Acessórios;9;1203,63;10832,67;Concluído
+175;05/12/2026;Ana Silva;Paranaguá;Eletrônicos;12;1191,04;14292,48;Pendente
+176;29/10/2026;Lucas Oliveira;Curitiba;Informática;9;102,81;925,29;Em Transporte
+177;27/09/2026;Carlos Souza;São Paulo;Escritório;15;1173,39;17600,85;Concluído
+178;20/08/2026;Camila Rocha;Florianópolis;Acessórios;2;1098,47;2196,94;Cancelado
+179;23/08/2026;Ana Silva;Curitiba;Escritório;13;654,42;8507,46;Concluído
+180;09/09/2026;Rafael Almeida;São Paulo;Eletrônicos;11;922,98;10152,78;Concluído
+181;06/03/2026;Fernanda Lima;Campinas;Acessórios;18;1076,21;19371,78;Em Transporte
+182;02/11/2026;Camila Rocha;Porto Alegre;Escritório;17;918,75;15618,75;Concluído
+183;28/02/2026;Camila Rocha;Florianópolis;Escritório;15;1335,79;20036,85;Em Transporte
+184;23/06/2026;Rafael Almeida;Rio de Janeiro;Escritório;4;486,63;1946,52;Cancelado
+185;07/12/2026;Fernanda Lima;Belo Horizonte;Informática;16;124,55;1992,80;Concluído
+186;17/02/2026;Juliana Santos;São Paulo;Logística;5;846,37;4231,85;Cancelado
+187;10/12/2026;Carlos Souza;Rio de Janeiro;Logística;14;1306,28;18287,92;Concluído
+188;28/05/2026;Bruno Carvalho;Porto Alegre;Logística;4;878,16;3512,64;Pendente
+189;21/03/2026;Rafael Almeida;Florianópolis;Eletrônicos;12;1272,76;15273,12;Cancelado
+190;28/02/2026;Fernanda Lima;Campinas;Informática;14;1272,44;17814,16;Concluído
+191;08/11/2026;Fernanda Lima;Curitiba;Informática;9;1062,26;9560,34;Cancelado
+192;23/06/2026;Lucas Oliveira;Curitiba;Informática;5;861,05;4305,25;Em Transporte
+193;05/02/2026;Mariana Costa;Curitiba;Eletrônicos;17;342,91;5829,47;Em Transporte
+194;21/08/2026;Lucas Oliveira;Paranaguá;Logística;10;1090,14;10901,40;Concluído
+195;27/01/2026;Mariana Costa;Paranaguá;Acessórios;2;1019,87;2039,74;Cancelado
+196;15/08/2026;Juliana Santos;Londrina;Acessórios;15;636,59;9548,85;Pendente
+197;20/09/2026;Carlos Souza;Belo Horizonte;Escritório;4;443,40;1773,60;Em Transporte
+198;27/09/2026;Fernanda Lima;Curitiba;Informática;13;1477,95;19213,35;Concluído
+199;04/01/2026;João Pereira;Porto Alegre;Informática;5;1152,94;5764,70;Cancelado
+200;17/06/2026;Carlos Souza;Curitiba;Escritório;14;284,72;3986,08;Em Transporte
+201;30/09/2026;João Pereira;Joinville;Acessórios;12;131,84;1582,08;Concluído
+202;12/08/2026;Ana Silva;Londrina;Eletrônicos;11;874,98;9624,78;Em Transporte
+203;24/11/2026;Juliana Santos;Porto Alegre;Eletrônicos;13;56,27;731,51;Cancelado
+204;29/03/2026;Bruno Carvalho;Londrina;Logística;3;669,82;2009,46;Concluído
+205;05/05/2026;Juliana Santos;Campinas;Escritório;17;141,54;2406,18;Cancelado
+206;23/06/2026;João Pereira;Belo Horizonte;Informática;3;778,67;2336,01;Concluído
+207;29/09/2026;Camila Rocha;Florianópolis;Logística;12;1098,68;13184,16;Pendente
+208;01/05/2026;Carlos Souza;Paranaguá;Logística;7;281,48;1970,36;Pendente
+209;02/12/2026;Carlos Souza;Paranaguá;Escritório;15;1138,61;17079,15;Em Transporte
+210;15/12/2026;Bruno Carvalho;Campinas;Logística;11;248,22;2730,42;Concluído
+211;29/08/2026;Rafael Almeida;Porto Alegre;Logística;19;108,38;2059,22;Concluído
+212;08/06/2026;Rafael Almeida;Londrina;Eletrônicos;2;569,54;1139,08;Cancelado
+213;09/02/2026;Carlos Souza;Campinas;Acessórios;17;592,77;10077,09;Concluído
+214;19/08/2026;Bruno Carvalho;Florianópolis;Logística;20;727,24;14544,80;Pendente
+215;01/02/2026;Rafael Almeida;São Paulo;Logística;3;769,91;2309,73;Pendente
+216;21/01/2026;João Pereira;Londrina;Escritório;17;796,76;13544,92;Pendente
+217;06/07/2026;Lucas Oliveira;Porto Alegre;Escritório;14;1168,15;16354,10;Concluído
+218;20/11/2026;Lucas Oliveira;São Paulo;Logística;4;848,72;3394,88;Em Transporte
+219;26/05/2026;Fernanda Lima;Campinas;Informática;11;145,75;1603,25;Pendente
+220;29/06/2026;Fernanda Lima;Rio de Janeiro;Informática;20;1071,31;21426,20;Concluído
+221;08/06/2026;Camila Rocha;Rio de Janeiro;Logística;5;1014,19;5070,95;Concluído
+222;27/11/2026;Juliana Santos;Joinville;Logística;1;560,48;560,48;Pendente
+223;20/04/2026;Lucas Oliveira;Londrina;Informática;8;1500,87;12006,96;Pendente
+224;09/02/2026;Fernanda Lima;São Paulo;Acessórios;18;1257,64;22637,52;Concluído
+225;05/12/2026;Lucas Oliveira;Campinas;Informática;20;581,31;11626,20;Pendente
+226;03/04/2026;Bruno Carvalho;Paranaguá;Escritório;2;631,68;1263,36;Pendente
+227;16/08/2026;Bruno Carvalho;Porto Alegre;Escritório;8;813,38;6507,04;Cancelado
+228;29/08/2026;João Pereira;Belo Horizonte;Acessórios;15;706,66;10599,90;Cancelado
+229;15/07/2026;Camila Rocha;Joinville;Escritório;6;1230,74;7384,44;Pendente
+230;09/05/2026;Ana Silva;Londrina;Logística;18;1403,96;25271,28;Concluído
+231;26/05/2026;Carlos Souza;Paranaguá;Logística;15;1361,19;20417,85;Pendente
+232;12/08/2026;Carlos Souza;Florianópolis;Escritório;12;1398,32;16779,84;Em Transporte
+233;28/01/2026;Juliana Santos;Joinville;Logística;8;595,25;4762,00;Concluído
+234;11/07/2026;João Pereira;Curitiba;Logística;4;1263,62;5054,48;Cancelado
+235;16/03/2026;Mariana Costa;Curitiba;Logística;16;1052,48;16839,68;Pendente
+236;29/08/2026;Rafael Almeida;Campinas;Eletrônicos;3;53,54;160,62;Pendente
+237;18/03/2026;Camila Rocha;Campinas;Acessórios;14;189,55;2653,70;Cancelado
+238;02/05/2026;Fernanda Lima;São Paulo;Eletrônicos;8;644,91;5159,28;Em Transporte
+239;02/02/2026;Carlos Souza;Londrina;Acessórios;18;49,75;895,50;Pendente
+240;15/03/2026;Fernanda Lima;Rio de Janeiro;Eletrônicos;20;546,04;10920,80;Em Transporte
+241;06/04/2026;Carlos Souza;Joinville;Logística;3;1432,15;4296,45;Concluído
+242;19/07/2026;Rafael Almeida;Curitiba;Escritório;12;399,74;4796,88;Concluído
+243;02/07/2026;Carlos Souza;Belo Horizonte;Informática;4;1163,77;4655,08;Cancelado
+244;10/03/2026;Ana Silva;Belo Horizonte;Acessórios;11;1225,75;13483,25;Pendente
+245;17/12/2026;Rafael Almeida;Londrina;Informática;5;118,60;593,00;Em Transporte
+246;19/01/2026;Fernanda Lima;Florianópolis;Eletrônicos;7;1332,40;9326,80;Cancelado
+247;08/06/2026;Camila Rocha;Rio de Janeiro;Acessórios;16;399,24;6387,84;Pendente
+248;27/05/2026;Lucas Oliveira;Curitiba;Logística;9;209,15;1882,35;Cancelado
+249;12/08/2026;Juliana Santos;Londrina;Escritório;11;1462,13;16083,43;Em Transporte
+250;12/09/2026;Lucas Oliveira;Joinville;Logística;3;1098,24;3294,72;Concluído
+251;09/08/2026;Bruno Carvalho;Paranaguá;Acessórios;10;499,42;4994,20;Concluído
+252;17/06/2026;Fernanda Lima;Porto Alegre;Escritório;20;1084,34;21686,80;Pendente
+253;16/08/2026;Lucas Oliveira;Londrina;Eletrônicos;12;932,65;11191,80;Em Transporte
+254;21/05/2026;Ana Silva;São Paulo;Escritório;12;782,51;9390,12;Pendente
+255;16/01/2026;Mariana Costa;Campinas;Escritório;2;211,74;423,48;Pendente
+256;27/11/2026;Lucas Oliveira;Belo Horizonte;Escritório;19;73,28;1392,32;Pendente
+257;14/12/2026;Rafael Almeida;Belo Horizonte;Logística;15;1151,35;17270,25;Pendente
+258;29/09/2026;Lucas Oliveira;Rio de Janeiro;Logística;9;393,78;3544,02;Concluído
+259;14/01/2026;Mariana Costa;Londrina;Acessórios;13;1373,34;17853,42;Concluído
+260;15/05/2026;Fernanda Lima;Londrina;Informática;20;446,84;8936,80;Em Transporte
+261;13/04/2026;Carlos Souza;Paranaguá;Eletrônicos;15;280,24;4203,60;Em Transporte
+262;14/02/2026;Lucas Oliveira;Belo Horizonte;Eletrônicos;18;825,42;14857,56;Cancelado
+263;22/03/2026;Mariana Costa;Belo Horizonte;Acessórios;8;204,56;1636,48;Pendente
+264;13/03/2026;João Pereira;Londrina;Eletrônicos;12;842,90;10114,80;Cancelado
+265;28/08/2026;Camila Rocha;Paranaguá;Acessórios;3;122,50;367,50;Em Transporte
+266;03/09/2026;Camila Rocha;Rio de Janeiro;Escritório;19;134,31;2551,89;Cancelado
+267;25/11/2026;Carlos Souza;Londrina;Escritório;17;533,80;9074,60;Pendente
+268;08/03/2026;Juliana Santos;Joinville;Eletrônicos;4;789,91;3159,64;Cancelado
+269;26/03/2026;Mariana Costa;Belo Horizonte;Informática;12;1423,42;17081,04;Cancelado
+270;10/02/2026;Fernanda Lima;Florianópolis;Acessórios;9;210,18;1891,62;Cancelado
+271;11/11/2026;Camila Rocha;São Paulo;Acessórios;6;898,65;5391,90;Pendente
+272;29/03/2026;Bruno Carvalho;Campinas;Logística;19;86,28;1639,32;Concluído
+273;11/02/2026;Ana Silva;Campinas;Logística;7;1157,07;8099,49;Em Transporte
+274;13/11/2026;Ana Silva;Londrina;Acessórios;10;972,57;9725,70;Cancelado
+275;05/09/2026;João Pereira;Rio de Janeiro;Logística;15;133,16;1997,40;Concluído
+276;22/03/2026;Rafael Almeida;Rio de Janeiro;Escritório;15;326,52;4897,80;Pendente
+277;10/06/2026;Lucas Oliveira;Belo Horizonte;Escritório;5;1147,79;5738,95;Concluído
+278;13/06/2026;João Pereira;Londrina;Eletrônicos;9;688,83;6199,47;Pendente
+279;19/02/2026;Ana Silva;Porto Alegre;Escritório;20;642,42;12848,40;Pendente
+280;17/06/2026;Bruno Carvalho;Belo Horizonte;Informática;6;760,64;4563,84;Em Transporte
+281;13/09/2026;Fernanda Lima;Londrina;Eletrônicos;3;1420,10;4260,30;Em Transporte
+282;04/05/2026;João Pereira;Campinas;Logística;2;100,07;200,14;Em Transporte
+283;02/11/2026;Rafael Almeida;Porto Alegre;Acessórios;1;1275,42;1275,42;Em Transporte
+284;10/03/2026;Fernanda Lima;Belo Horizonte;Escritório;12;92,25;1107,00;Concluído
+285;19/10/2026;Camila Rocha;Florianópolis;Logística;18;451,30;8123,40;Em Transporte
+286;16/09/2026;Rafael Almeida;Joinville;Logística;20;1029,36;20587,20;Concluído
+287;07/03/2026;Carlos Souza;Rio de Janeiro;Logística;11;848,53;9333,83;Cancelado
+288;15/03/2026;João Pereira;Campinas;Acessórios;13;763,31;9923,03;Concluído
+289;20/01/2026;Mariana Costa;Belo Horizonte;Escritório;17;699,74;11895,58;Pendente
+290;17/06/2026;Bruno Carvalho;Belo Horizonte;Informática;13;1487,05;19331,65;Cancelado
+291;31/10/2026;Lucas Oliveira;Joinville;Acessórios;18;748,22;13467,96;Cancelado
+292;01/09/2026;Ana Silva;Belo Horizonte;Logística;4;1471,24;5884,96;Cancelado
+293;19/11/2026;Ana Silva;Campinas;Escritório;9;1452,32;13070,88;Pendente
+294;27/01/2026;Bruno Carvalho;Londrina;Informática;17;953,56;16210,52;Em Transporte
+295;17/03/2026;João Pereira;Curitiba;Acessórios;4;306,98;1227,92;Em Transporte
+296;10/06/2026;Juliana Santos;Paranaguá;Escritório;7;630,97;4416,79;Em Transporte
+297;01/02/2026;Mariana Costa;Joinville;Informática;18;505,08;9091,44;Em Transporte
+298;27/09/2026;Juliana Santos;Belo Horizonte;Informática;15;1371,25;20568,75;Cancelado
+299;07/10/2026;Lucas Oliveira;Porto Alegre;Acessórios;16;309,17;4946,72;Pendente
+300;23/05/2026;Camila Rocha;Porto Alegre;Informática;10;1163,29;11632,90;Pendente
+301;08/09/2026;Lucas Oliveira;Londrina;Logística;18;1403,08;25255,44;Cancelado
+302;28/05/2026;Carlos Souza;Campinas;Acessórios;13;1347,10;17512,30;Em Transporte
+303;26/06/2026;Mariana Costa;Porto Alegre;Eletrônicos;10;1434,97;14349,70;Concluído
+304;27/06/2026;Rafael Almeida;Porto Alegre;Escritório;7;323,63;2265,41;Cancelado
+305;15/10/2026;Fernanda Lima;Paranaguá;Eletrônicos;20;1118,61;22372,20;Pendente
+306;05/05/2026;Ana Silva;Joinville;Informática;8;102,95;823,60;Em Transporte
+307;19/06/2026;Rafael Almeida;São Paulo;Informática;1;1448,55;1448,55;Pendente
+308;28/07/2026;Rafael Almeida;Londrina;Informática;10;499,35;4993,50;Concluído
+309;15/02/2026;Bruno Carvalho;Florianópolis;Acessórios;2;1372,88;2745,76;Pendente
+310;02/08/2026;Mariana Costa;Curitiba;Escritório;16;300,38;4806,08;Cancelado
+311;20/01/2026;Ana Silva;Porto Alegre;Acessórios;20;183,81;3676,20;Cancelado
+312;26/05/2026;Rafael Almeida;Joinville;Acessórios;16;1337,51;21400,16;Pendente
+313;16/09/2026;Rafael Almeida;Porto Alegre;Informática;4;513,39;2053,56;Em Transporte
+314;28/11/2026;Fernanda Lima;Paranaguá;Eletrônicos;11;1192,20;13114,20;Pendente
+315;31/03/2026;Bruno Carvalho;Rio de Janeiro;Escritório;17;509,32;8658,44;Em Transporte
+316;09/12/2026;Carlos Souza;Paranaguá;Informática;16;502,94;8047,04;Pendente
+317;04/01/2026;Fernanda Lima;Rio de Janeiro;Informática;15;1137,59;17063,85;Cancelado
+318;04/06/2026;Bruno Carvalho;Campinas;Eletrônicos;9;989,94;8909,46;Pendente
+319;01/02/2026;Carlos Souza;Londrina;Logística;6;623,65;3741,90;Cancelado
+320;02/03/2026;Fernanda Lima;Belo Horizonte;Acessórios;8;348,80;2790,40;Pendente
+321;02/09/2026;Mariana Costa;Londrina;Acessórios;12;639,04;7668,48;Em Transporte
+322;03/10/2026;João Pereira;Florianópolis;Acessórios;3;800,83;2402,49;Cancelado
+323;09/02/2026;Bruno Carvalho;São Paulo;Eletrônicos;18;1357,62;24437,16;Pendente
+324;21/10/2026;Camila Rocha;Paranaguá;Informática;11;1286,21;14148,31;Em Transporte
+325;01/03/2026;João Pereira;Campinas;Escritório;3;1351,72;4055,16;Em Transporte
+326;29/01/2026;Rafael Almeida;Paranaguá;Acessórios;14;699,46;9792,44;Concluído
+327;14/10/2026;Rafael Almeida;Porto Alegre;Eletrônicos;13;400,93;5212,09;Concluído
+328;22/04/2026;Bruno Carvalho;São Paulo;Eletrônicos;14;533,82;7473,48;Concluído
+329;05/10/2026;Ana Silva;São Paulo;Escritório;2;449,07;898,14;Pendente
+330;11/03/2026;Juliana Santos;Belo Horizonte;Escritório;15;1308,54;19628,10;Em Transporte
+331;12/07/2026;Carlos Souza;Joinville;Informática;12;200,53;2406,36;Em Transporte
+332;28/09/2026;Mariana Costa;Florianópolis;Eletrônicos;1;1469,17;1469,17;Em Transporte
+333;11/12/2026;Camila Rocha;Rio de Janeiro;Acessórios;13;1240,29;16123,77;Pendente
+334;24/08/2026;Lucas Oliveira;Paranaguá;Logística;7;1408,56;9859,92;Concluído
+335;17/01/2026;Juliana Santos;Campinas;Eletrônicos;8;329,55;2636,40;Concluído
+336;01/11/2026;Ana Silva;Londrina;Acessórios;2;386,58;773,16;Concluído
+337;25/07/2026;Rafael Almeida;Florianópolis;Acessórios;7;1138,52;7969,64;Concluído
+338;13/03/2026;Camila Rocha;Porto Alegre;Informática;19;496,01;9424,19;Cancelado
+339;02/05/2026;Fernanda Lima;Paranaguá;Acessórios;8;635,67;5085,36;Cancelado
+340;01/02/2026;Camila Rocha;Campinas;Informática;14;845,60;11838,40;Concluído
+341;26/06/2026;Juliana Santos;Joinville;Logística;14;627,85;8789,90;Cancelado
+342;12/07/2026;Mariana Costa;Joinville;Escritório;8;1278,62;10228,96;Cancelado
+343;15/03/2026;Rafael Almeida;Curitiba;Acessórios;14;1453,37;20347,18;Pendente
+344;18/07/2026;João Pereira;Porto Alegre;Informática;11;979,65;10776,15;Em Transporte
+345;09/07/2026;Carlos Souza;Joinville;Informática;2;421,59;843,18;Concluído
+346;07/02/2026;João Pereira;Campinas;Acessórios;7;732,80;5129,60;Cancelado
+347;05/06/2026;Ana Silva;Florianópolis;Informática;4;1127,45;4509,80;Em Transporte
+348;05/05/2026;Bruno Carvalho;Florianópolis;Escritório;8;840,04;6720,32;Cancelado
+349;14/07/2026;Rafael Almeida;Joinville;Logística;10;411,41;4114,10;Em Transporte
+350;27/08/2026;Carlos Souza;Londrina;Logística;7;572,44;4007,08;Em Transporte
+351;24/01/2026;Bruno Carvalho;Florianópolis;Informática;1;410,25;410,25;Em Transporte
+352;01/06/2026;Mariana Costa;Florianópolis;Logística;8;585,92;4687,36;Pendente
+353;13/09/2026;Camila Rocha;Belo Horizonte;Logística;16;1451,49;23223,84;Em Transporte
+354;24/08/2026;Mariana Costa;Belo Horizonte;Informática;5;1088,25;5441,25;Em Transporte
+355;05/04/2026;Camila Rocha;Curitiba;Acessórios;2;1263,46;2526,92;Concluído
+356;09/12/2026;Ana Silva;Curitiba;Escritório;5;1268,59;6342,95;Pendente
+357;04/02/2026;Mariana Costa;Curitiba;Informática;17;698,30;11871,10;Concluído
+358;13/11/2026;Bruno Carvalho;Londrina;Escritório;1;35,26;35,26;Em Transporte
+359;07/01/2026;Ana Silva;Joinville;Logística;18;1467,67;26418,06;Concluído
+360;15/09/2026;Juliana Santos;Paranaguá;Eletrônicos;4;799,18;3196,72;Pendente
+361;09/04/2026;Bruno Carvalho;Joinville;Logística;12;419,91;5038,92;Em Transporte
+362;10/02/2026;Lucas Oliveira;Rio de Janeiro;Escritório;19;384,33;7302,27;Pendente
+363;03/06/2026;Carlos Souza;Curitiba;Eletrônicos;13;585,07;7605,91;Em Transporte
+364;29/01/2026;Ana Silva;Paranaguá;Eletrônicos;16;1272,70;20363,20;Cancelado
+365;17/10/2026;Carlos Souza;Joinville;Eletrônicos;8;337,42;2699,36;Em Transporte
+366;19/05/2026;Ana Silva;São Paulo;Logística;18;856,90;15424,20;Concluído
+367;02/04/2026;Lucas Oliveira;Curitiba;Informática;19;238,24;4526,56;Em Transporte
+368;09/02/2026;Fernanda Lima;Paranaguá;Acessórios;8;861,60;6892,80;Em Transporte
+369;13/12/2026;Camila Rocha;Belo Horizonte;Escritório;5;1191,80;5959,00;Concluído
+370;14/09/2026;Lucas Oliveira;Curitiba;Eletrônicos;14;368,01;5152,14;Concluído
+371;24/06/2026;Bruno Carvalho;Campinas;Acessórios;13;1455,05;18915,65;Cancelado
+372;16/01/2026;Fernanda Lima;Londrina;Escritório;8;550,46;4403,68;Em Transporte
+373;10/08/2026;Mariana Costa;Campinas;Escritório;3;1164,76;3494,28;Cancelado
+374;07/05/2026;Carlos Souza;São Paulo;Logística;5;586,15;2930,75;Pendente
+375;19/07/2026;Lucas Oliveira;Belo Horizonte;Eletrônicos;3;33,17;99,51;Cancelado
+376;16/08/2026;Lucas Oliveira;Porto Alegre;Eletrônicos;5;154,30;771,50;Em Transporte
+377;18/08/2026;Camila Rocha;Joinville;Acessórios;14;177,90;2490,60;Concluído
+378;01/07/2026;Camila Rocha;São Paulo;Acessórios;20;1182,86;23657,20;Em Transporte
+379;07/01/2026;Fernanda Lima;Rio de Janeiro;Escritório;3;1094,93;3284,79;Pendente
+380;20/10/2026;Camila Rocha;Paranaguá;Escritório;6;230,34;1382,04;Cancelado
+381;18/05/2026;Rafael Almeida;Paranaguá;Eletrônicos;6;666,82;4000,92;Em Transporte
+382;03/06/2026;Rafael Almeida;São Paulo;Logística;9;1418,61;12767,49;Em Transporte
+383;01/11/2026;Bruno Carvalho;Florianópolis;Escritório;4;225,40;901,60;Concluído
+384;22/07/2026;Lucas Oliveira;Campinas;Escritório;11;675,00;7425,00;Em Transporte
+385;30/11/2026;Bruno Carvalho;Paranaguá;Logística;11;915,48;10070,28;Pendente
+386;03/09/2026;Lucas Oliveira;Paranaguá;Escritório;11;455,50;5010,50;Em Transporte
+387;22/10/2026;João Pereira;Belo Horizonte;Escritório;9;1230,16;11071,44;Em Transporte
+388;06/07/2026;Carlos Souza;Campinas;Informática;19;1496,86;28440,34;Pendente
+389;16/12/2026;Camila Rocha;Curitiba;Escritório;7;672,40;4706,80;Cancelado
+390;05/02/2026;Juliana Santos;Londrina;Informática;10;382,58;3825,80;Pendente
+391;05/08/2026;Juliana Santos;São Paulo;Escritório;20;732,56;14651,20;Em Transporte
+392;01/10/2026;Camila Rocha;Rio de Janeiro;Acessórios;2;1192,13;2384,26;Cancelado
+393;02/10/2026;Bruno Carvalho;São Paulo;Eletrônicos;8;995,73;7965,84;Cancelado
+394;27/03/2026;Bruno Carvalho;Curitiba;Acessórios;13;1451,93;18875,09;Cancelado
+395;09/08/2026;Carlos Souza;Curitiba;Eletrônicos;9;353,04;3177,36;Pendente
+396;17/08/2026;Lucas Oliveira;Rio de Janeiro;Escritório;19;1044,17;19839,23;Pendente
+397;26/06/2026;Ana Silva;Londrina;Eletrônicos;10;639,23;6392,30;Concluído
+398;01/03/2026;Mariana Costa;Belo Horizonte;Logística;11;697,30;7670,30;Pendente
+399;24/09/2026;Rafael Almeida;Belo Horizonte;Escritório;4;671,97;2687,88;Em Transporte
+400;13/06/2026;Carlos Souza;Porto Alegre;Eletrônicos;4;58,82;235,28;Cancelado
+401;28/11/2026;Carlos Souza;Paranaguá;Informática;17;282,89;4809,13;Pendente
+402;19/06/2026;Camila Rocha;Rio de Janeiro;Escritório;8;1202,51;9620,08;Pendente
+403;06/04/2026;Juliana Santos;Rio de Janeiro;Eletrônicos;20;1328,42;26568,40;Em Transporte
+404;31/10/2026;Juliana Santos;Rio de Janeiro;Eletrônicos;7;329,11;2303,77;Concluído
+405;23/10/2026;Carlos Souza;Joinville;Informática;12;506,46;6077,52;Em Transporte
+406;28/02/2026;Fernanda Lima;Londrina;Acessórios;11;906,27;9968,97;Em Transporte
+407;28/10/2026;Carlos Souza;Belo Horizonte;Logística;15;936,36;14045,40;Cancelado
+408;11/11/2026;Bruno Carvalho;São Paulo;Informática;11;199,39;2193,29;Cancelado
+409;01/03/2026;Mariana Costa;Belo Horizonte;Informática;17;598,64;10176,88;Pendente
+410;22/10/2026;Juliana Santos;Rio de Janeiro;Informática;16;963,12;15409,92;Pendente
+411;12/10/2026;Mariana Costa;Londrina;Logística;5;301,55;1507,75;Em Transporte
+412;14/11/2026;Ana Silva;Belo Horizonte;Eletrônicos;16;226,94;3631,04;Em Transporte
+413;15/10/2026;Camila Rocha;Londrina;Escritório;16;638,72;10219,52;Em Transporte
+414;08/09/2026;Mariana Costa;São Paulo;Acessórios;1;1199,74;1199,74;Pendente
+415;30/05/2026;Ana Silva;Porto Alegre;Informática;18;451,40;8125,20;Em Transporte
+416;17/10/2026;Rafael Almeida;Joinville;Acessórios;4;870,48;3481,92;Cancelado
+417;06/10/2026;Lucas Oliveira;Joinville;Eletrônicos;15;831,59;12473,85;Em Transporte
+418;22/02/2026;João Pereira;Porto Alegre;Eletrônicos;15;413,26;6198,90;Concluído
+419;13/08/2026;Carlos Souza;Florianópolis;Informática;19;1042,25;19802,75;Em Transporte
+420;26/03/2026;Bruno Carvalho;Paranaguá;Informática;7;1213,85;8496,95;Cancelado
+421;30/09/2026;Fernanda Lima;Campinas;Acessórios;6;503,02;3018,12;Cancelado
+422;29/05/2026;Bruno Carvalho;Porto Alegre;Acessórios;4;225,55;902,20;Em Transporte
+423;31/01/2026;Fernanda Lima;Paranaguá;Informática;8;241,27;1930,16;Cancelado
+424;07/05/2026;Juliana Santos;Londrina;Informática;19;958,55;18212,45;Em Transporte
+425;12/07/2026;Rafael Almeida;São Paulo;Eletrônicos;13;786,24;10221,12;Cancelado
+426;08/07/2026;Rafael Almeida;Londrina;Logística;19;29,15;553,85;Concluído
+427;23/08/2026;Lucas Oliveira;São Paulo;Acessórios;13;346,89;4509,57;Em Transporte
+428;19/04/2026;Rafael Almeida;Porto Alegre;Logística;10;523,82;5238,20;Pendente
+429;17/10/2026;Rafael Almeida;Belo Horizonte;Eletrônicos;2;172,41;344,82;Em Transporte
+430;09/01/2026;Carlos Souza;Paranaguá;Escritório;15;26,50;397,50;Em Transporte
+431;14/04/2026;Mariana Costa;Porto Alegre;Informática;9;163,21;1468,89;Cancelado
+432;09/05/2026;Carlos Souza;Belo Horizonte;Informática;2;610,26;1220,52;Cancelado
+433;30/04/2026;Juliana Santos;São Paulo;Eletrônicos;1;340,38;340,38;Concluído
+434;09/03/2026;Bruno Carvalho;Florianópolis;Acessórios;15;39,20;588,00;Cancelado
+435;03/03/2026;Juliana Santos;Paranaguá;Escritório;3;363,29;1089,87;Concluído
+436;22/02/2026;Carlos Souza;Belo Horizonte;Logística;10;227,82;2278,20;Pendente
+437;25/11/2026;Mariana Costa;São Paulo;Acessórios;19;38,00;722,00;Pendente
+438;14/08/2026;Lucas Oliveira;Florianópolis;Informática;14;934,46;13082,44;Em Transporte
+439;22/04/2026;Carlos Souza;São Paulo;Informática;4;895,36;3581,44;Em Transporte
+440;29/06/2026;Juliana Santos;Belo Horizonte;Informática;8;434,14;3473,12;Concluído
+441;08/05/2026;Camila Rocha;Campinas;Acessórios;20;445,87;8917,40;Concluído
+442;04/12/2026;Fernanda Lima;Florianópolis;Acessórios;20;777,25;15545,00;Em Transporte
+443;01/06/2026;Ana Silva;Florianópolis;Escritório;13;191,84;2493,92;Em Transporte
+444;23/11/2026;Bruno Carvalho;São Paulo;Acessórios;1;1481,55;1481,55;Cancelado
+445;09/03/2026;Juliana Santos;Campinas;Escritório;12;831,59;9979,08;Pendente
+446;30/08/2026;Carlos Souza;Curitiba;Acessórios;3;45,85;137,55;Pendente
+447;21/01/2026;Ana Silva;Rio de Janeiro;Acessórios;10;952,89;9528,90;Em Transporte
+448;05/08/2026;Juliana Santos;São Paulo;Acessórios;18;934,42;16819,56;Cancelado
+449;12/02/2026;Fernanda Lima;São Paulo;Acessórios;7;1463,00;10241,00;Pendente
+450;02/10/2026;Lucas Oliveira;Rio de Janeiro;Acessórios;3;483,12;1449,36;Em Transporte
+451;03/05/2026;Ana Silva;Florianópolis;Eletrônicos;14;196,63;2752,82;Concluído
+452;08/06/2026;Mariana Costa;São Paulo;Eletrônicos;5;1060,49;5302,45;Pendente
+453;12/09/2026;Lucas Oliveira;Joinville;Acessórios;9;271,84;2446,56;Pendente
+454;18/05/2026;Carlos Souza;Curitiba;Logística;14;426,78;5974,92;Concluído
+455;15/05/2026;Bruno Carvalho;São Paulo;Escritório;15;779,11;11686,65;Concluído
+456;13/09/2026;Bruno Carvalho;Paranaguá;Logística;6;401,90;2411,40;Concluído
+457;21/10/2026;Carlos Souza;Florianópolis;Acessórios;1;90,47;90,47;Concluído
+458;06/05/2026;Ana Silva;Londrina;Logística;13;1383,20;17981,60;Pendente
+459;19/01/2026;Camila Rocha;Rio de Janeiro;Informática;11;391,79;4309,69;Cancelado
+460;19/05/2026;Carlos Souza;Campinas;Logística;4;766,21;3064,84;Concluído
+461;02/04/2026;João Pereira;Joinville;Eletrônicos;13;127,19;1653,47;Em Transporte
+462;25/05/2026;Fernanda Lima;Belo Horizonte;Eletrônicos;18;699,38;12588,84;Cancelado
+463;13/04/2026;Fernanda Lima;Campinas;Logística;20;383,41;7668,20;Cancelado
+464;30/10/2026;Rafael Almeida;Florianópolis;Acessórios;8;247,65;1981,20;Em Transporte
+465;13/01/2026;João Pereira;Joinville;Logística;1;1428,59;1428,59;Concluído
+466;03/12/2026;Juliana Santos;Porto Alegre;Eletrônicos;7;807,19;5650,33;Pendente
+467;03/08/2026;Rafael Almeida;Curitiba;Informática;9;162,75;1464,75;Pendente
+468;24/09/2026;Juliana Santos;Belo Horizonte;Escritório;3;882,37;2647,11;Pendente
+469;23/11/2026;Juliana Santos;São Paulo;Acessórios;19;117,39;2230,41;Pendente
+470;02/05/2026;Fernanda Lima;Porto Alegre;Logística;13;1059,35;13771,55;Cancelado
+471;12/06/2026;Rafael Almeida;Porto Alegre;Informática;3;1417,62;4252,86;Pendente
+472;27/10/2026;Carlos Souza;Paranaguá;Eletrônicos;6;688,79;4132,74;Cancelado
+473;28/07/2026;Carlos Souza;Joinville;Logística;7;692,26;4845,82;Em Transporte
+474;16/05/2026;Carlos Souza;São Paulo;Informática;10;1244,75;12447,50;Concluído
+475;21/04/2026;Lucas Oliveira;Paranaguá;Eletrônicos;8;1454,28;11634,24;Em Transporte
+476;20/09/2026;Ana Silva;Porto Alegre;Logística;6;71,36;428,16;Em Transporte
+477;20/08/2026;Camila Rocha;Joinville;Informática;4;707,20;2828,80;Pendente
+478;04/03/2026;Ana Silva;Curitiba;Informática;5;317,83;1589,15;Em Transporte
+479;10/07/2026;Carlos Souza;Campinas;Acessórios;9;1379,07;12411,63;Concluído
+480;12/01/2026;Carlos Souza;Florianópolis;Escritório;5;161,21;806,05;Cancelado
+481;04/03/2026;Ana Silva;Londrina;Eletrônicos;6;1388,96;8333,76;Em Transporte
+482;22/07/2026;Rafael Almeida;Curitiba;Escritório;14;280,46;3926,44;Pendente
+483;06/04/2026;Fernanda Lima;Porto Alegre;Escritório;5;76,62;383,10;Pendente
+484;28/11/2026;Fernanda Lima;Londrina;Escritório;18;732,26;13180,68;Concluído
+485;24/05/2026;Juliana Santos;Paranaguá;Escritório;7;973,67;6815,69;Pendente
+486;19/11/2026;Camila Rocha;Curitiba;Escritório;12;733,23;8798,76;Em Transporte
+487;26/06/2026;Bruno Carvalho;Joinville;Logística;13;424,50;5518,50;Concluído
+488;13/06/2026;Bruno Carvalho;Florianópolis;Eletrônicos;9;111,95;1007,55;Em Transporte
+489;29/09/2026;Lucas Oliveira;Campinas;Informática;6;173,24;1039,44;Pendente
+490;17/05/2026;Camila Rocha;Curitiba;Informática;19;1274,43;24214,17;Em Transporte
+491;01/07/2026;Mariana Costa;Paranaguá;Informática;19;494,68;9398,92;Cancelado
+492;30/10/2026;Ana Silva;Belo Horizonte;Acessórios;19;235,16;4468,04;Pendente
+493;10/09/2026;Camila Rocha;Porto Alegre;Informática;16;81,51;1304,16;Concluído
+494;30/04/2026;Bruno Carvalho;Florianópolis;Eletrônicos;17;730,72;12422,24;Cancelado
+495;11/11/2026;João Pereira;Paranaguá;Logística;6;1381,07;8286,42;Cancelado
+496;31/01/2026;Ana Silva;Paranaguá;Acessórios;5;1168,00;5840,00;Cancelado
+497;07/02/2026;Lucas Oliveira;Rio de Janeiro;Acessórios;4;522,06;2088,24;Cancelado
+498;11/03/2026;Mariana Costa;Rio de Janeiro;Escritório;11;282,52;3107,72;Cancelado
+499;25/04/2026;Bruno Carvalho;Paranaguá;Escritório;10;1108,44;11084,40;Cancelado
+500;07/03/2026;Mariana Costa;Curitiba;Acessórios;13;1280,71;16649,23;Concluído
+501;04/04/2026;Bruno Carvalho;Belo Horizonte;Acessórios;8;969,23;7753,84;Concluído
+502;12/09/2026;Mariana Costa;Belo Horizonte;Eletrônicos;8;537,18;4297,44;Cancelado
+503;27/03/2026;Carlos Souza;Belo Horizonte;Escritório;1;416,79;416,79;Pendente
+504;04/02/2026;Lucas Oliveira;Porto Alegre;Eletrônicos;1;96,54;96,54;Em Transporte
+505;03/08/2026;Mariana Costa;Rio de Janeiro;Escritório;13;543,71;7068,23;Em Transporte
+506;21/02/2026;Rafael Almeida;Campinas;Informática;6;691,33;4147,98;Concluído
+507;31/05/2026;Ana Silva;Belo Horizonte;Logística;4;134,98;539,92;Pendente
+508;12/07/2026;Mariana Costa;São Paulo;Acessórios;3;524,11;1572,33;Em Transporte
+509;16/01/2026;Juliana Santos;Paranaguá;Acessórios;14;257,29;3602,06;Concluído
+510;19/06/2026;João Pereira;Florianópolis;Escritório;18;1090,80;19634,40;Cancelado
+511;05/12/2026;Fernanda Lima;Porto Alegre;Informática;4;98,73;394,92;Em Transporte
+512;20/03/2026;Ana Silva;Belo Horizonte;Eletrônicos;14;154,79;2167,06;Em Transporte
+513;13/04/2026;Carlos Souza;Curitiba;Informática;6;967,09;5802,54;Concluído
+514;31/08/2026;Carlos Souza;Porto Alegre;Escritório;16;747,11;11953,76;Cancelado
+515;16/02/2026;Camila Rocha;Rio de Janeiro;Informática;12;1331,96;15983,52;Cancelado
+516;06/04/2026;Rafael Almeida;Curitiba;Logística;15;711,65;10674,75;Pendente
+517;18/05/2026;Bruno Carvalho;Curitiba;Informática;4;151,95;607,80;Cancelado
+518;05/10/2026;Juliana Santos;Campinas;Informática;18;115,48;2078,64;Em Transporte
+519;25/09/2026;Juliana Santos;Joinville;Escritório;19;1326,29;25199,51;Em Transporte
+520;03/06/2026;Carlos Souza;Rio de Janeiro;Eletrônicos;17;868,28;14760,76;Pendente
+521;03/03/2026;Rafael Almeida;Paranaguá;Informática;7;1218,30;8528,10;Pendente
+522;22/01/2026;Juliana Santos;São Paulo;Escritório;7;1496,87;10478,09;Pendente
+523;01/11/2026;Fernanda Lima;Belo Horizonte;Eletrônicos;3;598,10;1794,30;Em Transporte
+524;10/10/2026;Lucas Oliveira;Porto Alegre;Acessórios;15;1378,68;20680,20;Concluído
+525;16/11/2026;Bruno Carvalho;Joinville;Escritório;4;636,97;2547,88;Pendente
+526;18/10/2026;Bruno Carvalho;Campinas;Eletrônicos;4;855,68;3422,72;Concluído
+527;27/05/2026;Camila Rocha;Belo Horizonte;Escritório;9;590,64;5315,76;Em Transporte
+528;20/10/2026;Bruno Carvalho;Londrina;Eletrônicos;6;431,85;2591,10;Pendente
+529;13/11/2026;Bruno Carvalho;Rio de Janeiro;Eletrônicos;13;1337,98;17393,74;Cancelado
+530;02/05/2026;Ana Silva;Londrina;Logística;12;55,35;664,20;Cancelado
+531;09/06/2026;Fernanda Lima;Londrina;Eletrônicos;8;223,77;1790,16;Em Transporte
+532;14/06/2026;Fernanda Lima;Rio de Janeiro;Acessórios;3;302,78;908,34;Pendente
+533;28/07/2026;Rafael Almeida;Joinville;Logística;2;785,73;1571,46;Pendente
+534;03/02/2026;Fernanda Lima;Joinville;Escritório;5;1177,07;5885,35;Concluído
+535;30/03/2026;João Pereira;Florianópolis;Eletrônicos;8;74,29;594,32;Concluído
+536;04/07/2026;João Pereira;Porto Alegre;Logística;15;770,76;11561,40;Concluído
+537;15/12/2026;Ana Silva;Florianópolis;Logística;16;901,95;14431,20;Pendente
+538;31/08/2026;Bruno Carvalho;Joinville;Logística;12;266,75;3201,00;Cancelado
+539;16/02/2026;Fernanda Lima;Curitiba;Escritório;2;265,85;531,70;Pendente
+540;24/04/2026;João Pereira;Florianópolis;Logística;14;782,80;10959,20;Concluído
+541;31/08/2026;Mariana Costa;Paranaguá;Acessórios;1;355,65;355,65;Cancelado
+542;26/11/2026;Fernanda Lima;Rio de Janeiro;Escritório;12;702,71;8432,52;Pendente
+543;27/08/2026;Fernanda Lima;Joinville;Acessórios;13;887,85;11542,05;Concluído
+544;19/09/2026;Lucas Oliveira;Joinville;Acessórios;20;442,56;8851,20;Concluído
+545;04/09/2026;Carlos Souza;Belo Horizonte;Logística;11;1296,54;14261,94;Cancelado
+546;02/12/2026;Fernanda Lima;Florianópolis;Informática;17;1154,88;19632,96;Concluído
+547;04/11/2026;Juliana Santos;Belo Horizonte;Informática;1;992,48;992,48;Cancelado
+548;13/05/2026;Juliana Santos;Rio de Janeiro;Escritório;2;885,69;1771,38;Pendente
+549;25/06/2026;João Pereira;Joinville;Escritório;12;773,99;9287,88;Pendente
+550;03/12/2026;Camila Rocha;Paranaguá;Logística;4;720,09;2880,36;Cancelado
+551;14/10/2026;Mariana Costa;Belo Horizonte;Eletrônicos;8;549,69;4397,52;Cancelado
+552;04/08/2026;Lucas Oliveira;Belo Horizonte;Logística;19;459,34;8727,46;Concluído
+553;29/08/2026;Ana Silva;Campinas;Acessórios;20;130,57;2611,40;Pendente
+554;14/09/2026;Carlos Souza;Rio de Janeiro;Acessórios;10;635,00;6350,00;Pendente
+555;12/03/2026;João Pereira;Belo Horizonte;Escritório;19;1342,80;25513,20;Em Transporte
+556;15/03/2026;Lucas Oliveira;Paranaguá;Eletrônicos;16;516,26;8260,16;Pendente
+557;10/06/2026;Ana Silva;Curitiba;Escritório;9;334,42;3009,78;Pendente
+558;23/10/2026;Mariana Costa;Londrina;Eletrônicos;5;932,10;4660,50;Em Transporte
+559;26/07/2026;Juliana Santos;Londrina;Escritório;1;81,16;81,16;Pendente
+560;11/07/2026;Ana Silva;Belo Horizonte;Acessórios;7;51,93;363,51;Concluído
+561;17/11/2026;João Pereira;Florianópolis;Logística;10;215,72;2157,20;Em Transporte
+562;15/09/2026;Bruno Carvalho;Porto Alegre;Informática;3;1241,00;3723,00;Cancelado
+563;29/05/2026;Rafael Almeida;Joinville;Acessórios;17;523,94;8906,98;Pendente
+564;25/06/2026;Rafael Almeida;Belo Horizonte;Informática;6;1424,30;8545,80;Em Transporte
+565;10/01/2026;João Pereira;Florianópolis;Informática;7;1108,56;7759,92;Pendente
+566;05/03/2026;Lucas Oliveira;Curitiba;Escritório;9;1163,40;10470,60;Concluído
+567;01/11/2026;Ana Silva;São Paulo;Eletrônicos;2;1043,16;2086,32;Em Transporte
+568;16/08/2026;Juliana Santos;São Paulo;Acessórios;9;725,42;6528,78;Pendente
+569;16/04/2026;Ana Silva;Porto Alegre;Escritório;4;1002,93;4011,72;Cancelado
+570;15/11/2026;Bruno Carvalho;Paranaguá;Escritório;4;780,29;3121,16;Concluído
+571;25/05/2026;Carlos Souza;São Paulo;Escritório;7;924,02;6468,14;Cancelado
+572;25/09/2026;João Pereira;Belo Horizonte;Escritório;10;262,12;2621,20;Em Transporte
+573;17/04/2026;Rafael Almeida;Belo Horizonte;Informática;1;44,31;44,31;Concluído
+574;26/02/2026;Bruno Carvalho;Londrina;Informática;3;1175,61;3526,83;Concluído
+575;21/02/2026;Fernanda Lima;Florianópolis;Escritório;10;415,19;4151,90;Concluído
+576;21/02/2026;Mariana Costa;Curitiba;Logística;12;1208,17;14498,04;Cancelado
+577;07/08/2026;Carlos Souza;São Paulo;Eletrônicos;1;1282,54;1282,54;Pendente
+578;18/06/2026;Lucas Oliveira;Londrina;Acessórios;9;1321,60;11894,40;Concluído
+579;10/07/2026;Lucas Oliveira;Paranaguá;Eletrônicos;13;616,03;8008,39;Em Transporte
+580;20/05/2026;Juliana Santos;Londrina;Escritório;6;192,30;1153,80;Concluído
+581;23/03/2026;Carlos Souza;Rio de Janeiro;Acessórios;16;1209,16;19346,56;Em Transporte
+582;03/04/2026;Bruno Carvalho;Rio de Janeiro;Logística;20;68,02;1360,40;Pendente
+583;05/09/2026;Rafael Almeida;São Paulo;Escritório;15;93,33;1399,95;Cancelado
+584;02/12/2026;Lucas Oliveira;Curitiba;Acessórios;19;1093,36;20773,84;Pendente
+585;09/12/2026;Lucas Oliveira;Joinville;Acessórios;20;166,02;3320,40;Pendente
+586;04/09/2026;Lucas Oliveira;Rio de Janeiro;Informática;18;1341,65;24149,70;Concluído
+587;06/01/2026;Mariana Costa;Joinville;Escritório;16;1308,24;20931,84;Concluído
+588;09/09/2026;Lucas Oliveira;Florianópolis;Logística;9;99,79;898,11;Pendente
+589;09/10/2026;Juliana Santos;Rio de Janeiro;Informática;3;702,85;2108,55;Em Transporte
+590;15/02/2026;Rafael Almeida;Londrina;Logística;4;1472,38;5889,52;Concluído
+591;22/02/2026;Juliana Santos;Rio de Janeiro;Eletrônicos;18;835,64;15041,52;Concluído
+592;06/11/2026;Bruno Carvalho;Porto Alegre;Acessórios;18;330,69;5952,42;Em Transporte
+593;24/06/2026;Lucas Oliveira;Curitiba;Informática;15;515,29;7729,35;Em Transporte
+594;03/12/2026;Lucas Oliveira;Londrina;Eletrônicos;4;1145,80;4583,20;Pendente
+595;02/01/2026;Lucas Oliveira;Belo Horizonte;Logística;18;795,64;14321,52;Concluído
+596;24/01/2026;Mariana Costa;Londrina;Informática;14;183,31;2566,34;Pendente
+597;07/04/2026;Carlos Souza;Rio de Janeiro;Informática;15;1242,05;18630,75;Pendente
+598;23/06/2026;Carlos Souza;Rio de Janeiro;Eletrônicos;19;207,30;3938,70;Em Transporte
+599;23/08/2026;Bruno Carvalho;Joinville;Informática;16;31,90;510,40;Concluído
+600;11/10/2026;Juliana Santos;Campinas;Escritório;17;1177,91;20024,47;Pendente
+601;24/10/2026;Mariana Costa;Paranaguá;Eletrônicos;13;995,61;12942,93;Cancelado
+602;16/09/2026;Juliana Santos;Rio de Janeiro;Acessórios;8;429,16;3433,28;Cancelado
+603;31/05/2026;Rafael Almeida;Paranaguá;Informática;14;914,46;12802,44;Cancelado
+604;08/10/2026;Lucas Oliveira;Joinville;Informática;7;334,91;2344,37;Cancelado
+605;26/06/2026;Mariana Costa;Paranaguá;Acessórios;18;1049,89;18898,02;Cancelado
+606;01/03/2026;Lucas Oliveira;Joinville;Escritório;19;867,42;16480,98;Em Transporte
+607;12/12/2026;Camila Rocha;Porto Alegre;Escritório;1;796,74;796,74;Concluído
+608;15/07/2026;Mariana Costa;Curitiba;Eletrônicos;7;419,40;2935,80;Pendente
+609;27/05/2026;Fernanda Lima;Paranaguá;Eletrônicos;10;326,48;3264,80;Concluído
+610;03/07/2026;Rafael Almeida;São Paulo;Acessórios;18;1301,49;23426,82;Em Transporte
+611;02/05/2026;Camila Rocha;Porto Alegre;Eletrônicos;13;597,30;7764,90;Cancelado
+612;10/10/2026;Ana Silva;Curitiba;Logística;7;941,08;6587,56;Em Transporte
+613;26/04/2026;Lucas Oliveira;Campinas;Acessórios;20;315,37;6307,40;Pendente
+614;31/05/2026;Rafael Almeida;Paranaguá;Eletrônicos;6;1445,54;8673,24;Concluído
+615;13/07/2026;Ana Silva;Rio de Janeiro;Logística;18;415,36;7476,48;Pendente
+616;27/10/2026;Fernanda Lima;Curitiba;Logística;15;1072,58;16088,70;Pendente
+617;21/01/2026;Mariana Costa;Belo Horizonte;Acessórios;2;1166,96;2333,92;Cancelado
+618;09/09/2026;Bruno Carvalho;Joinville;Logística;3;1182,26;3546,78;Cancelado
+619;27/09/2026;João Pereira;Paranaguá;Acessórios;3;1185,55;3556,65;Pendente
+620;01/08/2026;Camila Rocha;Joinville;Escritório;3;541,01;1623,03;Pendente
+621;06/12/2026;Lucas Oliveira;Belo Horizonte;Logística;10;347,79;3477,90;Em Transporte
+622;15/10/2026;Ana Silva;São Paulo;Logística;15;380,11;5701,65;Pendente
+623;21/01/2026;Lucas Oliveira;Rio de Janeiro;Eletrônicos;13;404,07;5252,91;Cancelado
+624;13/01/2026;Camila Rocha;Belo Horizonte;Acessórios;17;682,87;11608,79;Concluído
+625;01/06/2026;João Pereira;Belo Horizonte;Acessórios;3;1424,49;4273,47;Pendente
+626;03/10/2026;Camila Rocha;Curitiba;Eletrônicos;7;1014,51;7101,57;Pendente
+627;17/12/2026;Juliana Santos;São Paulo;Informática;18;1248,24;22468,32;Em Transporte
+628;28/11/2026;Carlos Souza;Paranaguá;Eletrônicos;15;1083,17;16247,55;Concluído
+629;14/02/2026;Carlos Souza;Curitiba;Informática;9;848,90;7640,10;Pendente
+630;13/05/2026;Juliana Santos;Rio de Janeiro;Escritório;13;664,39;8637,07;Concluído
+631;19/07/2026;Carlos Souza;Joinville;Eletrônicos;20;118,80;2376,00;Concluído
+632;07/02/2026;Lucas Oliveira;Joinville;Eletrônicos;10;1186,48;11864,80;Cancelado
+633;07/11/2026;Carlos Souza;Porto Alegre;Escritório;13;608,45;7909,85;Concluído
+634;31/08/2026;Mariana Costa;Joinville;Informática;5;1127,26;5636,30;Cancelado
+635;21/11/2026;Mariana Costa;Porto Alegre;Logística;1;842,17;842,17;Pendente
+636;05/03/2026;Ana Silva;Curitiba;Acessórios;20;606,93;12138,60;Concluído
+637;06/06/2026;João Pereira;Belo Horizonte;Informática;14;1361,66;19063,24;Pendente
+638;24/03/2026;Mariana Costa;Florianópolis;Acessórios;9;312,21;2809,89;Pendente
+639;10/12/2026;Bruno Carvalho;Curitiba;Acessórios;15;976,65;14649,75;Concluído
+640;29/05/2026;Carlos Souza;Porto Alegre;Eletrônicos;7;1096,03;7672,21;Em Transporte
+641;19/06/2026;Lucas Oliveira;Paranaguá;Informática;4;446,19;1784,76;Concluído
+642;10/04/2026;Lucas Oliveira;Londrina;Escritório;11;934,85;10283,35;Cancelado
+643;27/10/2026;Mariana Costa;Campinas;Acessórios;12;1217,18;14606,16;Em Transporte
+644;28/03/2026;Ana Silva;Belo Horizonte;Informática;8;1076,28;8610,24;Em Transporte
+645;22/05/2026;Lucas Oliveira;Paranaguá;Logística;16;708,39;11334,24;Cancelado
+646;06/06/2026;Rafael Almeida;Joinville;Eletrônicos;6;977,95;5867,70;Concluído
+647;24/05/2026;Mariana Costa;Joinville;Informática;9;1107,77;9969,93;Concluído
+648;08/02/2026;Ana Silva;Joinville;Eletrônicos;19;879,61;16712,59;Pendente
+649;19/01/2026;Camila Rocha;Porto Alegre;Acessórios;18;722,04;12996,72;Pendente
+650;07/07/2026;Juliana Santos;Florianópolis;Acessórios;10;223,03;2230,30;Concluído
+651;23/07/2026;Lucas Oliveira;Joinville;Eletrônicos;8;1276,61;10212,88;Pendente
+652;21/09/2026;Mariana Costa;Londrina;Informática;6;861,10;5166,60;Pendente
+653;05/09/2026;Lucas Oliveira;Curitiba;Informática;16;367,42;5878,72;Cancelado
+654;09/07/2026;João Pereira;Curitiba;Informática;17;1364,76;23200,92;Cancelado
+655;18/07/2026;Rafael Almeida;Londrina;Eletrônicos;2;1472,26;2944,52;Cancelado
+656;22/02/2026;Camila Rocha;Porto Alegre;Logística;19;828,63;15743,97;Pendente
+657;12/07/2026;Juliana Santos;Belo Horizonte;Acessórios;3;787,78;2363,34;Em Transporte
+658;25/04/2026;Camila Rocha;Rio de Janeiro;Logística;12;743,82;8925,84;Em Transporte
+659;06/11/2026;Ana Silva;Joinville;Informática;15;269,83;4047,45;Concluído
+660;21/09/2026;Fernanda Lima;Florianópolis;Informática;6;257,67;1546,02;Concluído
+661;05/12/2026;João Pereira;Rio de Janeiro;Logística;4;735,93;2943,72;Em Transporte
+662;03/09/2026;João Pereira;Campinas;Informática;14;58,62;820,68;Concluído
+663;07/03/2026;Bruno Carvalho;Campinas;Informática;5;954,32;4771,60;Concluído
+664;21/10/2026;Mariana Costa;Curitiba;Informática;9;1386,48;12478,32;Em Transporte
+665;03/11/2026;Bruno Carvalho;Curitiba;Logística;3;345,06;1035,18;Em Transporte
+666;04/09/2026;Mariana Costa;Florianópolis;Escritório;20;236,06;4721,20;Pendente
+667;16/11/2026;Camila Rocha;Porto Alegre;Informática;11;1386,34;15249,74;Concluído
+668;28/04/2026;Juliana Santos;Rio de Janeiro;Informática;4;49,94;199,76;Em Transporte
+669;18/03/2026;Bruno Carvalho;São Paulo;Informática;16;1355,73;21691,68;Concluído
+670;30/09/2026;Camila Rocha;São Paulo;Eletrônicos;16;998,37;15973,92;Concluído
+671;14/12/2026;Juliana Santos;Joinville;Escritório;12;1316,22;15794,64;Em Transporte
+672;28/04/2026;Rafael Almeida;Rio de Janeiro;Logística;19;1212,64;23040,16;Concluído
+673;06/08/2026;Mariana Costa;Porto Alegre;Escritório;8;1368,24;10945,92;Concluído
+674;26/05/2026;Bruno Carvalho;Joinville;Escritório;9;304,38;2739,42;Concluído
+675;23/10/2026;Camila Rocha;São Paulo;Acessórios;1;578,82;578,82;Pendente
+676;11/06/2026;Juliana Santos;Belo Horizonte;Eletrônicos;5;654,13;3270,65;Cancelado
+677;14/05/2026;Camila Rocha;Rio de Janeiro;Acessórios;12;928,27;11139,24;Em Transporte
+678;15/04/2026;Juliana Santos;Joinville;Acessórios;16;289,18;4626,88;Em Transporte
+679;10/05/2026;Fernanda Lima;Campinas;Logística;13;1111,07;14443,91;Concluído
+680;28/04/2026;Rafael Almeida;Paranaguá;Eletrônicos;7;775,51;5428,57;Cancelado
+681;09/10/2026;Bruno Carvalho;Curitiba;Informática;13;1448,63;18832,19;Concluído
+682;16/02/2026;Mariana Costa;Londrina;Acessórios;14;155,54;2177,56;Cancelado
+683;24/04/2026;Lucas Oliveira;São Paulo;Acessórios;2;1094,42;2188,84;Em Transporte
+684;11/11/2026;Camila Rocha;Porto Alegre;Acessórios;2;1420,81;2841,62;Pendente
+685;24/11/2026;Rafael Almeida;Londrina;Eletrônicos;7;1280,43;8963,01;Cancelado
+686;10/04/2026;Ana Silva;Campinas;Acessórios;17;1055,99;17951,83;Pendente
+687;12/12/2026;Ana Silva;Belo Horizonte;Informática;1;1464,97;1464,97;Concluído
+688;22/05/2026;Juliana Santos;Belo Horizonte;Escritório;13;890,20;11572,60;Concluído
+689;05/02/2026;Carlos Souza;Joinville;Logística;18;1375,50;24759,00;Cancelado
+690;27/06/2026;Fernanda Lima;Florianópolis;Acessórios;7;696,45;4875,15;Em Transporte
+691;22/10/2026;Ana Silva;Porto Alegre;Informática;14;772,40;10813,60;Concluído
+692;15/09/2026;Fernanda Lima;Belo Horizonte;Eletrônicos;17;1437,03;24429,51;Cancelado
+693;15/08/2026;Juliana Santos;Campinas;Escritório;8;1143,08;9144,64;Em Transporte
+694;15/12/2026;Rafael Almeida;Campinas;Eletrônicos;16;197,04;3152,64;Concluído
+695;15/07/2026;João Pereira;Florianópolis;Logística;14;1435,16;20092,24;Concluído
+696;15/05/2026;João Pereira;Porto Alegre;Eletrônicos;13;1019,47;13253,11;Cancelado
+697;08/02/2026;Camila Rocha;Paranaguá;Escritório;11;547,11;6018,21;Cancelado
+698;04/04/2026;João Pereira;Londrina;Informática;8;1110,55;8884,40;Cancelado
+699;16/04/2026;João Pereira;Florianópolis;Informática;20;550,78;11015,60;Concluído
+700;03/03/2026;Carlos Souza;Londrina;Acessórios;1;1153,07;1153,07;Concluído
+701;04/09/2026;Lucas Oliveira;Campinas;Logística;16;1350,59;21609,44;Cancelado
+702;09/09/2026;Mariana Costa;Joinville;Logística;13;353,18;4591,34;Pendente
+703;28/01/2026;Camila Rocha;Rio de Janeiro;Escritório;18;73,54;1323,72;Cancelado
+704;21/07/2026;Mariana Costa;Londrina;Eletrônicos;17;704,29;11972,93;Concluído
+705;07/01/2026;João Pereira;Rio de Janeiro;Acessórios;4;505,65;2022,60;Cancelado
+706;06/04/2026;Camila Rocha;Porto Alegre;Informática;9;720,92;6488,28;Cancelado
+707;07/07/2026;Mariana Costa;Londrina;Escritório;7;643,83;4506,81;Cancelado
+708;06/07/2026;Juliana Santos;Porto Alegre;Escritório;6;868,56;5211,36;Pendente
+709;21/02/2026;Fernanda Lima;Florianópolis;Acessórios;14;1288,90;18044,60;Pendente
+710;16/03/2026;Mariana Costa;Londrina;Eletrônicos;6;647,41;3884,46;Pendente
+711;19/11/2026;Camila Rocha;Joinville;Logística;16;468,17;7490,72;Concluído
+712;23/07/2026;Carlos Souza;Paranaguá;Eletrônicos;7;1226,21;8583,47;Em Transporte
+713;19/11/2026;Carlos Souza;Londrina;Logística;9;558,06;5022,54;Cancelado
+714;26/06/2026;Ana Silva;Rio de Janeiro;Eletrônicos;12;1305,22;15662,64;Pendente
+715;23/10/2026;Bruno Carvalho;Joinville;Informática;10;549,43;5494,30;Em Transporte
+716;17/08/2026;Carlos Souza;Rio de Janeiro;Acessórios;10;709,72;7097,20;Pendente
+717;27/03/2026;Lucas Oliveira;Rio de Janeiro;Acessórios;19;622,70;11831,30;Concluído
+718;10/02/2026;Mariana Costa;Belo Horizonte;Informática;11;493,02;5423,22;Cancelado
+719;17/05/2026;Bruno Carvalho;Rio de Janeiro;Logística;15;1177,75;17666,25;Cancelado
+720;28/10/2026;Camila Rocha;Londrina;Escritório;6;296,81;1780,86;Concluído
+721;06/03/2026;João Pereira;Porto Alegre;Eletrônicos;7;271,76;1902,32;Concluído
+722;18/02/2026;Carlos Souza;Londrina;Acessórios;2;64,40;128,80;Em Transporte
+723;26/09/2026;Carlos Souza;São Paulo;Logística;20;254,59;5091,80;Em Transporte
+724;08/06/2026;João Pereira;Florianópolis;Logística;15;949,81;14247,15;Pendente
+725;27/09/2026;Mariana Costa;Curitiba;Eletrônicos;12;1294,89;15538,68;Cancelado
+726;01/09/2026;Rafael Almeida;Joinville;Logística;18;681,82;12272,76;Pendente
+727;30/10/2026;Bruno Carvalho;Londrina;Acessórios;14;797,81;11169,34;Cancelado
+728;27/06/2026;Rafael Almeida;Joinville;Informática;3;677,42;2032,26;Cancelado
+729;31/07/2026;Fernanda Lima;Paranaguá;Logística;1;25,64;25,64;Pendente
+730;26/06/2026;Fernanda Lima;Londrina;Acessórios;1;1040,24;1040,24;Em Transporte
+731;02/09/2026;Fernanda Lima;Curitiba;Escritório;10;906,32;9063,20;Concluído
+732;08/10/2026;Lucas Oliveira;Florianópolis;Escritório;18;670,41;12067,38;Pendente
+733;25/03/2026;Juliana Santos;Rio de Janeiro;Informática;9;142,37;1281,33;Pendente
+734;22/09/2026;Bruno Carvalho;Porto Alegre;Logística;18;1218,82;21938,76;Em Transporte
+735;07/04/2026;Carlos Souza;Paranaguá;Informática;10;188,32;1883,20;Em Transporte
+736;13/11/2026;Rafael Almeida;Porto Alegre;Acessórios;16;302,56;4840,96;Concluído
+737;19/03/2026;Ana Silva;Joinville;Eletrônicos;6;1460,08;8760,48;Cancelado
+738;18/05/2026;Mariana Costa;Londrina;Eletrônicos;8;158,58;1268,64;Concluído
+739;10/09/2026;João Pereira;Belo Horizonte;Escritório;10;1184,76;11847,60;Em Transporte
+740;10/07/2026;Rafael Almeida;Curitiba;Logística;3;1270,07;3810,21;Pendente
+741;29/01/2026;Fernanda Lima;Rio de Janeiro;Eletrônicos;18;719,15;12944,70;Pendente
+742;09/05/2026;Juliana Santos;Curitiba;Eletrônicos;8;593,23;4745,84;Em Transporte
+743;07/05/2026;Ana Silva;Florianópolis;Escritório;4;794,39;3177,56;Pendente
+744;31/08/2026;Juliana Santos;Porto Alegre;Logística;6;953,77;5722,62;Concluído
+745;09/10/2026;Camila Rocha;São Paulo;Logística;16;967,57;15481,12;Pendente
+746;04/07/2026;Ana Silva;Florianópolis;Eletrônicos;8;959,29;7674,32;Cancelado
+747;08/01/2026;Mariana Costa;Porto Alegre;Acessórios;4;609,48;2437,92;Pendente
+748;05/01/2026;Ana Silva;Campinas;Escritório;20;254,18;5083,60;Concluído
+749;08/05/2026;Mariana Costa;Londrina;Eletrônicos;20;524,81;10496,20;Concluído
+750;31/01/2026;Lucas Oliveira;Paranaguá;Acessórios;4;211,15;844,60;Pendente
+751;12/06/2026;Camila Rocha;Belo Horizonte;Escritório;7;57,00;399,00;Em Transporte
+752;03/07/2026;Mariana Costa;Porto Alegre;Eletrônicos;16;1068,06;17088,96;Cancelado
+753;05/10/2026;Rafael Almeida;Florianópolis;Acessórios;6;827,56;4965,36;Cancelado
+754;28/08/2026;Fernanda Lima;Campinas;Acessórios;6;127,12;762,72;Pendente
+755;19/08/2026;Fernanda Lima;Porto Alegre;Acessórios;12;695,45;8345,40;Em Transporte
+756;05/04/2026;Ana Silva;Campinas;Logística;20;377,81;7556,20;Concluído
+757;04/12/2026;Camila Rocha;Rio de Janeiro;Informática;17;1033,53;17570,01;Pendente
+758;10/11/2026;Fernanda Lima;Belo Horizonte;Escritório;11;188,48;2073,28;Concluído
+759;23/01/2026;Mariana Costa;Paranaguá;Eletrônicos;7;183,45;1284,15;Pendente
+760;20/02/2026;Ana Silva;Campinas;Escritório;16;801,30;12820,80;Cancelado
+761;26/01/2026;Lucas Oliveira;Florianópolis;Acessórios;3;44,81;134,43;Pendente
+762;02/12/2026;Rafael Almeida;São Paulo;Escritório;2;558,01;1116,02;Em Transporte
+763;08/07/2026;Ana Silva;Campinas;Logística;17;85,48;1453,16;Concluído
+764;05/06/2026;Carlos Souza;Florianópolis;Acessórios;4;174,85;699,40;Pendente
+765;30/09/2026;Juliana Santos;Florianópolis;Informática;17;994,66;16909,22;Pendente
+766;13/10/2026;Camila Rocha;Rio de Janeiro;Eletrônicos;19;553,64;10519,16;Em Transporte
+767;07/12/2026;Juliana Santos;São Paulo;Informática;6;836,92;5021,52;Cancelado
+768;03/12/2026;Mariana Costa;Joinville;Acessórios;15;1402,82;21042,30;Cancelado
+769;09/10/2026;Lucas Oliveira;Belo Horizonte;Escritório;14;1244,41;17421,74;Cancelado
+770;08/11/2026;João Pereira;Campinas;Acessórios;7;578,87;4052,09;Cancelado
+771;04/07/2026;Rafael Almeida;Londrina;Escritório;1;1097,10;1097,10;Cancelado
+772;02/11/2026;Ana Silva;Joinville;Informática;10;35,19;351,90;Pendente
+773;20/04/2026;Lucas Oliveira;Curitiba;Logística;18;779,83;14036,94;Pendente
+774;18/02/2026;Ana Silva;Londrina;Logística;5;229,71;1148,55;Cancelado
+775;26/10/2026;João Pereira;Florianópolis;Logística;10;161,10;1611,00;Em Transporte
+776;19/10/2026;João Pereira;São Paulo;Logística;16;280,60;4489,60;Concluído
+777;01/11/2026;Fernanda Lima;Curitiba;Acessórios;13;141,29;1836,77;Concluído
+778;21/06/2026;Lucas Oliveira;Rio de Janeiro;Escritório;4;1308,78;5235,12;Pendente
+779;01/12/2026;Bruno Carvalho;Curitiba;Escritório;2;475,18;950,36;Concluído
+780;13/06/2026;Camila Rocha;Campinas;Informática;11;766,74;8434,14;Pendente
+781;20/03/2026;Ana Silva;Rio de Janeiro;Escritório;20;874,23;17484,60;Concluído
+782;24/04/2026;Juliana Santos;Porto Alegre;Escritório;5;220,53;1102,65;Concluído
+783;01/09/2026;Bruno Carvalho;Curitiba;Acessórios;13;412,88;5367,44;Em Transporte
+784;14/09/2026;Juliana Santos;Paranaguá;Informática;16;850,69;13611,04;Em Transporte
+785;22/07/2026;Bruno Carvalho;Florianópolis;Acessórios;20;1496,59;29931,80;Pendente
+786;05/05/2026;Carlos Souza;Porto Alegre;Escritório;11;1035,76;11393,36;Concluído
+787;27/02/2026;Juliana Santos;Rio de Janeiro;Logística;12;306,55;3678,60;Cancelado
+788;01/11/2026;Ana Silva;Porto Alegre;Informática;12;934,67;11216,04;Em Transporte
+789;16/11/2026;Mariana Costa;Londrina;Eletrônicos;8;320,12;2560,96;Cancelado
+790;21/03/2026;Carlos Souza;São Paulo;Eletrônicos;8;1425,57;11404,56;Pendente
+791;28/05/2026;Ana Silva;Belo Horizonte;Eletrônicos;10;689,52;6895,20;Concluído
+792;19/06/2026;João Pereira;Joinville;Informática;7;831,69;5821,83;Cancelado
+793;08/10/2026;Rafael Almeida;Campinas;Informática;1;581,15;581,15;Concluído
+794;11/05/2026;Mariana Costa;Curitiba;Logística;7;1189,87;8329,09;Cancelado
+795;28/01/2026;Rafael Almeida;Curitiba;Eletrônicos;13;999,81;12997,53;Cancelado
+796;25/02/2026;Ana Silva;Porto Alegre;Escritório;8;1471,09;11768,72;Concluído
+797;11/06/2026;Rafael Almeida;Campinas;Acessórios;3;300,54;901,62;Em Transporte
+798;15/10/2026;Ana Silva;Curitiba;Informática;17;475,39;8081,63;Em Transporte
+799;21/07/2026;Mariana Costa;Curitiba;Logística;12;549,82;6597,84;Cancelado
+800;01/05/2026;Camila Rocha;Porto Alegre;Eletrônicos;9;1321,90;11897,10;Concluído
+801;12/10/2026;Fernanda Lima;Florianópolis;Informática;11;1349,19;14841,09;Pendente
+802;14/02/2026;Juliana Santos;Joinville;Acessórios;8;641,23;5129,84;Pendente
+803;07/08/2026;Fernanda Lima;Campinas;Logística;15;825,51;12382,65;Pendente
+804;01/12/2026;Mariana Costa;Campinas;Acessórios;7;1298,16;9087,12;Cancelado
+805;26/09/2026;Mariana Costa;Rio de Janeiro;Informática;19;1378,61;26193,59;Cancelado
+806;04/02/2026;Camila Rocha;Joinville;Eletrônicos;6;494,08;2964,48;Pendente
+807;16/01/2026;Lucas Oliveira;Rio de Janeiro;Escritório;10;679,11;6791,10;Cancelado
+808;19/03/2026;João Pereira;São Paulo;Informática;6;64,15;384,90;Cancelado
+809;07/11/2026;Bruno Carvalho;Campinas;Informática;20;368,06;7361,20;Concluído
+810;03/07/2026;Carlos Souza;Londrina;Informática;17;1273,89;21656,13;Em Transporte
+811;29/11/2026;Lucas Oliveira;Paranaguá;Escritório;16;724,61;11593,76;Pendente
+812;09/04/2026;João Pereira;Curitiba;Escritório;1;1390,89;1390,89;Em Transporte
+813;24/04/2026;João Pereira;Florianópolis;Eletrônicos;6;1393,35;8360,10;Em Transporte
+814;12/11/2026;Rafael Almeida;Belo Horizonte;Escritório;8;656,32;5250,56;Concluído
+815;08/11/2026;Juliana Santos;Belo Horizonte;Escritório;20;1411,11;28222,20;Concluído
+816;24/09/2026;Carlos Souza;Londrina;Escritório;2;1320,58;2641,16;Pendente
+817;23/09/2026;Camila Rocha;Rio de Janeiro;Eletrônicos;18;597,07;10747,26;Concluído
+818;08/04/2026;Fernanda Lima;Londrina;Escritório;10;1166,98;11669,80;Cancelado
+819;25/08/2026;Mariana Costa;Rio de Janeiro;Logística;20;1381,44;27628,80;Pendente
+820;26/08/2026;Rafael Almeida;São Paulo;Acessórios;4;290,73;1162,92;Pendente
+821;21/07/2026;Juliana Santos;Belo Horizonte;Escritório;1;289,42;289,42;Pendente
+822;21/08/2026;Carlos Souza;Porto Alegre;Logística;6;1085,39;6512,34;Concluído
+823;16/02/2026;Carlos Souza;Londrina;Logística;3;798,34;2395,02;Em Transporte
+824;19/09/2026;Bruno Carvalho;Paranaguá;Escritório;18;587,05;10566,90;Pendente
+825;21/06/2026;Bruno Carvalho;Paranaguá;Informática;5;289,40;1447,00;Concluído
+826;03/08/2026;Fernanda Lima;Porto Alegre;Escritório;10;949,77;9497,70;Concluído
+827;09/03/2026;João Pereira;Curitiba;Acessórios;9;43,51;391,59;Em Transporte
+828;13/09/2026;Camila Rocha;Curitiba;Acessórios;16;376,47;6023,52;Em Transporte
+829;21/08/2026;Juliana Santos;Londrina;Eletrônicos;20;910,89;18217,80;Pendente
+830;08/10/2026;Fernanda Lima;Campinas;Acessórios;7;97,67;683,69;Pendente
+831;29/01/2026;Lucas Oliveira;Curitiba;Informática;2;1009,59;2019,18;Cancelado
+832;19/06/2026;Carlos Souza;Curitiba;Eletrônicos;14;1491,66;20883,24;Pendente
+833;11/12/2026;Fernanda Lima;Campinas;Acessórios;19;1187,09;22554,71;Pendente
+834;22/08/2026;Bruno Carvalho;Belo Horizonte;Eletrônicos;3;1159,36;3478,08;Cancelado
+835;08/07/2026;Juliana Santos;São Paulo;Escritório;18;121,29;2183,22;Em Transporte
+836;10/03/2026;Carlos Souza;Porto Alegre;Logística;17;635,96;10811,32;Pendente
+837;18/04/2026;Bruno Carvalho;Curitiba;Eletrônicos;19;1102,14;20940,66;Concluído
+838;05/09/2026;Bruno Carvalho;Porto Alegre;Escritório;20;1276,34;25526,80;Cancelado
+839;27/09/2026;Bruno Carvalho;Campinas;Logística;5;931,82;4659,10;Em Transporte
+840;24/09/2026;Rafael Almeida;Londrina;Informática;20;368,86;7377,20;Cancelado
+841;10/04/2026;Ana Silva;São Paulo;Eletrônicos;15;948,30;14224,50;Concluído
+842;17/04/2026;Bruno Carvalho;Rio de Janeiro;Escritório;2;517,98;1035,96;Pendente
+843;06/01/2026;João Pereira;Porto Alegre;Logística;3;479,59;1438,77;Cancelado
+844;04/01/2026;Carlos Souza;Belo Horizonte;Logística;13;1094,27;14225,51;Concluído
+845;31/03/2026;João Pereira;Belo Horizonte;Logística;16;1377,21;22035,36;Concluído
+846;27/11/2026;Mariana Costa;Londrina;Informática;15;1341,64;20124,60;Cancelado
+847;25/08/2026;Juliana Santos;Curitiba;Acessórios;10;859,02;8590,20;Cancelado
+848;12/10/2026;Camila Rocha;Curitiba;Informática;19;1036,88;19700,72;Cancelado
+849;03/02/2026;Mariana Costa;Porto Alegre;Eletrônicos;11;1476,73;16244,03;Pendente
+850;20/10/2026;Bruno Carvalho;Rio de Janeiro;Informática;20;197,89;3957,80;Cancelado
+851;11/06/2026;Ana Silva;Porto Alegre;Escritório;3;758,85;2276,55;Pendente
+852;10/07/2026;Rafael Almeida;Porto Alegre;Informática;17;471,54;8016,18;Concluído
+853;11/07/2026;Ana Silva;Florianópolis;Eletrônicos;15;772,04;11580,60;Em Transporte
+854;14/09/2026;Mariana Costa;Florianópolis;Logística;16;1106,14;17698,24;Cancelado
+855;17/06/2026;Mariana Costa;São Paulo;Acessórios;5;328,23;1641,15;Concluído
+856;24/08/2026;Juliana Santos;Joinville;Eletrônicos;1;484,32;484,32;Concluído
+857;01/11/2026;Carlos Souza;Belo Horizonte;Escritório;2;177,62;355,24;Cancelado
+858;12/01/2026;Bruno Carvalho;Porto Alegre;Informática;11;321,40;3535,40;Cancelado
+859;22/05/2026;Camila Rocha;Belo Horizonte;Escritório;4;427,77;1711,08;Pendente
+860;21/05/2026;Carlos Souza;Curitiba;Acessórios;18;783,95;14111,10;Pendente
+861;05/10/2026;Lucas Oliveira;Joinville;Logística;9;234,35;2109,15;Cancelado
+862;21/10/2026;João Pereira;Paranaguá;Eletrônicos;10;930,31;9303,10;Cancelado
+863;04/10/2026;Rafael Almeida;Curitiba;Informática;1;720,02;720,02;Concluído
+864;24/02/2026;Juliana Santos;Curitiba;Eletrônicos;14;603,73;8452,22;Em Transporte
+865;12/11/2026;Lucas Oliveira;Porto Alegre;Logística;7;1077,31;7541,17;Concluído
+866;27/08/2026;Bruno Carvalho;Paranaguá;Eletrônicos;15;169,00;2535,00;Cancelado
+867;17/12/2026;Rafael Almeida;Londrina;Informática;8;237,55;1900,40;Cancelado
+868;06/07/2026;Juliana Santos;Paranaguá;Logística;11;694,27;7636,97;Concluído
+869;03/02/2026;Rafael Almeida;São Paulo;Logística;16;706,02;11296,32;Pendente
+870;25/05/2026;Lucas Oliveira;Campinas;Acessórios;5;774,93;3874,65;Em Transporte
+871;24/02/2026;Lucas Oliveira;Joinville;Eletrônicos;10;811,51;8115,10;Em Transporte
+872;30/10/2026;Juliana Santos;Florianópolis;Acessórios;8;833,94;6671,52;Em Transporte
+873;16/07/2026;Carlos Souza;Belo Horizonte;Informática;19;661,62;12570,78;Em Transporte
+874;18/10/2026;Lucas Oliveira;Joinville;Informática;6;1003,12;6018,72;Concluído
+875;21/10/2026;Rafael Almeida;São Paulo;Acessórios;20;708,48;14169,60;Concluído
+876;16/08/2026;Mariana Costa;Porto Alegre;Escritório;3;908,17;2724,51;Em Transporte
+877;17/06/2026;Rafael Almeida;Curitiba;Eletrônicos;7;1230,95;8616,65;Concluído
+878;17/03/2026;Mariana Costa;Londrina;Acessórios;10;600,88;6008,80;Em Transporte
+879;11/04/2026;João Pereira;Belo Horizonte;Logística;19;1197,48;22752,12;Cancelado
+880;11/08/2026;Lucas Oliveira;São Paulo;Acessórios;1;927,69;927,69;Em Transporte
+881;07/03/2026;Fernanda Lima;Curitiba;Logística;18;1453,54;26163,72;Concluído
+882;14/10/2026;Lucas Oliveira;São Paulo;Logística;1;372,57;372,57;Em Transporte
+883;17/11/2026;Lucas Oliveira;Rio de Janeiro;Escritório;13;667,58;8678,54;Pendente
+884;06/12/2026;Mariana Costa;Londrina;Informática;7;844,97;5914,79;Cancelado
+885;02/08/2026;Mariana Costa;Porto Alegre;Informática;5;42,62;213,10;Concluído
+886;15/03/2026;Rafael Almeida;Rio de Janeiro;Informática;3;227,95;683,85;Em Transporte
+887;22/08/2026;Bruno Carvalho;Rio de Janeiro;Acessórios;6;695,91;4175,46;Em Transporte
+888;10/10/2026;Rafael Almeida;Rio de Janeiro;Logística;8;299,62;2396,96;Concluído
+889;23/10/2026;Rafael Almeida;Florianópolis;Acessórios;9;631,65;5684,85;Cancelado
+890;18/01/2026;Ana Silva;Campinas;Escritório;12;192,46;2309,52;Em Transporte
+891;10/02/2026;Mariana Costa;Joinville;Logística;15;788,21;11823,15;Concluído
+892;06/05/2026;Rafael Almeida;São Paulo;Acessórios;19;486,56;9244,64;Concluído
+893;25/06/2026;Camila Rocha;Curitiba;Escritório;15;781,88;11728,20;Em Transporte
+894;21/10/2026;Lucas Oliveira;Rio de Janeiro;Logística;10;452,20;4522,00;Concluído
+895;02/11/2026;Fernanda Lima;Campinas;Logística;2;953,97;1907,94;Pendente
+896;21/10/2026;Ana Silva;Porto Alegre;Acessórios;1;448,67;448,67;Concluído
+897;06/03/2026;Camila Rocha;São Paulo;Logística;9;221,05;1989,45;Cancelado
+898;21/05/2026;Fernanda Lima;Curitiba;Eletrônicos;20;283,13;5662,60;Pendente
+899;04/12/2026;Rafael Almeida;Belo Horizonte;Informática;9;1180,04;10620,36;Pendente
+900;06/09/2026;Mariana Costa;Joinville;Eletrônicos;11;1477,40;16251,40;Pendente
+901;01/11/2026;Mariana Costa;Londrina;Escritório;13;376,57;4895,41;Em Transporte
+902;23/11/2026;Mariana Costa;Florianópolis;Acessórios;12;105,65;1267,80;Cancelado
+903;01/03/2026;Ana Silva;Paranaguá;Escritório;13;728,13;9465,69;Em Transporte
+904;30/09/2026;João Pereira;Rio de Janeiro;Escritório;16;412,98;6607,68;Em Transporte
+905;07/01/2026;Fernanda Lima;Londrina;Escritório;11;1444,48;15889,28;Concluído
+906;19/02/2026;Camila Rocha;Belo Horizonte;Escritório;20;1379,98;27599,60;Cancelado
+907;21/06/2026;Fernanda Lima;Porto Alegre;Eletrônicos;9;990,92;8918,28;Em Transporte
+908;25/08/2026;João Pereira;Campinas;Informática;17;523,31;8896,27;Pendente
+909;10/06/2026;Camila Rocha;Curitiba;Eletrônicos;3;43,15;129,45;Concluído
+910;26/09/2026;Carlos Souza;Londrina;Logística;8;1095,53;8764,24;Cancelado
+911;09/04/2026;Ana Silva;Curitiba;Acessórios;3;109,42;328,26;Pendente
+912;03/11/2026;Carlos Souza;São Paulo;Eletrônicos;20;217,17;4343,40;Pendente
+913;26/02/2026;Mariana Costa;Porto Alegre;Logística;15;999,97;14999,55;Concluído
+914;24/11/2026;Rafael Almeida;Porto Alegre;Escritório;11;405,17;4456,87;Concluído
+915;22/05/2026;Ana Silva;Rio de Janeiro;Escritório;11;1494,94;16444,34;Cancelado
+916;16/05/2026;Mariana Costa;Londrina;Eletrônicos;16;1470,54;23528,64;Pendente
+917;09/11/2026;Juliana Santos;Paranaguá;Escritório;4;237,77;951,08;Em Transporte
+918;22/04/2026;Bruno Carvalho;São Paulo;Escritório;9;177,89;1601,01;Concluído
+919;06/02/2026;Bruno Carvalho;Porto Alegre;Escritório;1;1348,21;1348,21;Pendente
+920;01/12/2026;Ana Silva;Curitiba;Escritório;9;249,18;2242,62;Cancelado
+921;20/07/2026;Bruno Carvalho;Curitiba;Acessórios;16;730,95;11695,20;Em Transporte
+922;05/02/2026;Camila Rocha;Florianópolis;Eletrônicos;13;1433,26;18632,38;Em Transporte
+923;04/03/2026;Bruno Carvalho;Joinville;Logística;11;1031,48;11346,28;Em Transporte
+924;29/01/2026;Carlos Souza;Belo Horizonte;Acessórios;11;144,21;1586,31;Em Transporte
+925;29/05/2026;João Pereira;Paranaguá;Acessórios;2;1452,97;2905,94;Pendente
+926;03/06/2026;Juliana Santos;São Paulo;Logística;16;150,71;2411,36;Em Transporte
+927;08/04/2026;Mariana Costa;Curitiba;Informática;1;1087,40;1087,40;Pendente
+928;08/09/2026;Juliana Santos;São Paulo;Acessórios;10;762,73;7627,30;Em Transporte
+929;09/01/2026;Ana Silva;Belo Horizonte;Eletrônicos;11;1187,79;13065,69;Concluído
+930;27/07/2026;Carlos Souza;Florianópolis;Acessórios;15;1412,51;21187,65;Pendente
+931;24/10/2026;João Pereira;São Paulo;Eletrônicos;5;746,82;3734,10;Concluído
+932;30/08/2026;Bruno Carvalho;Curitiba;Informática;5;46,69;233,45;Concluído
+933;07/06/2026;Carlos Souza;Londrina;Acessórios;6;1257,98;7547,88;Concluído
+934;24/02/2026;Carlos Souza;Londrina;Acessórios;20;350,93;7018,60;Pendente
+935;07/08/2026;Lucas Oliveira;Rio de Janeiro;Logística;4;1465,27;5861,08;Pendente
+936;14/06/2026;João Pereira;Curitiba;Acessórios;6;520,50;3123,00;Concluído
+937;21/05/2026;Mariana Costa;Rio de Janeiro;Informática;12;842,00;10104,00;Em Transporte
+938;05/05/2026;Bruno Carvalho;Curitiba;Informática;4;1192,62;4770,48;Em Transporte
+939;22/03/2026;Ana Silva;Londrina;Eletrônicos;1;36,16;36,16;Concluído
+940;30/11/2026;Bruno Carvalho;Porto Alegre;Escritório;16;1047,01;16752,16;Pendente
+941;15/03/2026;Fernanda Lima;Joinville;Escritório;14;378,49;5298,86;Pendente
+942;09/11/2026;Ana Silva;Campinas;Informática;16;928,52;14856,32;Concluído
+943;18/11/2026;Fernanda Lima;Belo Horizonte;Escritório;1;848,35;848,35;Pendente
+944;02/03/2026;Camila Rocha;São Paulo;Acessórios;12;1298,37;15580,44;Pendente
+945;26/08/2026;João Pereira;Porto Alegre;Eletrônicos;7;191,75;1342,25;Pendente
+946;17/12/2026;Rafael Almeida;Londrina;Informática;6;1014,23;6085,38;Concluído
+947;28/01/2026;Lucas Oliveira;Porto Alegre;Informática;14;396,39;5549,46;Em Transporte
+948;23/01/2026;Carlos Souza;Curitiba;Acessórios;6;258,68;1552,08;Concluído
+949;06/09/2026;Camila Rocha;São Paulo;Eletrônicos;8;1089,86;8718,88;Cancelado
+950;03/08/2026;João Pereira;Belo Horizonte;Informática;4;506,68;2026,72;Concluído
+951;02/05/2026;Juliana Santos;Florianópolis;Escritório;8;133,99;1071,92;Em Transporte
+952;28/01/2026;Juliana Santos;Paranaguá;Informática;20;696,79;13935,80;Em Transporte
+953;11/07/2026;Mariana Costa;Londrina;Informática;12;1464,84;17578,08;Pendente
+954;21/06/2026;Mariana Costa;Curitiba;Acessórios;2;439,50;879,00;Concluído
+955;27/08/2026;Rafael Almeida;Rio de Janeiro;Informática;11;349,87;3848,57;Cancelado
+956;06/11/2026;Mariana Costa;Campinas;Informática;19;1456,84;27679,96;Pendente
+957;14/02/2026;Juliana Santos;Joinville;Escritório;7;898,32;6288,24;Em Transporte
+958;23/05/2026;Ana Silva;Rio de Janeiro;Informática;8;508,39;4067,12;Pendente
+959;30/10/2026;Mariana Costa;Campinas;Eletrônicos;14;1471,66;20603,24;Concluído
+960;29/08/2026;Camila Rocha;Curitiba;Escritório;17;607,28;10323,76;Concluído
+961;20/08/2026;Rafael Almeida;Florianópolis;Eletrônicos;18;1136,59;20458,62;Em Transporte
+962;22/04/2026;Mariana Costa;Belo Horizonte;Logística;8;981,03;7848,24;Concluído
+963;09/01/2026;Rafael Almeida;Porto Alegre;Informática;15;1291,28;19369,20;Concluído
+964;21/08/2026;Rafael Almeida;Paranaguá;Escritório;6;1190,86;7145,16;Cancelado
+965;17/11/2026;Rafael Almeida;Curitiba;Eletrônicos;13;1343,67;17467,71;Cancelado
+966;29/09/2026;Ana Silva;Porto Alegre;Escritório;9;1055,41;9498,69;Pendente
+967;17/12/2026;Carlos Souza;Campinas;Logística;2;784,94;1569,88;Cancelado
+968;27/01/2026;Carlos Souza;Rio de Janeiro;Logística;15;938,97;14084,55;Cancelado
+969;07/07/2026;Mariana Costa;Joinville;Eletrônicos;18;1072,06;19297,08;Pendente
+970;12/03/2026;Lucas Oliveira;Florianópolis;Acessórios;4;983,09;3932,36;Pendente
+971;26/04/2026;Lucas Oliveira;Belo Horizonte;Logística;17;1029,11;17494,87;Cancelado
+972;28/01/2026;Carlos Souza;Belo Horizonte;Logística;15;742,88;11143,20;Concluído
+973;29/08/2026;Camila Rocha;Joinville;Logística;15;941,65;14124,75;Concluído
+974;07/04/2026;Rafael Almeida;São Paulo;Eletrônicos;13;1350,33;17554,29;Cancelado
+975;09/02/2026;Carlos Souza;Paranaguá;Logística;4;1053,97;4215,88;Em Transporte
+976;19/03/2026;João Pereira;Joinville;Eletrônicos;10;640,06;6400,60;Pendente
+977;31/08/2026;Lucas Oliveira;Rio de Janeiro;Escritório;1;455,60;455,60;Concluído
+978;12/01/2026;João Pereira;Joinville;Logística;14;879,32;12310,48;Cancelado
+979;06/09/2026;Bruno Carvalho;Joinville;Acessórios;15;701,24;10518,60;Pendente
+980;06/06/2026;Mariana Costa;Porto Alegre;Informática;16;574,20;9187,20;Cancelado
+981;25/01/2026;Mariana Costa;Belo Horizonte;Logística;15;1436,30;21544,50;Pendente
+982;02/10/2026;Fernanda Lima;Paranaguá;Informática;5;263,42;1317,10;Concluído
+983;22/01/2026;Lucas Oliveira;Campinas;Informática;15;409,70;6145,50;Pendente
+984;16/04/2026;Camila Rocha;Curitiba;Logística;12;243,78;2925,36;Em Transporte
+985;04/10/2026;Mariana Costa;Joinville;Logística;4;1383,51;5534,04;Em Transporte
+986;13/09/2026;Mariana Costa;Londrina;Logística;5;31,84;159,20;Cancelado
+987;28/11/2026;Fernanda Lima;Londrina;Logística;19;1009,43;19179,17;Em Transporte
+988;23/06/2026;Carlos Souza;Londrina;Eletrônicos;5;1025,83;5129,15;Concluído
+989;07/06/2026;Ana Silva;Rio de Janeiro;Acessórios;8;683,49;5467,92;Concluído
+990;17/06/2026;Ana Silva;Campinas;Informática;19;802,20;15241,80;Cancelado
+991;11/04/2026;Ana Silva;São Paulo;Acessórios;15;1024,44;15366,60;Concluído
+992;20/09/2026;Juliana Santos;Florianópolis;Escritório;11;915,42;10069,62;Concluído
+993;08/12/2026;Lucas Oliveira;Rio de Janeiro;Informática;14;570,85;7991,90;Cancelado
+994;07/01/2026;Fernanda Lima;Belo Horizonte;Logística;10;1467,74;14677,40;Concluído
+995;21/04/2026;Rafael Almeida;Rio de Janeiro;Escritório;10;267,16;2671,60;Em Transporte
+996;01/08/2026;Mariana Costa;Campinas;Acessórios;3;237,43;712,29;Cancelado
+997;01/09/2026;Camila Rocha;Belo Horizonte;Eletrônicos;19;1141,07;21680,33;Concluído
+998;04/01/2026;Juliana Santos;Porto Alegre;Escritório;6;845,55;5073,30;Pendente
+999;13/04/2026;Mariana Costa;Rio de Janeiro;Logística;18;749,31;13487,58;Cancelado
+1000;27/10/2026;Fernanda Lima;Londrina;Acessórios;15;356,76;5351,40;Concluído
+1001;20/03/2026;Fernanda Lima;Porto Alegre;Escritório;4;990,14;3960,56;Cancelado
+1002;02/08/2026;Mariana Costa;Londrina;Informática;1;201,60;201,60;Cancelado
+1003;10/09/2026;Carlos Souza;Campinas;Logística;19;734,41;13953,79;Em Transporte
+1004;13/05/2026;Rafael Almeida;São Paulo;Logística;17;1106,91;18817,47;Concluído
+1005;13/05/2026;Mariana Costa;Campinas;Eletrônicos;5;497,16;2485,80;Pendente
+1006;02/07/2026;Mariana Costa;Curitiba;Logística;12;644,45;7733,40;Cancelado
+1007;25/01/2026;Fernanda Lima;Porto Alegre;Acessórios;3;783,66;2350,98;Pendente
+1008;18/02/2026;Bruno Carvalho;Paranaguá;Acessórios;11;1312,70;14439,70;Cancelado
+1009;19/05/2026;Lucas Oliveira;São Paulo;Acessórios;19;544,29;10341,51;Pendente
+1010;07/01/2026;Mariana Costa;Joinville;Logística;12;1174,55;14094,60;Em Transporte
+1011;24/06/2026;Mariana Costa;São Paulo;Informática;5;768,19;3840,95;Pendente
+1012;14/10/2026;Bruno Carvalho;Joinville;Acessórios;18;1061,62;19109,16;Concluído
+1013;02/08/2026;Rafael Almeida;São Paulo;Eletrônicos;5;1387,90;6939,50;Em Transporte
+1014;28/06/2026;Fernanda Lima;Belo Horizonte;Informática;15;1338,20;20073,00;Cancelado
+1015;30/03/2026;Fernanda Lima;Curitiba;Eletrônicos;8;215,41;1723,28;Pendente
+1016;27/04/2026;Fernanda Lima;Paranaguá;Informática;5;1473,03;7365,15;Em Transporte
+1017;27/02/2026;Carlos Souza;Curitiba;Escritório;14;88,23;1235,22;Concluído
+1018;17/01/2026;Camila Rocha;Campinas;Eletrônicos;16;200,96;3215,36;Cancelado
+1019;23/01/2026;Carlos Souza;Porto Alegre;Eletrônicos;4;1179,81;4719,24;Pendente
+1020;28/10/2026;João Pereira;Paranaguá;Logística;1;159,44;159,44;Cancelado
+1021;24/10/2026;Lucas Oliveira;Belo Horizonte;Informática;17;1177,50;20017,50;Pendente
+1022;16/09/2026;Bruno Carvalho;São Paulo;Eletrônicos;19;1151,59;21880,21;Pendente
+1023;09/04/2026;Fernanda Lima;Paranaguá;Acessórios;1;1461,92;1461,92;Concluído
+1024;20/04/2026;Camila Rocha;Londrina;Logística;19;298,63;5673,97;Concluído
+1025;03/04/2026;Lucas Oliveira;Rio de Janeiro;Escritório;7;784,23;5489,61;Em Transporte
+1026;27/02/2026;Lucas Oliveira;São Paulo;Escritório;4;792,31;3169,24;Em Transporte
+1027;04/07/2026;Fernanda Lima;Joinville;Eletrônicos;3;509,60;1528,80;Concluído
+1028;17/07/2026;Fernanda Lima;Londrina;Acessórios;10;1039,17;10391,70;Em Transporte
+1029;26/04/2026;Camila Rocha;Rio de Janeiro;Logística;14;304,03;4256,42;Concluído
+1030;01/09/2026;Lucas Oliveira;Paranaguá;Eletrônicos;16;1017,11;16273,76;Em Transporte
+1031;13/08/2026;Camila Rocha;São Paulo;Eletrônicos;5;608,00;3040,00;Concluído
+1032;28/03/2026;Carlos Souza;Belo Horizonte;Informática;11;320,97;3530,67;Em Transporte
+1033;04/03/2026;João Pereira;Rio de Janeiro;Escritório;9;1153,91;10385,19;Cancelado
+1034;26/11/2026;Juliana Santos;Belo Horizonte;Escritório;20;1427,33;28546,60;Em Transporte
+1035;19/09/2026;Fernanda Lima;Paranaguá;Escritório;4;205,78;823,12;Em Transporte
+1036;12/09/2026;João Pereira;Paranaguá;Eletrônicos;4;1114,05;4456,20;Concluído
+1037;13/09/2026;Ana Silva;Paranaguá;Escritório;20;1027,60;20552,00;Pendente
+1038;05/06/2026;Bruno Carvalho;Campinas;Eletrônicos;3;1000,86;3002,58;Em Transporte
+1039;27/08/2026;João Pereira;Porto Alegre;Escritório;16;770,27;12324,32;Cancelado
+1040;04/10/2026;Camila Rocha;Curitiba;Eletrônicos;14;1324,04;18536,56;Concluído
+1041;16/07/2026;Rafael Almeida;Belo Horizonte;Escritório;15;703,68;10555,20;Concluído
+1042;01/04/2026;Camila Rocha;Porto Alegre;Informática;16;660,93;10574,88;Cancelado
+1043;19/07/2026;Rafael Almeida;São Paulo;Acessórios;16;999,38;15990,08;Em Transporte
+1044;01/09/2026;Camila Rocha;Paranaguá;Acessórios;2;602,95;1205,90;Em Transporte
+1045;30/10/2026;Juliana Santos;Campinas;Logística;10;498,34;4983,40;Concluído
+1046;30/10/2026;Ana Silva;Paranaguá;Logística;12;1219,92;14639,04;Concluído
+1047;17/11/2026;Lucas Oliveira;Rio de Janeiro;Eletrônicos;14;534,72;7486,08;Cancelado
+1048;30/07/2026;Lucas Oliveira;Curitiba;Informática;8;371,66;2973,28;Cancelado
+1049;31/10/2026;Carlos Souza;São Paulo;Logística;4;523,59;2094,36;Concluído
+1050;03/10/2026;Lucas Oliveira;Curitiba;Escritório;14;863,60;12090,40;Em Transporte
+1051;17/05/2026;Ana Silva;Londrina;Acessórios;1;1479,90;1479,90;Em Transporte
+1052;20/10/2026;Juliana Santos;Belo Horizonte;Acessórios;4;1218,11;4872,44;Concluído
+1053;12/12/2026;João Pereira;Belo Horizonte;Escritório;17;1222,72;20786,24;Cancelado
+1054;27/03/2026;Bruno Carvalho;Porto Alegre;Logística;14;323,17;4524,38;Concluído
+1055;02/10/2026;João Pereira;Porto Alegre;Logística;2;464,17;928,34;Em Transporte
+1056;26/04/2026;Bruno Carvalho;São Paulo;Acessórios;4;898,74;3594,96;Cancelado
+1057;04/02/2026;Bruno Carvalho;Joinville;Escritório;14;334,95;4689,30;Concluído
+1058;30/11/2026;Fernanda Lima;Joinville;Logística;14;1004,36;14061,04;Cancelado
+1059;13/04/2026;Juliana Santos;Rio de Janeiro;Logística;20;785,88;15717,60;Pendente
+1060;10/01/2026;Camila Rocha;Paranaguá;Acessórios;16;339,69;5435,04;Em Transporte
+1061;18/05/2026;Camila Rocha;Campinas;Escritório;19;1097,55;20853,45;Concluído
+1062;25/09/2026;João Pereira;Belo Horizonte;Escritório;5;380,15;1900,75;Cancelado
+1063;11/08/2026;Juliana Santos;Belo Horizonte;Eletrônicos;7;1273,64;8915,48;Cancelado
+1064;27/05/2026;Mariana Costa;Porto Alegre;Acessórios;8;624,31;4994,48;Concluído
+1065;18/03/2026;João Pereira;Curitiba;Informática;10;710,32;7103,20;Em Transporte
+1066;05/08/2026;Ana Silva;Florianópolis;Informática;9;226,79;2041,11;Cancelado
+1067;23/05/2026;Camila Rocha;Paranaguá;Eletrônicos;16;1179,61;18873,76;Concluído
+1068;12/02/2026;Lucas Oliveira;Campinas;Logística;3;1354,21;4062,63;Em Transporte
+1069;06/07/2026;Carlos Souza;Rio de Janeiro;Informática;8;190,65;1525,20;Concluído
+1070;25/09/2026;Bruno Carvalho;Joinville;Logística;16;1330,59;21289,44;Pendente
+1071;04/11/2026;Carlos Souza;Belo Horizonte;Logística;19;1113,22;21151,18;Pendente
+1072;05/08/2026;João Pereira;Paranaguá;Eletrônicos;6;341,40;2048,40;Cancelado
+1073;14/08/2026;Juliana Santos;Porto Alegre;Acessórios;2;748,98;1497,96;Cancelado
+1074;27/02/2026;Lucas Oliveira;Joinville;Escritório;16;1032,81;16524,96;Cancelado
+1075;16/03/2026;Lucas Oliveira;Londrina;Logística;10;56,59;565,90;Concluído
+1076;06/12/2026;Ana Silva;Florianópolis;Logística;18;593,07;10675,26;Cancelado
+1077;17/12/2026;Carlos Souza;Joinville;Informática;15;598,65;8979,75;Em Transporte
+1078;11/05/2026;Fernanda Lima;São Paulo;Informática;10;335,90;3359,00;Pendente
+1079;13/08/2026;Lucas Oliveira;Rio de Janeiro;Eletrônicos;9;1303,85;11734,65;Em Transporte
+1080;30/08/2026;Juliana Santos;Belo Horizonte;Escritório;4;1241,82;4967,28;Cancelado
+1081;17/09/2026;Carlos Souza;Belo Horizonte;Escritório;20;1101,41;22028,20;Cancelado
+1082;21/08/2026;Ana Silva;Curitiba;Informática;15;1192,57;17888,55;Pendente
+1083;02/01/2026;Juliana Santos;Florianópolis;Logística;11;875,05;9625,55;Concluído
+1084;22/03/2026;João Pereira;Joinville;Informática;20;1037,26;20745,20;Cancelado
+1085;20/08/2026;Rafael Almeida;Paranaguá;Logística;6;1039,79;6238,74;Cancelado
+1086;25/05/2026;João Pereira;São Paulo;Escritório;12;293,86;3526,32;Em Transporte
+1087;20/10/2026;João Pereira;Curitiba;Eletrônicos;18;980,24;17644,32;Pendente
+1088;15/02/2026;Rafael Almeida;Florianópolis;Logística;6;98,95;593,70;Em Transporte
+1089;04/11/2026;Fernanda Lima;Paranaguá;Eletrônicos;12;276,50;3318,00;Concluído
+1090;08/01/2026;Camila Rocha;Rio de Janeiro;Escritório;16;200,35;3205,60;Pendente
+1091;08/04/2026;Fernanda Lima;Porto Alegre;Escritório;13;217,60;2828,80;Pendente
+1092;04/11/2026;João Pereira;Porto Alegre;Informática;14;291,62;4082,68;Pendente
+1093;15/01/2026;Fernanda Lima;Porto Alegre;Informática;20;690,87;13817,40;Pendente
+1094;09/07/2026;Bruno Carvalho;Londrina;Eletrônicos;1;717,29;717,29;Cancelado
+1095;23/07/2026;João Pereira;Rio de Janeiro;Escritório;20;403,54;8070,80;Concluído
+1096;13/10/2026;Ana Silva;Curitiba;Logística;8;720,31;5762,48;Cancelado
+1097;07/11/2026;Bruno Carvalho;Curitiba;Eletrônicos;9;769,90;6929,10;Em Transporte
+1098;04/06/2026;Juliana Santos;Belo Horizonte;Informática;18;86,18;1551,24;Pendente
+1099;14/05/2026;Mariana Costa;Joinville;Escritório;11;1320,75;14528,25;Pendente
+1100;15/02/2026;Lucas Oliveira;Joinville;Escritório;5;409,70;2048,50;Cancelado
+1101;23/01/2026;Mariana Costa;Londrina;Logística;12;1392,07;16704,84;Cancelado
+1102;15/05/2026;Bruno Carvalho;Porto Alegre;Acessórios;11;668,44;7352,84;Pendente
+1103;11/06/2026;Rafael Almeida;Paranaguá;Acessórios;15;104,02;1560,30;Pendente
+1104;28/01/2026;João Pereira;Paranaguá;Eletrônicos;16;409,43;6550,88;Em Transporte
+1105;12/08/2026;Carlos Souza;Londrina;Eletrônicos;15;551,51;8272,65;Em Transporte
+1106;23/08/2026;Rafael Almeida;São Paulo;Informática;4;541,31;2165,24;Pendente
+1107;26/05/2026;Mariana Costa;Paranaguá;Acessórios;9;856,52;7708,68;Pendente
+1108;26/10/2026;Ana Silva;Joinville;Acessórios;6;639,88;3839,28;Concluído
+1109;07/05/2026;Rafael Almeida;São Paulo;Logística;1;444,93;444,93;Concluído
+1110;21/07/2026;Lucas Oliveira;Campinas;Eletrônicos;11;252,38;2776,18;Concluído
+1111;24/08/2026;Rafael Almeida;Londrina;Logística;20;996,32;19926,40;Cancelado
+1112;23/01/2026;Bruno Carvalho;Londrina;Logística;19;216,30;4109,70;Concluído
+1113;26/11/2026;Fernanda Lima;Belo Horizonte;Eletrônicos;3;832,77;2498,31;Em Transporte
+1114;17/02/2026;Juliana Santos;Porto Alegre;Informática;8;1449,33;11594,64;Em Transporte
+1115;15/02/2026;Ana Silva;Florianópolis;Informática;13;1175,56;15282,28;Cancelado
+1116;28/11/2026;Mariana Costa;São Paulo;Logística;16;1207,44;19319,04;Cancelado
+1117;17/12/2026;Bruno Carvalho;Paranaguá;Logística;4;1253,11;5012,44;Pendente
+1118;08/09/2026;Rafael Almeida;Rio de Janeiro;Escritório;9;856,23;7706,07;Em Transporte
+1119;16/02/2026;Juliana Santos;Belo Horizonte;Acessórios;6;665,98;3995,88;Em Transporte
+1120;17/02/2026;Ana Silva;Joinville;Logística;15;1023,52;15352,80;Pendente
+1121;11/09/2026;Camila Rocha;Joinville;Eletrônicos;10;716,31;7163,10;Concluído
+1122;02/09/2026;Fernanda Lima;Paranaguá;Informática;10;1267,11;12671,10;Em Transporte
+1123;01/06/2026;Bruno Carvalho;Curitiba;Acessórios;3;1378,89;4136,67;Concluído
+1124;19/09/2026;Juliana Santos;Rio de Janeiro;Eletrônicos;15;1000,53;15007,95;Cancelado
+1125;01/07/2026;Fernanda Lima;Campinas;Eletrônicos;17;49,50;841,50;Em Transporte
+1126;02/04/2026;Mariana Costa;Rio de Janeiro;Eletrônicos;3;639,64;1918,92;Cancelado
+1127;10/06/2026;Bruno Carvalho;Londrina;Escritório;20;1217,38;24347,60;Cancelado
+1128;06/04/2026;João Pereira;Paranaguá;Eletrônicos;20;408,10;8162,00;Concluído
+1129;11/08/2026;Camila Rocha;Curitiba;Eletrônicos;13;197,65;2569,45;Pendente
+1130;02/12/2026;Rafael Almeida;Londrina;Escritório;20;1096,51;21930,20;Cancelado
+1131;13/11/2026;Bruno Carvalho;Belo Horizonte;Escritório;10;154,80;1548,00;Pendente
+1132;08/01/2026;João Pereira;São Paulo;Eletrônicos;7;1292,89;9050,23;Pendente
+1133;04/09/2026;Mariana Costa;Florianópolis;Escritório;18;307,18;5529,24;Cancelado
+1134;26/08/2026;Mariana Costa;Londrina;Escritório;1;197,32;197,32;Pendente
+1135;16/08/2026;Rafael Almeida;Londrina;Eletrônicos;15;888,94;13334,10;Pendente
+1136;31/05/2026;Bruno Carvalho;Rio de Janeiro;Eletrônicos;11;37,12;408,32;Em Transporte
+1137;01/08/2026;Rafael Almeida;Campinas;Acessórios;18;1499,46;26990,28;Concluído
+1138;07/09/2026;Juliana Santos;Londrina;Acessórios;19;1094,60;20797,40;Em Transporte
+1139;29/04/2026;Ana Silva;Joinville;Eletrônicos;14;875,93;12263,02;Concluído
+1140;18/05/2026;Juliana Santos;Londrina;Eletrônicos;16;944,23;15107,68;Cancelado
+1141;18/08/2026;Juliana Santos;Curitiba;Informática;10;1096,95;10969,50;Em Transporte
+1142;26/06/2026;Rafael Almeida;Florianópolis;Acessórios;8;892,53;7140,24;Cancelado
+1143;05/11/2026;Rafael Almeida;Paranaguá;Logística;13;1441,59;18740,67;Cancelado
+1144;30/08/2026;Mariana Costa;Campinas;Informática;10;1044,56;10445,60;Concluído
+1145;08/12/2026;Rafael Almeida;Paranaguá;Informática;7;256,13;1792,91;Em Transporte
+1146;21/02/2026;Juliana Santos;Londrina;Logística;8;334,50;2676,00;Concluído
+1147;10/01/2026;Lucas Oliveira;Porto Alegre;Logística;6;283,27;1699,62;Concluído
+1148;02/02/2026;Lucas Oliveira;Rio de Janeiro;Eletrônicos;20;359,96;7199,20;Pendente
+1149;07/09/2026;Fernanda Lima;Belo Horizonte;Logística;2;1161,70;2323,40;Cancelado
+1150;19/03/2026;Camila Rocha;Campinas;Eletrônicos;2;1392,65;2785,30;Em Transporte
+1151;23/08/2026;Carlos Souza;São Paulo;Acessórios;20;1179,49;23589,80;Concluído
+1152;15/10/2026;Ana Silva;Joinville;Eletrônicos;6;954,89;5729,34;Pendente
+1153;05/07/2026;Mariana Costa;Porto Alegre;Escritório;17;760,83;12934,11;Concluído
+1154;20/03/2026;Lucas Oliveira;Belo Horizonte;Informática;4;1277,52;5110,08;Em Transporte
+1155;01/08/2026;Ana Silva;Florianópolis;Escritório;11;448,58;4934,38;Pendente
+1156;13/02/2026;Fernanda Lima;Belo Horizonte;Escritório;12;954,18;11450,16;Pendente
+1157;19/03/2026;Camila Rocha;Rio de Janeiro;Informática;5;1208,43;6042,15;Em Transporte
+1158;29/07/2026;Rafael Almeida;Joinville;Logística;1;678,48;678,48;Concluído
+1159;22/09/2026;Carlos Souza;São Paulo;Logística;11;618,10;6799,10;Pendente
+1160;11/08/2026;Ana Silva;Rio de Janeiro;Eletrônicos;5;1357,06;6785,30;Concluído
+1161;20/11/2026;Camila Rocha;Porto Alegre;Escritório;13;1332,38;17320,94;Cancelado
+1162;10/06/2026;Lucas Oliveira;Curitiba;Logística;17;926,09;15743,53;Pendente
+1163;26/07/2026;Rafael Almeida;Florianópolis;Acessórios;20;1188,62;23772,40;Em Transporte
+1164;26/06/2026;Juliana Santos;Florianópolis;Logística;3;80,05;240,15;Cancelado
+1165;19/07/2026;Mariana Costa;Joinville;Acessórios;10;340,84;3408,40;Cancelado
+1166;24/09/2026;Lucas Oliveira;Paranaguá;Eletrônicos;1;1339,08;1339,08;Cancelado
+1167;04/05/2026;Fernanda Lima;Rio de Janeiro;Acessórios;4;1105,47;4421,88;Cancelado
+1168;13/05/2026;Camila Rocha;Belo Horizonte;Eletrônicos;2;1141,73;2283,46;Concluído
+1169;18/08/2026;Fernanda Lima;Campinas;Eletrônicos;15;525,63;7884,45;Pendente
+1170;25/10/2026;Bruno Carvalho;Joinville;Acessórios;8;542,39;4339,12;Cancelado
+1171;08/12/2026;Bruno Carvalho;Paranaguá;Escritório;17;1113,63;18931,71;Concluído
+1172;17/06/2026;Camila Rocha;Campinas;Informática;12;695,79;8349,48;Pendente
+1173;06/08/2026;Juliana Santos;São Paulo;Eletrônicos;2;652,38;1304,76;Pendente
+1174;01/09/2026;João Pereira;Londrina;Eletrônicos;12;1024,08;12288,96;Em Transporte
+1175;29/10/2026;Camila Rocha;Joinville;Escritório;9;887,58;7988,22;Em Transporte
+1176;14/08/2026;Rafael Almeida;Rio de Janeiro;Informática;5;771,74;3858,70;Em Transporte
+1177;23/08/2026;Mariana Costa;Joinville;Acessórios;4;1050,12;4200,48;Em Transporte
+1178;31/08/2026;Ana Silva;Paranaguá;Acessórios;12;1385,37;16624,44;Concluído
+1179;05/11/2026;Juliana Santos;São Paulo;Eletrônicos;12;869,08;10428,96;Concluído
+1180;25/09/2026;Mariana Costa;São Paulo;Logística;10;1487,65;14876,50;Cancelado
+1181;31/05/2026;Rafael Almeida;Curitiba;Informática;5;1181,91;5909,55;Em Transporte
+1182;25/01/2026;Fernanda Lima;Porto Alegre;Informática;6;1234,04;7404,24;Em Transporte
+1183;02/01/2026;Carlos Souza;Joinville;Logística;3;1309,73;3929,19;Em Transporte
+1184;04/09/2026;Bruno Carvalho;Porto Alegre;Acessórios;15;1353,78;20306,70;Em Transporte
+1185;01/09/2026;Bruno Carvalho;Paranaguá;Informática;17;964,53;16397,01;Em Transporte
+1186;08/12/2026;Rafael Almeida;Paranaguá;Logística;3;1205,54;3616,62;Em Transporte
+1187;18/07/2026;João Pereira;Rio de Janeiro;Logística;18;93,10;1675,80;Em Transporte
+1188;23/05/2026;Carlos Souza;Paranaguá;Eletrônicos;19;955,16;18148,04;Cancelado
+1189;15/10/2026;Carlos Souza;Joinville;Eletrônicos;7;1434,76;10043,32;Concluído
+1190;19/10/2026;Camila Rocha;Florianópolis;Escritório;17;1348,73;22928,41;Concluído
+1191;04/12/2026;Camila Rocha;Paranaguá;Eletrônicos;9;1186,28;10676,52;Pendente
+1192;24/10/2026;Rafael Almeida;São Paulo;Acessórios;20;498,26;9965,20;Concluído
+1193;09/09/2026;Ana Silva;Belo Horizonte;Escritório;6;637,70;3826,20;Cancelado
+1194;15/07/2026;Fernanda Lima;São Paulo;Eletrônicos;4;824,84;3299,36;Cancelado
+1195;15/03/2026;Mariana Costa;Porto Alegre;Eletrônicos;5;478,14;2390,70;Em Transporte
+1196;14/12/2026;Mariana Costa;Curitiba;Acessórios;11;293,22;3225,42;Concluído
+1197;02/06/2026;Juliana Santos;São Paulo;Logística;5;634,58;3172,90;Cancelado
+1198;13/05/2026;Juliana Santos;São Paulo;Eletrônicos;7;379,04;2653,28;Pendente
+1199;10/09/2026;Camila Rocha;Joinville;Escritório;4;422,81;1691,24;Cancelado
+1200;26/08/2026;Camila Rocha;Rio de Janeiro;Eletrônicos;16;68,15;1090,40;Pendente
