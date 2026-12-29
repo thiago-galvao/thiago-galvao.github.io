@@ -23,13 +23,15 @@ const MATERIAIS = [
     { modulo: 'Excel 2', titulo: 'Base de Dados TXT', descricao: 'Arquivo com dados fictícios para fixação do conteúdo.', arquivo: 'base_de_dados.txt' },
     { modulo: 'Excel 2', titulo: 'E2 - A2 – Exercício 1', descricao: 'Exercícios para fixação do conteúdo da segunda aula do módulo de Funções no Excel.', arquivo: 'e2-a2-ex1.xlsx' },
     { modulo: 'Excel 2', titulo: 'E2 - A3 – Exercício 1', descricao: 'Exercícios para fixação do conteúdo da terceira aula do módulo de Funções no Excel.', arquivo: 'e2-a3-ex1.xlsx' },
-    { modulo: 'Logística', titulo: 'Planilha Explicativa de Gráficos', descricao: 'Planilha de exercícios para demonstração prática dos conteúdos da aula de logística.', arquivo: 'Excel_Logistica_Graficos.xlsx' },
-    { modulo: 'Logística', titulo: 'Atividade Prática - Relatório TMS', descricao: 'Atividade prática para desenvolvimento dos gráficos e Dashboard de logística.', arquivo: 'Atividade_Pratica_Relatorio_TMS.xlsx' },
     { modulo: 'Excel 3', titulo: 'Atividade Prática - Filtros', descricao: 'Atividade prática para desenvolvimento das atividades sobre filtros no Excel.', arquivo: 'Exercicios_Excel_Filtros_Classificacao_Protecao.xlsx' },
     { modulo: 'Excel 2', titulo: 'E2 - A4 – Exercício 1', descricao: 'Planilha para acompanhamento prático do conteúdo da quarta aula do módulo de Funções no Excel.', arquivo: 'e2-a4-ex1.xlsx' },
     { modulo: 'Excel 2', titulo: 'E2 - A4 – Exercício 2', descricao: 'Planilha para realização prática do conteúdo da quarta aula do módulo de Funções no Excel.', arquivo: 'e2-a4-ex2.xlsx' },
     { modulo: 'Excel 2', titulo: 'E2 - A5 – Exercício 1', descricao: 'Planilha para acompanhamento prático do conteúdo da quinta aula do módulo de Funções no Excel.', arquivo: 'e2-a5-ex1.xlsx' },
     { modulo: 'Excel 2', titulo: 'E2 - A5 – Exercício 2', descricao: 'Planilha para realização prática do conteúdo da quinta aula do módulo de Funções no Excel.', arquivo: 'e2-a5-ex2.xlsx' },
+    { modulo: 'Excel 3', titulo: 'E3 - A1 – Exercício 1', descricao: 'Exercícios para fixação do conteúdo da primeira aula do módulo de Análise de Dados no Excel.', arquivo: 'e3-a1-ex1.xlsx' },
+    
+    { modulo: 'Logística', titulo: 'Planilha Explicativa de Gráficos', descricao: 'Planilha de exercícios para demonstração prática dos conteúdos da aula de logística.', arquivo: 'Excel_Logistica_Graficos.xlsx' },
+    { modulo: 'Logística', titulo: 'Atividade Prática - Relatório TMS', descricao: 'Atividade prática para desenvolvimento dos gráficos e Dashboard de logística.', arquivo: 'Atividade_Pratica_Relatorio_TMS.xlsx' },
 ];
 
 const TODOS = 'Todos';
